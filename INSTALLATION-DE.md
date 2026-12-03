@@ -10,7 +10,7 @@ Die P3 muss zunächst wieder regulär am Fahrzeug funktionieren. Nach Laptop-Dia
 
 1. APKs nur aus dem angekündigten Projekt-Release beziehen. Die SHA-256-Prüfsummen mit der beigefügten Liste vergleichen.
 2. APK auf die P3 kopieren und über den Dateimanager öffnen. Falls Android fragt, diesem Dateimanager das Installieren aus dieser Quelle erlauben.
-3. Zuerst **OC-P3-CallPilot-1.0.apk**, danach bei Bedarf die beiden Zusatz-APKs installieren.
+3. **OC-P3-CallPilot-1.0.apk** installieren.
 4. App öffnen. Handy in der originalen P3-Geräteverwaltung koppeln; ein bereits verbundenes Handy kann in CallPilot ausgewählt werden.
 5. Bei Bedarf über Optionen die Android-Standardzuordnung anfordern. Diese Zuordnung alleine ersetzt nicht jede herstellerspezifische Telefontaste.
 6. Für die eigene Anrufanzeige und die Tasten-Umleitung in Android unter Bedienungshilfen **CallPilot – Anrufanzeige** einschalten. Die Oberfläche führt bei fehlender Freigabe zu diesen Einstellungen.
@@ -28,7 +28,6 @@ Die öffentliche App hat die Kennung `org.ocp3.callpilot` und einen eigenen Ver�
 
 Für die erste Prüfung können beide Installationen vorhanden sein. **Nur bei einer davon** die eigene Anrufanzeige und Telefontasten-Umleitung verwenden, damit nicht zwei Oberflächen gleichzeitig reagieren. Vor dem endgültigen Wechsel diese beiden Funktionen in der alten Test-App ausschalten und anschließend in CallPilot einrichten. Die gewünschte Android-Standardzuordnung ebenfalls prüfen. Die originale Hersteller-Telefon-App bleibt aktiviert.
 
-Die neuen Zusatz-APKs gehören zur öffentlichen CallPilot-App. Die alten Test-Zusatz-APKs sind weiterhin an die alte Testinstallation gebunden. Auf die neuen Namen/Dateien achten.
 
 ## Updates
 

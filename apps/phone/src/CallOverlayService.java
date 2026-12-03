@@ -42,7 +42,6 @@ public final class CallOverlayService extends AccessibilityService {
     static boolean enabled(Context c){return c.getSharedPreferences("call_overlay",0).getBoolean("enabled",false);}
     static void enable(Context c,boolean value){c.getSharedPreferences("call_overlay",0).edit().putBoolean("enabled",value).apply();if(instance!=null)instance.refresh();}
     static boolean available(){return instance!=null;}
-    static boolean powerMenu(){return instance!=null&&instance.idle()&&instance.performGlobalAction(GLOBAL_ACTION_POWER_DIALOG);}
     static boolean preview(){return instance!=null&&instance.showPreview();}
     private boolean idle(){P3Backend b=PhoneService.backend;return b!=null&&b.state.ready&&b.callsKnown&&b.reportedCallState==7&&PhoneService.calls().isEmpty();}
     @Override protected void onServiceConnected(){if(instance!=this)registerReceiver(phoneKey,new IntentFilter("com.szchoiceway.zxwauto.ACTION_KEYEVENTNOTIFY"));instance=this;PhoneService.observers.add(callChanged);PhoneService.ensure(this);refresh();}

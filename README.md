@@ -13,7 +13,6 @@ An independent phone interface for supported Ottocast P3 / PCS46 firmware. Large
 - Answer, reject and end-call controls, with a persistent overlay above the manufacturer's call window.
 - Automatic connection and optional automatic answering after **3 or 5 seconds**.
 - German, English, French, Turkish and Russian, following the P3's system language. English is the default fallback.
-- Optional companion apps for the P3 power menu and for testing the observed phone-menu button event.
 
 The original P3 Bluetooth service and phone app remain installed and enabled. CallPilot uses the manufacturer interfaces available on the tested device; compatibility with other firmware is not guaranteed.
 
@@ -22,10 +21,8 @@ The original P3 Bluetooth service and phone app remain installed and enabled. Ca
 | File | Purpose |
 | --- | --- |
 | `OC-P3-CallPilot-1.0.apk` | Main phone app |
-| `OC-P3-Ausschalten-1.0.apk` | Optional power-menu launcher; choose Power off or Restart in Android's menu |
-| `OC-P3-Telefontaste-1.0.apk` | Optional phone-menu key test; does not dial a number |
 
-Install the main app first. All three official project APKs must use the same release certificate for the companion links to work. A SHA-256 checksum list and the public certificate accompany the release.
+Install `OC-P3-CallPilot-1.0.apk`. A SHA-256 checksum list and the public certificate accompany the release.
 
 ## Compatibility and status
 
@@ -37,7 +34,7 @@ Minimum declared Android version: Android 10 / API 29. This is a technical minim
 
 Install the main APK, open it and check the connected phone. If desired, choose CallPilot as Android's default phone app. To show its call overlay and use the phone-key redirection, enable **CallPilot – Call screen** in Android accessibility settings, then enable the relevant switches under Options.
 
-The accessibility service declares **no screen-content retrieval** and **no gesture capability**. It draws its own call screen from the phone service state. The optional power-menu button invokes Android's power dialog only after a user action.
+The accessibility service declares **no screen-content retrieval** and **no gesture capability**. It draws its own call screen from the phone service state.
 
 Configure and test the app while parked. [Detailed installation and migration notes](INSTALLATION-DE.md).
 

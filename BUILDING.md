@@ -14,11 +14,11 @@ The default output directory is `../OC-P3-CallPilot-1.0` relative to the project
 
 The script compiles without Java debug information, uses D8 release mode, aligns the APKs, signs them and verifies the signatures and alignment. Intermediate files are written to a new `.build` subdirectory; no existing source directory is recursively deleted.
 
-All three APKs must be signed with the same certificate because the companion entry points use signature-level permissions. Only the maintainer's release key can produce updates to the official binaries. Forks must use their own key and should choose distinct package names if installed alongside the original project.
+Only the maintainer's release key can produce updates to the official binaries. Forks must use their own key and should choose distinct package names if installed alongside the original project.
 
 ## Versioning
 
-Version 1.0 uses versionCode 10000 in all three manifests. Future updates require a higher versionCode and the same release certificate. Update the APK output filenames in the build script and `app_version_title` resources when changing the version.
+Version 1.0 uses versionCode 10000 in the app manifest. Future updates require a higher versionCode and the same release certificate. Update the APK output filenames in the build script and `app_version_title` resources when changing the version.
 
 ## Feedback address
 

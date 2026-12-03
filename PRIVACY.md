@@ -13,7 +13,7 @@ OC-P3-CallPilot verarbeitet für die Telefonoberfläche die von der P3 bereitges
 
 Der Dienst zeichnet eine eigene Anrufansicht über anderen Apps. Er erhält den Gesprächszustand über die Telefonschnittstellen. In der Dienstkonfiguration sind Bildschirm-Inhaltsabfragen und Gesten deaktiviert; der Code liest keine fremden Fenster und führt keine automatischen Tippgesten aus.
 
-Auf ausdrücklichen Nutzerwunsch öffnet der Dienst außerdem das Android-Ausschaltmenü. Ein bekannter Hersteller-Menübefehl kann die Telefon-App öffnen. Telefonbefehle wie Wählen, Annehmen oder Auflegen werden nur über entsprechende Bedienaktionen ausgeführt; die optionale automatische Rufannahme wird ausdrücklich mit Zeitwahl aktiviert.
+Ein bekannter Hersteller-Menübefehl kann die Telefon-App öffnen. Telefonbefehle wie Wählen, Annehmen oder Auflegen werden nur über entsprechende Bedienaktionen ausgeführt; die optionale automatische Rufannahme wird ausdrücklich mit Zeitwahl aktiviert.
 
 ## Feedback per E-Mail
 
@@ -25,4 +25,4 @@ Der konkrete Projektkontakt wird erst nach Einrichtung und Bestätigung der Proj
 
 ## English summary
 
-Contacts, call history and call state come from the selected phone's P3 cache/service. Favourites and local preferences stay in private app storage. The project apps declare no Internet permission, include no analytics and disable Android cloud backup. The accessibility service does not retrieve screen content or perform gestures. Feedback displays an offline QR code containing only the public email address and subject. Composing and sending happen on the smartphone; CallPilot transfers no device, contact or call data.
+Contacts, call history and call state come from the selected phone's P3 cache/service. Favourites and local preferences stay in private app storage. The app declares no Internet permission, include no analytics and disable Android cloud backup. The accessibility service does not retrieve screen content or perform gestures. Feedback displays an offline QR code containing only the public email address and subject. Composing and sending happen on the smartphone; CallPilot transfers no device, contact or call data.

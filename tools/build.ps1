@@ -30,9 +30,7 @@ function Checked {if($LASTEXITCODE -ne 0){throw "Build command failed with exit 
 New-Item -ItemType Directory -Force $OutputDirectory | Out-Null
 $buildRoot=Join-Path $projectRoot ('.build/'+[Guid]::NewGuid().ToString('N'))
 $apps=@(
-    @{Name='phone';File='OC-P3-CallPilot-1.0.apk';Class='org/ocp3/callpilot/MainActivity.class'},
-    @{Name='power';File='OC-P3-Ausschalten-1.0.apk';Class='org/ocp3/callpilot/power/MainActivity.class'},
-    @{Name='phonekey';File='OC-P3-Telefontaste-1.0.apk';Class='org/ocp3/callpilot/phonekey/MainActivity.class'}
+    @{Name='phone';File='OC-P3-CallPilot-1.0.apk';Class='org/ocp3/callpilot/MainActivity.class'}
 )
 foreach($app in $apps){
     $source=Join-Path $projectRoot ('apps/'+$app.Name)

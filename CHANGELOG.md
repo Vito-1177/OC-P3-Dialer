@@ -9,7 +9,6 @@ First public-release preparation under the name **OC-P3-CallPilot**.
 - Search reset on section changes and a direct Home return after phone-menu-key launches.
 - Cleaned-up options; auto-answer delay selectable as 3 or 5 seconds.
 - German, English, French, Turkish and Russian.
-- Separate optional power-menu and phone-menu-key-test APKs.
 - Dedicated public package identifiers and a dedicated release certificate.
 - Public builds ignore the development demo/protocol-check intent extras.
 - Feedback draft/copy action with confirmed project mailbox oc.p3.callpilot@gmail.com.

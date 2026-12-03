@@ -11,14 +11,11 @@ Eine unabhängige Telefonoberfläche für unterstützte Ottocast-P3-/PCS46-Syste
 - Annehmen, Ablehnen, Auflegen und Gesprächsdauer in der eigenen Anrufanzeige.
 - Automatische Verbindung und auf Wunsch automatische Rufannahme nach drei oder fünf Sekunden.
 - Deutsch, Englisch, Französisch, Türkisch und Russisch, automatisch nach Systemsprache; Englisch als Rückfall.
-- Optionaler Ausschaltmenü-Knopf und optionaler Testknopf für den bekannten P3-Telefonmenü-Befehl.
 
 ## Dateien
 
-**Zuerst `OC-P3-CallPilot-1.0.apk` installieren.** Die beiden anderen APKs sind optional:
+**`OC-P3-CallPilot-1.0.apk` installieren.** Es gibt nur eine App im Veröffentlichungspaket.
 
-- `OC-P3-Ausschalten-1.0.apk` öffnet das Android-Systemmenü. Dort Ausschalten oder Neustart wählen.
-- `OC-P3-Telefontaste-1.0.apk` simuliert den P3-Öffnungsbefehl der Telefontaste. Der Knopf wählt keine Telefonnummer.
 
 [Installation und Wechsel von der Testversion](INSTALLATION-DE.md) · [Datenschutzhinweise](PRIVACY.md) · [Technische Grenzen](COMPATIBILITY.md) · [Selbst bauen](BUILDING.md)
 

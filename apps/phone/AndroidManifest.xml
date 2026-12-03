@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="org.ocp3.callpilot" android:versionCode="10000" android:versionName="1.0">
-    <permission android:name="org.ocp3.callpilot.permission.OPEN_POWER_MENU" android:protectionLevel="signature" />
-    <permission android:name="org.ocp3.callpilot.permission.SIMULATE_PHONE_KEY" android:protectionLevel="signature" />
     <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="32" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
@@ -27,8 +25,6 @@
                 <data android:scheme="tel" />
             </intent-filter>
         </activity>
-        <activity android:name=".PowerMenuActivity" android:label="@string/ui_699793ea1b" android:permission="org.ocp3.callpilot.permission.OPEN_POWER_MENU" android:taskAffinity="org.ocp3.callpilot.powerbridge" android:exported="true" android:excludeFromRecents="true" android:theme="@android:style/Theme.Material.Dialog.NoActionBar" />
-        <activity android:name=".PhoneKeyTestActivity" android:label="@string/ui_40314f8828" android:permission="org.ocp3.callpilot.permission.SIMULATE_PHONE_KEY" android:taskAffinity="org.ocp3.callpilot.keytest" android:exported="true" android:excludeFromRecents="true" android:theme="@android:style/Theme.Material.Dialog.NoActionBar" />
         <service android:name=".PhoneService" android:exported="false" />
         <service android:name=".CallOverlayService" android:label="@string/ui_dd7ef93831" android:exported="true" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter><action android:name="android.accessibilityservice.AccessibilityService" /></intent-filter>

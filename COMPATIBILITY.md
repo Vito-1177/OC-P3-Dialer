@@ -14,14 +14,10 @@ The original manufacturer phone app remains enabled. It participates in Bluetoot
 
 The call screen uses a user-enabled accessibility overlay. Its window remains attached across call-state updates; after a detected call end it waits briefly before closing. Multiple simultaneous manufacturer calls are shown with restricted controls and should be handled on the phone.
 
-The observed P3 menu event uses `keycode=59`. The optional test button emits that event. A redirected launch returns to P3 Home on Back. The manufacturer's original activity can still be started underneath; CallPilot does not modify or forcibly close it. Different vehicle/firmware input paths may not emit the same event.
+The observed P3 menu event uses `keycode=59`. A redirected launch returns to P3 Home on Back. The manufacturer's original activity can still be started underneath; CallPilot does not modify or forcibly close it. Different vehicle/firmware input paths may not emit the same event.
 
-The key test simulates the P3-side menu request, not the complete Peugeot USB/CarPlay connection. Its only purpose is opening the phone interface; it does not emit call/answer/end-call keys.
 
 ## Automatic answering
 
 The observed manufacturer setter accepts a boolean plus milliseconds and the service passes seconds to its underlying phone module. CallPilot allows 3000 or 5000 ms, checks the enabled state afterwards and remembers its selected delay. The examined interface exposes an enabled-state getter, not a delay getter. Outside changes to the delay cannot be detected reliably. Automatic answering is global to the manufacturer phone service.
 
-## Power-menu companion
-
-The companion opens Android's system power dialog. The user then chooses Power off or Restart. It requires the main app's accessibility service and a confirmed idle phone state. It uses no root access and does not shut down automatically.
