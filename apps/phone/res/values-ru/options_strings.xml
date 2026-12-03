@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auto_answer_hint_choice">Автоответ через 3/5 с</string>
+    <string name="auto_answer_hint_delay" formatted="false">Автоответ через %1$d с</string>
+    <string name="delay_seconds" formatted="false">%1$d с</string>
+    <string name="accessibility_setup_title">Включить специальные возможности</string>
+    <string name="accessibility_setup_hint" formatted="false">Включите «%1$s» в настройках специальных возможностей Android. Затем вернитесь и включите нужную опцию. Служба не читает содержимое экрана.</string>
+</resources>

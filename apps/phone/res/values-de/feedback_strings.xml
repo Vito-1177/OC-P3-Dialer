@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="feedback_title">Kontakt</string>
+    <string name="feedback_contact" formatted="false">Kontakt: %1$s\n\nÖffnet einen bearbeitbaren E-Mail-Entwurf. Kontakte, Telefonnummern und Protokolle werden nicht automatisch angehängt.</string>
+    <string name="feedback_compose">E-Mail verfassen</string>
+    <string name="feedback_copy">Adresse kopieren</string>
+    <string name="feedback_copied">E-Mail-Adresse kopiert</string>
+    <string name="feedback_no_mail">Keine E-Mail-App gefunden. Du kannst stattdessen die Adresse kopieren.</string>
+    <string name="feedback_body" formatted="false">App-Version: %1$s\nAndroid: %2$s\nGerätemodell: %3$s\n\nFahrzeug / Bildschirm:\n\nWas ist passiert?\n\nSchritte zum Nachstellen:\n\nErwartetes Verhalten:\n</string>
+    <string name="feedback_explanation">Probleme? Anregungen? Lob? Bitte senden Sie mir Ihre Meinung zu dieser App. Jedes Feedback ist eine wichtige Hilfe, die App zu verbessern oder Fehler zu beseitigen. Vielen Dank für Ihre Mitwirkung!</string>
+    <string name="feedback_qr">Mit Smartphone schreiben – QR-Code</string>
+    <string name="feedback_qr_hint">Mit der Smartphone-Kamera scannen und eine E-Mail verfassen. Es wird nichts automatisch versendet.</string>
+</resources>

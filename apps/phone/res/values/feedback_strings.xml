@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="feedback_title">Contact</string>
+    <string name="feedback_contact" formatted="false">Contact: %1$s\n\nOpens an editable email draft. No contacts, phone numbers or logs are attached automatically.</string>
+    <string name="feedback_compose">Compose email</string>
+    <string name="feedback_copy">Copy address</string>
+    <string name="feedback_copied">Email address copied</string>
+    <string name="feedback_no_mail">No email app found. You can copy the address instead.</string>
+    <string name="feedback_body" formatted="false">App version: %1$s\nAndroid: %2$s\nDevice model: %3$s\n\nVehicle / screen:\n\nWhat happened?\n\nSteps to reproduce:\n\nExpected behaviour:\n</string>
+    <string name="feedback_explanation">Problems? Suggestions? Praise? Please share your opinion of this app. Every piece of feedback helps improve the app or fix errors. Thank you for your contribution!</string>
+    <string name="feedback_qr">Write from smartphone – QR code</string>
+    <string name="feedback_qr_hint">Scan with your smartphone camera to compose an email. Nothing is sent automatically.</string>
+</resources>

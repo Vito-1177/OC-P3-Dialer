@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="feedback_title">İletişim</string>
+    <string name="feedback_contact" formatted="false">İletişim: %1$s\n\nDüzenlenebilir bir e-posta taslağı açar. Kişiler, telefon numaraları veya günlükler otomatik eklenmez.</string>
+    <string name="feedback_compose">E-posta yaz</string>
+    <string name="feedback_copy">Adresi kopyala</string>
+    <string name="feedback_copied">E-posta adresi kopyalandı</string>
+    <string name="feedback_no_mail">E-posta uygulaması bulunamadı. Adresi kopyalayabilirsiniz.</string>
+    <string name="feedback_body" formatted="false">Uygulama sürümü: %1$s\nAndroid: %2$s\nCihaz modeli: %3$s\n\nAraç / ekran:\n\nNe oldu?\n\nTekrarlama adımları:\n\nBeklenen davranış:\n</string>
+    <string name="feedback_explanation">Sorunlar? Öneriler? Beğeniler? Lütfen bu uygulama hakkındaki görüşlerinizi benimle paylaşın. Her geri bildirim, uygulamayı geliştirmeye veya hataları gidermeye yardımcı olur. Katkınız için teşekkür ederim!</string>
+    <string name="feedback_qr">Telefondan yazın – QR kodu</string>
+    <string name="feedback_qr_hint">E-posta yazmak için telefonunuzun kamerasıyla tarayın. Hiçbir şey otomatik gönderilmez.</string>
+</resources>

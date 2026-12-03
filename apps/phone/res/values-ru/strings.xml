@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_40314f8828" formatted="false">"Телефон"</string>
+    <string name="ui_4a7fd0ffba" formatted="false">"Контакты"</string>
+    <string name="ui_9f50b3eb22" formatted="false">"Избранное"</string>
+    <string name="ui_584ddfa1c3" formatted="false">"Клавиатура"</string>
+    <string name="ui_d233a94d85" formatted="false">"Вызовы"</string>
+    <string name="ui_3789b70204" formatted="false">"Параметры"</string>
+    <string name="ui_45a93dfb0e" formatted="false">"Позвонить"</string>
+    <string name="ui_c1c1e0405a" formatted="false">"Ответить"</string>
+    <string name="ui_6a0ac7965b" formatted="false">"Отклонить"</string>
+    <string name="ui_3808f81c00" formatted="false">"Завершить"</string>
+    <string name="ui_07af7cb30f" formatted="false">"Отмена"</string>
+    <string name="ui_44424b1870" formatted="false">"Закрыть"</string>
+    <string name="ui_5e8d360bae" formatted="false">"Понятно"</string>
+    <string name="ui_2ac692f438" formatted="false">"Выбрать"</string>
+    <string name="ui_c3fafa0bd0" formatted="false">"Включить"</string>
+    <string name="ui_87c65f265a" formatted="false">"Обновить"</string>
+    <string name="ui_4c7a986ffe" formatted="false">"Все"</string>
+    <string name="ui_4ce7ccfe90" formatted="false">"Исходящие"</string>
+    <string name="ui_3e28138c2e" formatted="false">"Входящие"</string>
+    <string name="ui_d7a4517cb6" formatted="false">"Пропущенные"</string>
+    <string name="ui_7bb209425a" formatted="false">"Очистить"</string>
+    <string name="ui_eaf7d94356" formatted="false">"Пусто"</string>
+    <string name="ui_7509cb8e19" formatted="false">"Имя или номер"</string>
+    <string name="ui_b48461ea6f" formatted="false">"Введите номер"</string>
+    <string name="ui_2c7ecfa18f" formatted="false">"Удалить последнюю цифру"</string>
+    <string name="ui_46be9f09e5" formatted="false">"Удалить весь номер"</string>
+    <string name="ui_9c273b021e" formatted="false">"Очистить поиск"</string>
+    <string name="ui_f8d7274d5a" formatted="false">"0. Удерживайте для плюса"</string>
+    <string name="ui_451470509e" formatted="false">"Звёздочка"</string>
+    <string name="ui_c5f6f6af5c" formatted="false">"Решётка"</string>
+    <string name="ui_b492a1b0cc" formatted="false">"Номер не введён"</string>
+    <string name="ui_4a789d53d5" formatted="false">"Введённый номер: "</string>
+    <string name="ui_ced2d643a9" formatted="false">"Перечитать контакты"</string>
+    <string name="ui_ad5a2fca9e" formatted="false">"Обновить состояние телефона"</string>
+    <string name="ui_54a04f91fc" formatted="false">"Недавние вызовы"</string>
+    <string name="ui_9708daecf0" formatted="false">"Обновить журнал вызовов"</string>
+    <string name="ui_8e9898f7bb" formatted="false">"Обновить журнал вызовов?"</string>
+    <string name="ui_ec300ad4c0" formatted="false">"Загрузка журнала вызовов…"</string>
+    <string name="ui_b2ed664785" formatted="false">"Чтение сохранённого журнала…"</string>
+    <string name="ui_075ecb7f9d" formatted="false">"Синхронизация с телефоном…"</string>
+    <string name="ui_c62acaf1c9" formatted="false">"Синхронизация уже выполняется"</string>
+    <string name="ui_72c7495e4e" formatted="false">"Состояние синхронизации неизвестно · Журнал перечитан"</string>
+    <string name="ui_3f631b3e3d" formatted="false">"P3 заново загружает недавние вызовы выбранного телефона, заменяя свой локальный журнал. На телефоне ничего не удаляется."</string>
+    <string name="ui_d5295dd20b" formatted="false">"На этом устройстве невозможно прочитать журнал вызовов."</string>
+    <string name="ui_715c62a846" formatted="false">"Журнал вызовов недоступен."</string>
+    <string name="ui_431dcb1b10" formatted="false">"Подходящих вызовов пока нет.\nНажмите ↻, чтобы обновить журнал."</string>
+    <string name="ui_53c503256a" formatted="false">" вызовов · Сохранённый журнал · Сначала новые"</string>
+    <string name="ui_7e43d54e14" formatted="false">" примеров вызовов · Сначала новые"</string>
+    <string name="ui_9568c072f5" formatted="false">" результатов"</string>
+    <string name="ui_4f002f0b3d" formatted="false">" сохранено · А–Я"</string>
+    <string name="ui_d4dcf8adce" formatted="false">" выбран"</string>
+    <string name="ui_1175fd5b3f" formatted="false">" · Выберите номер"</string>
+    <string name="ui_e5aece045f" formatted="false">"Время недоступно"</string>
+    <string name="ui_d0b00a9fad" formatted="false">"Неизвестно"</string>
+    <string name="ui_dd2b6f5d1f" formatted="false">"Неизвестный контакт"</string>
+    <string name="ui_168860b649" formatted="false">"Неизвестный абонент"</string>
+    <string name="ui_123a8e9b20" formatted="false">"Без имени"</string>
+    <string name="ui_2cb4848b46" formatted="false">"Номер недоступен"</string>
+    <string name="ui_50586cb100" formatted="false">"Номер скрыт / недоступен"</string>
+    <string name="ui_172132b034" formatted="false">"Номер не сохранён"</string>
+    <string name="ui_fa7549534d" formatted="false">"Этот номер нельзя использовать"</string>
+    <string name="ui_f0914a3d19" formatted="false">"Для этой записи нет номера, доступного для набора."</string>
+    <string name="ui_ac6bb8a6ab" formatted="false">"Ваше избранное"</string>
+    <string name="ui_634ca5d6cb" formatted="false">"Изменить избранное: удерживайте звезду 2 секунды"</string>
+    <string name="ui_cb60c99910" formatted="false">"Для изменения удерживайте звезду 2 секунды"</string>
+    <string name="ui_9809aa214d" formatted="false">"Добавить в избранное: "</string>
+    <string name="ui_6a7da1388c" formatted="false">"Удалить из избранного: "</string>
+    <string name="ui_51e57a5a12" formatted="false">". Удерживайте звезду 2 секунды."</string>
+    <string name="ui_a2bfb344a7" formatted="false">"Любимые контакты — всего в одном нажатии на звезду.\nОтметьте их в разделе «Контакты»."</string>
+    <string name="ui_164d70feae" formatted="false">"Контактов пока нет."</string>
+    <string name="ui_c3d731a0dc" formatted="false">"Подходящие контакты не найдены."</string>
+    <string name="ui_e5a6c5ee11" formatted="false">"Загрузка контактов…"</string>
+    <string name="ui_a616ad21f3" formatted="false">"Чтение контактов…"</string>
+    <string name="ui_8f3fb6b016" formatted="false">"Список недоступен"</string>
+    <string name="ui_20222596b7" formatted="false">"Список контактов сейчас не отвечает."</string>
+    <string name="ui_09b241c0b1" formatted="false">"Сохранённые контакты сейчас недоступны."</string>
+    <string name="ui_c64807c564" formatted="false">"На этом устройстве нет доступа к контактам."</string>
+    <string name="ui_7203ff76ec" formatted="false">"Телефонный разговор"</string>
+    <string name="ui_3cd76eb7ac" formatted="false">"Разговор"</string>
+    <string name="ui_1a0e5f0dad" formatted="false">"Разговор · Предпросмотр"</string>
+    <string name="ui_8e38fb5c0b" formatted="false">"Идёт разговор"</string>
+    <string name="ui_43df471cf5" formatted="false">"Входящий вызов"</string>
+    <string name="ui_edb39590fb" formatted="false">"Ещё один входящий вызов"</string>
+    <string name="ui_df92a229d0" formatted="false">"Другой вызов"</string>
+    <string name="ui_132a54b852" formatted="false">"Вызов на удержании"</string>
+    <string name="ui_0c4bb2306f" formatted="false">"Установка соединения…"</string>
+    <string name="ui_557c31dd22" formatted="false">"Идёт вызов…"</string>
+    <string name="ui_4e1b6e7f05" formatted="false">"Проверка состояния вызова…"</string>
+    <string name="ui_8318f305bf" formatted="false">"Проверка состояния вызова"</string>
+    <string name="ui_afabaf01b2" formatted="false">"Вызов запрошен · Проверка состояния…"</string>
+    <string name="ui_9c6e34e60c" formatted="false">"Показать разговор"</string>
+    <string name="ui_7a0aa22a0f" formatted="false">"Ответить на вызов"</string>
+    <string name="ui_e7159df933" formatted="false">"Отклонить вызов"</string>
+    <string name="ui_0f4cd29e58" formatted="false">"Завершить разговор"</string>
+    <string name="ui_49f6c56020" formatted="false">"Разговор продолжается"</string>
+    <string name="ui_9f9b2b84b1" formatted="false">"Длительность "</string>
+    <string name="ui_30f7ec39db" formatted="false">"Разговор завершён"</string>
+    <string name="ui_05ce173f4d" formatted="false">"Завершение разговора…"</string>
+    <string name="ui_2aab605971" formatted="false">"Вызов не подтверждён. Проверьте телефон."</string>
+    <string name="ui_e7e0d24e32" formatted="false">"Состояние вызова изменилось. Проверьте ещё раз."</string>
+    <string name="ui_8f47968cd7" formatted="false">"Несколько вызовов · Используйте телефон"</string>
+    <string name="ui_3885874855" formatted="false">"Несколько вызовов · Используйте телефон"</string>
+    <string name="ui_06b0209b23" formatted="false">"Проверка соединения / состояния вызова"</string>
+    <string name="ui_e311193b27" formatted="false">"Вызов Android"</string>
+    <string name="ui_a4c29dd0ee" formatted="false">"через подключённый телефон"</string>
+    <string name="ui_088a8234eb" formatted="false">"через подключённый телефон"</string>
+    <string name="ui_85b94c41f3" formatted="false">"подключённый телефон"</string>
+    <string name="ui_1aa36ab38b" formatted="false">"через "</string>
+    <string name="ui_1499277e89" formatted="false">"К клавиатуре"</string>
+    <string name="ui_498843055d" formatted="false">"К обзору телефона"</string>
+    <string name="ui_d41967bdff" formatted="false">"Уже идёт разговор"</string>
+    <string name="ui_a7f20790ec" formatted="false">"Проверка подключения телефона"</string>
+    <string name="ui_204bfd041c" formatted="false">"Предпросмотр · Без реального вызова"</string>
+    <string name="ui_c3ae195191" formatted="false">"Текущий телефон\n"</string>
+    <string name="ui_8d5d1e1583" formatted="false">"Телефон не выбран"</string>
+    <string name="ui_26915946ab" formatted="false">"Нет подключённого телефона"</string>
+    <string name="ui_db32c2b5c8" formatted="false">"Подключённый телефон"</string>
+    <string name="ui_f0152d77d2" formatted="false">"Выбрать телефон"</string>
+    <string name="ui_41d8f2d961" formatted="false">"Выбрать подключённый телефон"</string>
+    <string name="ui_7bee12f1f9" formatted="false">"Сменить телефон?"</string>
+    <string name="ui_e89980fffa" formatted="false">"Телефон "</string>
+    <string name="ui_5c1f0e3788" formatted="false">"» для телефонных функций?"</string>
+    <string name="ui_590b6f1f88" formatted="false">"Сначала подключите телефон в управлении устройствами исходного приложения. Затем его можно будет выбрать здесь."</string>
+    <string name="ui_4bd5a1c847" formatted="false">"Автоподключение"</string>
+    <string name="ui_8163040b9d" formatted="false">"P3 автоматически подключается к знакомому телефону."</string>
+    <string name="ui_8b65ec4f40" formatted="false">"Автоответ на вызовы"</string>
+    <string name="ui_40909a0a79" formatted="false">"Автоматически отвечать на вызовы?"</string>
+    <string name="ui_b16cdea55d" formatted="false">"По желанию. При включении здесь: ответ через 5 секунд."</string>
+    <string name="ui_95c31a67e5" formatted="false">"Входящие вызовы принимаются через 5 секунд без дополнительного нажатия. Другие люди в автомобиле могут слышать разговор."</string>
+    <string name="ui_ec1cffb021" formatted="false">"Состояние сейчас недоступно"</string>
+    <string name="ui_f39dffbf22" formatted="false">"Сделать приложением для звонков по умолчанию"</string>
+    <string name="ui_6a024f4517" formatted="false">"Приложение для звонков по умолчанию: активно"</string>
+    <string name="ui_20855a2cda" formatted="false">"Выбор приложения по умолчанию недоступен"</string>
+    <string name="ui_93577ee927" formatted="false">"Настройка Android действует для телефонных ссылок. Кнопки P3 могут по-прежнему открывать исходное приложение."</string>
+    <string name="ui_b8cd2b18a9" formatted="false">"Эта прошивка не поддерживает выбор приложения Android по умолчанию"</string>
+    <string name="ui_10a6a6bb8d" formatted="false">"Наше приложение уже выбрано для звонков Android"</string>
+    <string name="ui_77a652257f" formatted="false">"Выбор приложения Android здесь недоступен"</string>
+    <string name="ui_0afc8ec534" formatted="false">"Автоматически открывать экран вызова"</string>
+    <string name="ui_7d29f66f8d" formatted="false">"Проверить наш экран вызова"</string>
+    <string name="ui_d9fb988602" formatted="false">"Наш экран поверх других приложений"</string>
+    <string name="ui_11014b3eea" formatted="false">"Открыть настройки Android"</string>
+    <string name="ui_638f22cb90" formatted="false">"Настройки недоступны"</string>
+    <string name="ui_abcad0f2a5" formatted="false">"Доступно только на P3"</string>
+    <string name="ui_ff6a6fcb08" formatted="false">"Для теста телефон должен быть подтверждённо свободен"</string>
+    <string name="ui_72b2780b43" formatted="false">"Сначала включите специальные возможности для экрана вызова"</string>
+    <string name="ui_068c969813" formatted="false">"Сначала включите специальные возможности для экрана вызова"</string>
+    <string name="ui_86c4e3e81d" formatted="false">"Кнопка телефона открывает приложение"</string>
+    <string name="ui_7e3abeca62" formatted="false">"Управляйте контактами на телефоне. Здесь их можно просматривать и добавлять в избранное.\n\nВоспроизведение музыки, изменение и удаление контактов здесь не предусмотрены.\n\nВыберите контакт, проверьте номер и нажмите «Позвонить»."</string>
+    <string name="ui_0ecf645352" formatted="false">"Нажатие на контакт подставляет номер в клавиатуру. Набор начинается только по кнопке «Позвонить».\n\nДля добавления или удаления избранного удерживайте звезду 2 секунды. Отпускание или сдвиг пальца отменяет действие.\n\nКонтакты читаются из сохранённого списка выбранного телефона. Журнал можно обновить с телефона в разделе «Вызовы».\n\nИзбранное хранится только в этом приложении. Исходное приложение не изменяется."</string>
+    <string name="ui_5b12915290" formatted="false">"Об этой версии"</string>
+    <string name="ui_943c50dc62" formatted="false">"Телефон на P3"</string>
+    <string name="ui_6b692e3ac3" formatted="false">"Предпросмотр: настройки не изменяются"</string>
+    <string name="ui_135cebc0b1" formatted="false">"Предпросмотр: данные телефона не изменяются"</string>
+    <string name="ui_1bed8ba483" formatted="false">"Предпросмотр · Без изменений системы"</string>
+    <string name="ui_5402945073" formatted="false">"Пример"</string>
+    <string name="ui_592ca5ab0c" formatted="false">"Пример телефона"</string>
+    <string name="ui_2b1a55d2f1" formatted="false">"Пример телефона · выбран\n\nЗдесь отображаются телефоны, подключённые к P3."</string>
+    <string name="ui_c710206bf2" formatted="false">"ТЕСТОВЫЙ ЭКРАН · закроется через 15 секунд"</string>
+    <string name="ui_c1a69501cf" formatted="false">"ТЕСТОВЫЙ ЭКРАН · без реального соединения"</string>
+    <string name="ui_5ecfbf75f1" formatted="false">"Пример вызова"</string>
+    <string name="ui_5c5409dd98" formatted="false">"Входящий вызов · без реального соединения"</string>
+    <string name="ui_89b8134f16" formatted="false">"Ответить (тест)"</string>
+    <string name="ui_a7066a4bb4" formatted="false">"Разговор (имитация)"</string>
+    <string name="ui_440407d1f1" formatted="false">"Завершить тест"</string>
+    <string name="ui_604ed4d423" formatted="false">"Длительность 00:00"</string>
+    <string name="ui_03b21e2fdf" formatted="false">"Длительность 00:04"</string>
+    <string name="ui_de69ba4e06" formatted="false">"Не удалось открыть экран вызова"</string>
+    <string name="ui_052bb07d9c" formatted="false">"Не удалось открыть экран телефона"</string>
+    <string name="ui_06ef498ced" formatted="false">"Телефон — Экран вызова"</string>
+    <string name="ui_b04e675708" formatted="false">"Ожидание вызовов"</string>
+    <string name="ui_58bb5fc779" formatted="false">"Ожидание вызовов включено"</string>
+    <string name="ui_4efd436b1b" formatted="false">"Входящие вызовы"</string>
+    <string name="ui_ee2f3db3e0" formatted="false">"Входящий вызов · Откройте для ответа"</string>
+    <string name="ui_cd8becfa5b" formatted="false">"Разговор · Откройте для просмотра"</string>
+    <string name="ui_e364158602" formatted="false">"Проверка подключения к P3…"</string>
+    <string name="ui_25c415871f" formatted="false">"Телефонная служба P3 отключена"</string>
+    <string name="ui_e413f248cd" formatted="false">"Телефонная служба P3 недоступна"</string>
+    <string name="ui_de62c03d44" formatted="false">"Нет разрешения на доступ к телефонной службе P3"</string>
+    <string name="ui_00a69f9f2c" formatted="false">"Телефонная служба P3 временно недоступна"</string>
+    <string name="ui_d9578646a3" formatted="false">"Телефонная служба P3 не подтвердила действие. Проверьте телефон."</string>
+    <string name="ui_c9705b7338" formatted="false">"Запрос передан P3"</string>
+    <string name="ui_5873032538" formatted="false">"Уже идёт вызов Android."</string>
+    <string name="ui_65f33cec44" formatted="false">"Введите действительный номер телефона."</string>
+    <string name="ui_0348cfac25" formatted="false">"Вызов уже запрошен. Проверьте телефон."</string>
+    <string name="ui_0e55eb8da7" formatted="false">"Уже идёт разговор. Сначала откройте экран вызова."</string>
+    <string name="ui_99abb97541" formatted="false">"Телефон отключён или сменился. Проверьте ещё раз."</string>
+    <string name="ui_80edc282f8" formatted="false">"Последнее действие ещё обрабатывается."</string>
+    <string name="ui_61c744e2b7" formatted="false">"Управляйте несколькими вызовами прямо на телефоне."</string>
+    <string name="ui_8dbb50e240" formatted="false">"Состояние вызова изменилось. Проверьте ещё раз."</string>
+    <string name="ui_5b0241d691" formatted="false">"Это действие больше не соответствует состоянию вызова."</string>
+    <string name="ui_73f0bb1f42" formatted="false">"Настройка применена"</string>
+    <string name="ui_0724004d56" formatted="false">"Изменение не подтверждено. Проверьте отображаемое состояние."</string>
+    <string name="ui_bc5b705d29" formatted="false">"Не удалось запустить синхронизацию."</string>
+    <string name="ui_6650214d69" formatted="false">"Сначала подключите телефон."</string>
+    <string name="ui_4d223165b1" formatted="false">"Синхронизация уже выполняется. Повторите попытку позже."</string>
+    <string name="ui_6f937f3688" formatted="false">"Синхронизация запущена"</string>
+    <string name="ui_39e137bacc" formatted="false">"Состояние недоступно"</string>
+    <string name="ui_699793ea1b" formatted="false">"Выключить P3"</string>
+    <string name="ui_3e5af3d1b0" formatted="false">"Настройки"</string>
+    <string name="ui_3234b7ec67" formatted="false">"Повторить"</string>
+    <string name="ui_da91bfa7f8" formatted="false">"Системное меню недоступно. Перезапуск во время разговора заблокирован."</string>
+    <string name="ui_18a9234e5d" formatted="false">"Системное меню по-прежнему недоступно"</string>
+    <string name="ui_eee0336efa" formatted="false">"Системное меню сейчас недоступно. Оно заблокировано во время разговора или проверки состояния телефона."</string>
+    <string name="ui_8fa55abdf6" formatted="false">"Для открытия системного меню включите службу специальных возможностей «CallPilot — Экран вызова». Она также используется нашим приложением для звонков."</string>
+    <string name="ui_47781239ea" formatted="false">"Android требует разрешение специальных возможностей для службы «CallPilot — Экран вызова». Наше приложение не читает содержимое экрана и не выполняет автоматических нажатий.\n\nПосле включения снова запустите тест здесь. Предпросмотр закроется через 15 секунд, не может совершать реальные вызовы и закрывается при реальном вызове. Исходное приложение остаётся активным.\n\nРазрешение можно отключить в настройках специальных возможностей Android."</string>
+    <string name="ui_dd7ef93831" formatted="false">"CallPilot — Экран вызова"</string>
+    <string name="ui_7574b2010c" formatted="false">"Показывает наш экран вызова поверх других приложений. Не читает содержимое экрана и не выполняет автоматических нажатий. Ответ и завершение требуют нажатия. Отдельный тестовый экран закроется через 15 секунд и не может совершать вызовы. Также открывает приложение по распознанной команде телефонного меню и системное меню питания по запросу."</string>
+    <string name="overlay_description" formatted="false">"Показывает наш экран вызова поверх других приложений. Не читает содержимое экрана и не выполняет автоматических нажатий. Ответ и завершение требуют нажатия. Отдельный тестовый экран закроется через 15 секунд и не может совершать вызовы. Также открывает приложение по распознанной команде телефонного меню и системное меню питания по запросу."</string>
+    <plurals name="saved_contacts">
+        <item quantity="one">"Сохранено: %1$d · А–Я"</item>
+        <item quantity="few">"Сохранено: %1$d · А–Я"</item>
+        <item quantity="many">"Сохранено: %1$d · А–Я"</item>
+        <item quantity="other">"Сохранено: %1$d · А–Я"</item>
+    </plurals>
+    <plurals name="matches">
+        <item quantity="one">"%1$d результат"</item>
+        <item quantity="few">"%1$d результата"</item>
+        <item quantity="many">"%1$d результатов"</item>
+        <item quantity="other">"%1$d результата"</item>
+    </plurals>
+    <plurals name="selected_contacts">
+        <item quantity="one">"Выбрано: %1$d"</item>
+        <item quantity="few">"Выбрано: %1$d"</item>
+        <item quantity="many">"Выбрано: %1$d"</item>
+        <item quantity="other">"Выбрано: %1$d"</item>
+    </plurals>
+    <plurals name="call_count">
+        <item quantity="one">"%1$d вызов · Сохранённый журнал · Сначала новые"</item>
+        <item quantity="few">"%1$d вызова · Сохранённый журнал · Сначала новые"</item>
+        <item quantity="many">"%1$d вызовов · Сохранённый журнал · Сначала новые"</item>
+        <item quantity="other">"%1$d вызова · Сохранённый журнал · Сначала новые"</item>
+    </plurals>
+    <plurals name="example_call_count">
+        <item quantity="one">"%1$d тестовый вызов · Сначала новые"</item>
+        <item quantity="few">"%1$d тестовых вызова · Сначала новые"</item>
+        <item quantity="many">"%1$d тестовых вызовов · Сначала новые"</item>
+        <item quantity="other">"%1$d тестового вызова · Сначала новые"</item>
+    </plurals>
+    <string name="phone_switch_confirm">"Использовать «%1$s» для звонков?"</string>
+</resources>

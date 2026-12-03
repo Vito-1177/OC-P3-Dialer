@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_40314f8828" formatted="false">"Telefon"</string>
+    <string name="ui_4a7fd0ffba" formatted="false">"Kontakte"</string>
+    <string name="ui_9f50b3eb22" formatted="false">"Favoriten"</string>
+    <string name="ui_584ddfa1c3" formatted="false">"Tastenfeld"</string>
+    <string name="ui_d233a94d85" formatted="false">"Anrufe"</string>
+    <string name="ui_3789b70204" formatted="false">"Optionen"</string>
+    <string name="ui_45a93dfb0e" formatted="false">"Anrufen"</string>
+    <string name="ui_c1c1e0405a" formatted="false">"Annehmen"</string>
+    <string name="ui_6a0ac7965b" formatted="false">"Ablehnen"</string>
+    <string name="ui_3808f81c00" formatted="false">"Auflegen"</string>
+    <string name="ui_07af7cb30f" formatted="false">"Abbrechen"</string>
+    <string name="ui_44424b1870" formatted="false">"Schließen"</string>
+    <string name="ui_5e8d360bae" formatted="false">"Verstanden"</string>
+    <string name="ui_2ac692f438" formatted="false">"Auswählen"</string>
+    <string name="ui_c3fafa0bd0" formatted="false">"Einschalten"</string>
+    <string name="ui_87c65f265a" formatted="false">"Aktualisieren"</string>
+    <string name="ui_4c7a986ffe" formatted="false">"Alle"</string>
+    <string name="ui_4ce7ccfe90" formatted="false">"Ausgehend"</string>
+    <string name="ui_3e28138c2e" formatted="false">"Eingehend"</string>
+    <string name="ui_d7a4517cb6" formatted="false">"Verpasst"</string>
+    <string name="ui_7bb209425a" formatted="false">"Leeren"</string>
+    <string name="ui_eaf7d94356" formatted="false">"Leer"</string>
+    <string name="ui_7509cb8e19" formatted="false">"Name oder Nummer"</string>
+    <string name="ui_b48461ea6f" formatted="false">"Nummer eingeben"</string>
+    <string name="ui_2c7ecfa18f" formatted="false">"Letzte Ziffer löschen"</string>
+    <string name="ui_46be9f09e5" formatted="false">"Gesamte Nummer löschen"</string>
+    <string name="ui_9c273b021e" formatted="false">"Suche leeren"</string>
+    <string name="ui_f8d7274d5a" formatted="false">"0. Für Plus gedrückt halten"</string>
+    <string name="ui_451470509e" formatted="false">"Stern"</string>
+    <string name="ui_c5f6f6af5c" formatted="false">"Raute"</string>
+    <string name="ui_b492a1b0cc" formatted="false">"Noch keine Nummer eingegeben"</string>
+    <string name="ui_4a789d53d5" formatted="false">"Eingegebene Nummer: "</string>
+    <string name="ui_ced2d643a9" formatted="false">"Kontaktliste neu lesen"</string>
+    <string name="ui_ad5a2fca9e" formatted="false">"Telefonstatus neu lesen"</string>
+    <string name="ui_54a04f91fc" formatted="false">"Letzte Anrufe"</string>
+    <string name="ui_9708daecf0" formatted="false">"Anrufliste aktualisieren"</string>
+    <string name="ui_8e9898f7bb" formatted="false">"Anrufliste aktualisieren?"</string>
+    <string name="ui_ec300ad4c0" formatted="false">"Anrufliste wird geladen …"</string>
+    <string name="ui_b2ed664785" formatted="false">"Gespeicherte Liste wird gelesen …"</string>
+    <string name="ui_075ecb7f9d" formatted="false">"Abgleich mit dem Telefon läuft …"</string>
+    <string name="ui_c62acaf1c9" formatted="false">"Abgleich läuft bereits"</string>
+    <string name="ui_72c7495e4e" formatted="false">"Abgleichstatus unklar · Liste erneut gelesen"</string>
+    <string name="ui_3f631b3e3d" formatted="false">"Die P3 lädt die letzten Anrufe vom aktuell ausgewählten Telefon neu. Ihre bisherige lokale Anrufliste wird dabei ersetzt. Auf dem Handy wird nichts gelöscht."</string>
+    <string name="ui_d5295dd20b" formatted="false">"Die Anrufliste ist auf diesem Gerät nicht lesbar."</string>
+    <string name="ui_715c62a846" formatted="false">"Die Anrufliste ist nicht erreichbar."</string>
+    <string name="ui_431dcb1b10" formatted="false">"Hier sind noch keine passenden Anrufe gespeichert.\nMit ↻ kannst du die Liste aktualisieren."</string>
+    <string name="ui_53c503256a" formatted="false">" Anrufe · Gespeicherte Liste · Neueste zuerst"</string>
+    <string name="ui_7e43d54e14" formatted="false">" Beispielanrufe · Neueste zuerst"</string>
+    <string name="ui_9568c072f5" formatted="false">" Treffer"</string>
+    <string name="ui_4f002f0b3d" formatted="false">" gespeichert · A–Z"</string>
+    <string name="ui_d4dcf8adce" formatted="false">" ausgewählt"</string>
+    <string name="ui_1175fd5b3f" formatted="false">" · Nummer auswählen"</string>
+    <string name="ui_e5aece045f" formatted="false">"Zeit nicht verfügbar"</string>
+    <string name="ui_d0b00a9fad" formatted="false">"Unbekannt"</string>
+    <string name="ui_dd2b6f5d1f" formatted="false">"Unbekannter Kontakt"</string>
+    <string name="ui_168860b649" formatted="false">"Unbekannter Anrufer"</string>
+    <string name="ui_123a8e9b20" formatted="false">"Ohne Namen"</string>
+    <string name="ui_2cb4848b46" formatted="false">"Nummer nicht verfügbar"</string>
+    <string name="ui_50586cb100" formatted="false">"Nummer unterdrückt / nicht verfügbar"</string>
+    <string name="ui_172132b034" formatted="false">"Keine Nummer gespeichert"</string>
+    <string name="ui_fa7549534d" formatted="false">"Diese Nummer kann nicht übernommen werden"</string>
+    <string name="ui_f0914a3d19" formatted="false">"Zu diesem Eintrag ist keine wählbare Nummer gespeichert."</string>
+    <string name="ui_ac6bb8a6ab" formatted="false">"Deine Favoriten"</string>
+    <string name="ui_634ca5d6cb" formatted="false">"Favoriten ändern: Stern 2 Sekunden halten"</string>
+    <string name="ui_cb60c99910" formatted="false">"Zum Ändern den Stern 2 Sekunden halten"</string>
+    <string name="ui_9809aa214d" formatted="false">"Als Favorit markieren: "</string>
+    <string name="ui_6a7da1388c" formatted="false">"Favorit entfernen: "</string>
+    <string name="ui_51e57a5a12" formatted="false">". Stern 2 Sekunden halten."</string>
+    <string name="ui_a2bfb344a7" formatted="false">"Deine Lieblingskontakte sind nur einen Stern entfernt.\nMarkiere sie unter Kontakte."</string>
+    <string name="ui_164d70feae" formatted="false">"Hier sind noch keine Kontakte gespeichert."</string>
+    <string name="ui_c3d731a0dc" formatted="false">"Keine passenden Kontakte gefunden."</string>
+    <string name="ui_e5a6c5ee11" formatted="false">"Kontakte werden geladen …"</string>
+    <string name="ui_a616ad21f3" formatted="false">"Kontaktliste wird gelesen …"</string>
+    <string name="ui_8f3fb6b016" formatted="false">"Liste nicht verfügbar"</string>
+    <string name="ui_20222596b7" formatted="false">"Die Kontaktliste antwortet gerade nicht."</string>
+    <string name="ui_09b241c0b1" formatted="false">"Die gespeicherte Kontaktliste ist momentan nicht erreichbar."</string>
+    <string name="ui_c64807c564" formatted="false">"Auf diesem Gerät ist die Kontaktliste nicht freigegeben."</string>
+    <string name="ui_7203ff76ec" formatted="false">"Telefonat"</string>
+    <string name="ui_3cd76eb7ac" formatted="false">"Gespräch"</string>
+    <string name="ui_1a0e5f0dad" formatted="false">"Gespräch · Vorschau"</string>
+    <string name="ui_8e38fb5c0b" formatted="false">"Im Gespräch"</string>
+    <string name="ui_43df471cf5" formatted="false">"Eingehender Anruf"</string>
+    <string name="ui_edb39590fb" formatted="false">"Weiterer eingehender Anruf"</string>
+    <string name="ui_df92a229d0" formatted="false">"Weiterer Anruf"</string>
+    <string name="ui_132a54b852" formatted="false">"Gespräch wird gehalten"</string>
+    <string name="ui_0c4bb2306f" formatted="false">"Verbindung wird aufgebaut …"</string>
+    <string name="ui_557c31dd22" formatted="false">"Es klingelt beim Gesprächspartner …"</string>
+    <string name="ui_4e1b6e7f05" formatted="false">"Gesprächszustand wird geprüft …"</string>
+    <string name="ui_8318f305bf" formatted="false">"Gesprächszustand wird geprüft"</string>
+    <string name="ui_afabaf01b2" formatted="false">"Anruf angefordert · Status wird geprüft …"</string>
+    <string name="ui_9c6e34e60c" formatted="false">"Gespräch anzeigen"</string>
+    <string name="ui_7a0aa22a0f" formatted="false">"Anruf annehmen"</string>
+    <string name="ui_e7159df933" formatted="false">"Anruf ablehnen"</string>
+    <string name="ui_0f4cd29e58" formatted="false">"Gespräch auflegen"</string>
+    <string name="ui_49f6c56020" formatted="false">"Gespräch läuft"</string>
+    <string name="ui_9f9b2b84b1" formatted="false">"Dauer "</string>
+    <string name="ui_30f7ec39db" formatted="false">"Gespräch beendet"</string>
+    <string name="ui_05ce173f4d" formatted="false">"Gespräch wird beendet …"</string>
+    <string name="ui_2aab605971" formatted="false">"Kein Anruf bestätigt. Bitte am Handy prüfen."</string>
+    <string name="ui_e7e0d24e32" formatted="false">"Gesprächszustand geändert. Bitte erneut prüfen."</string>
+    <string name="ui_8f47968cd7" formatted="false">"Mehrere Gespräche · Weitere Bedienung am Handy"</string>
+    <string name="ui_3885874855" formatted="false">"Mehrere Gespräche · Bedienung am Handy"</string>
+    <string name="ui_06b0209b23" formatted="false">"Verbindung / Gesprächszustand wird geprüft"</string>
+    <string name="ui_e311193b27" formatted="false">"Android-Telefonat"</string>
+    <string name="ui_a4c29dd0ee" formatted="false">"über verbundenes Handy"</string>
+    <string name="ui_088a8234eb" formatted="false">"über verbundenes Telefon"</string>
+    <string name="ui_85b94c41f3" formatted="false">"verbundenes Handy"</string>
+    <string name="ui_1aa36ab38b" formatted="false">"über "</string>
+    <string name="ui_1499277e89" formatted="false">"Zum Tastenfeld"</string>
+    <string name="ui_498843055d" formatted="false">"Zur Telefonübersicht"</string>
+    <string name="ui_d41967bdff" formatted="false">"Es läuft bereits ein Gespräch"</string>
+    <string name="ui_a7f20790ec" formatted="false">"Telefonverbindung wird geprüft"</string>
+    <string name="ui_204bfd041c" formatted="false">"Vorschau · Kein echter Anruf"</string>
+    <string name="ui_c3ae195191" formatted="false">"Aktuelles Telefon\n"</string>
+    <string name="ui_8d5d1e1583" formatted="false">"Kein Telefon ausgewählt"</string>
+    <string name="ui_26915946ab" formatted="false">"Kein Telefon verbunden"</string>
+    <string name="ui_db32c2b5c8" formatted="false">"Verbundenes Telefon"</string>
+    <string name="ui_f0152d77d2" formatted="false">"Telefon auswählen"</string>
+    <string name="ui_41d8f2d961" formatted="false">"Verbundenes Telefon auswählen"</string>
+    <string name="ui_7bee12f1f9" formatted="false">"Telefon wechseln?"</string>
+    <string name="ui_e89980fffa" formatted="false">"Telefon "</string>
+    <string name="ui_5c1f0e3788" formatted="false">"“ für Telefonfunktionen auswählen?"</string>
+    <string name="ui_590b6f1f88" formatted="false">"Verbinde das gewünschte Handy zunächst in der Geräteverwaltung der originalen Telefon-App. Danach kannst du es hier auswählen."</string>
+    <string name="ui_4bd5a1c847" formatted="false">"Automatisch verbinden"</string>
+    <string name="ui_8163040b9d" formatted="false">"Die P3 verbindet sich selbstständig mit einem bekannten Handy."</string>
+    <string name="ui_8b65ec4f40" formatted="false">"Anrufe automatisch annehmen"</string>
+    <string name="ui_40909a0a79" formatted="false">"Anrufe automatisch annehmen?"</string>
+    <string name="ui_b16cdea55d" formatted="false">"Nur auf Wunsch. Beim Einschalten hier: Rufannahme nach 5 Sekunden."</string>
+    <string name="ui_95c31a67e5" formatted="false">"Eingehende Anrufe werden nach 5 Sekunden ohne weiteres Antippen angenommen. Andere Personen im Fahrzeug können das Gespräch mithören."</string>
+    <string name="ui_ec1cffb021" formatted="false">"Zustand momentan nicht verfügbar"</string>
+    <string name="ui_f39dffbf22" formatted="false">"Als Standard-Telefon-App verwenden"</string>
+    <string name="ui_6a024f4517" formatted="false">"Standard-Telefon-App: aktiv"</string>
+    <string name="ui_20855a2cda" formatted="false">"Standardzuordnung auf diesem Gerät nicht verfügbar"</string>
+    <string name="ui_93577ee927" formatted="false">"Die Android-Zuordnung gilt für Telefon-Links. P3-eigene Telefon-Tasten können weiterhin die Original-App öffnen."</string>
+    <string name="ui_b8cd2b18a9" formatted="false">"Diese Firmware bietet keine Android-Standardzuordnung an"</string>
+    <string name="ui_10a6a6bb8d" formatted="false">"Unsere App ist bereits als Android-Telefon-App gewählt"</string>
+    <string name="ui_77a652257f" formatted="false">"Die Android-Auswahl ist hier nicht verfügbar"</string>
+    <string name="ui_0afc8ec534" formatted="false">"Anrufanzeige automatisch öffnen"</string>
+    <string name="ui_7d29f66f8d" formatted="false">"Eigene Anrufanzeige testen"</string>
+    <string name="ui_d9fb988602" formatted="false">"Eigene Anzeige über anderen Apps"</string>
+    <string name="ui_11014b3eea" formatted="false">"Android-Einstellungen öffnen"</string>
+    <string name="ui_638f22cb90" formatted="false">"Einstellungen nicht verfügbar"</string>
+    <string name="ui_abcad0f2a5" formatted="false">"Nur auf der P3 verfügbar"</string>
+    <string name="ui_ff6a6fcb08" formatted="false">"Test nur bei bestätigtem Ruhezustand möglich"</string>
+    <string name="ui_72b2780b43" formatted="false">"Zuerst die Bedienungshilfe für die Testansicht freigeben"</string>
+    <string name="ui_068c969813" formatted="false">"Zuerst die Bedienungshilfe für die Anrufanzeige freigeben"</string>
+    <string name="ui_86c4e3e81d" formatted="false">"Telefontaste öffnet Telefon-App"</string>
+    <string name="ui_7e3abeca62" formatted="false">"Kontakte verwaltest du auf deinem Handy. In dieser App kannst du sie ansehen und als Favoriten markieren.\n\nMusikwiedergabe und das Bearbeiten oder Löschen von Kontakten sind hier nicht vorgesehen.\n\nKontakt auswählen, Nummer prüfen und anschließend Anrufen antippen."</string>
+    <string name="ui_0ecf645352" formatted="false">"Kontakt antippen übernimmt eine Nummer ins Tastenfeld. Erst Anrufen startet die Wahl.\n\nFavoriten hinzufügen oder entfernen: den Stern 2 Sekunden halten. Loslassen oder Wegziehen bricht den Vorgang ab.\n\nDie Kontakte werden aus der gespeicherten Liste des ausgewählten Telefons gelesen. Die Anrufliste lässt sich unter Anrufe vom Handy aktualisieren.\n\nSterne werden ausschließlich in dieser App gespeichert. Die ursprüngliche Telefon-App bleibt unverändert."</string>
+    <string name="ui_5b12915290" formatted="false">"Über diesen Entwurf"</string>
+    <string name="ui_943c50dc62" formatted="false">"Telefon auf der P3"</string>
+    <string name="ui_6b692e3ac3" formatted="false">"Vorschau: Einstellungen werden nicht verändert"</string>
+    <string name="ui_135cebc0b1" formatted="false">"Vorschau: keine Daten auf dem Telefon verändert"</string>
+    <string name="ui_1bed8ba483" formatted="false">"Vorschau · Keine Systemänderung"</string>
+    <string name="ui_5402945073" formatted="false">"Beispiel"</string>
+    <string name="ui_592ca5ab0c" formatted="false">"Beispiel-Handy"</string>
+    <string name="ui_2b1a55d2f1" formatted="false">"Beispiel-Handy · ausgewählt\n\nHier erscheinen die mit der P3 verbundenen Telefone."</string>
+    <string name="ui_c710206bf2" formatted="false">"TESTANSICHT · endet nach 15 Sekunden"</string>
+    <string name="ui_c1a69501cf" formatted="false">"TESTANSICHT · keine echte Verbindung"</string>
+    <string name="ui_5ecfbf75f1" formatted="false">"Beispiel-Anruf"</string>
+    <string name="ui_5c5409dd98" formatted="false">"Eingehender Anruf · keine echte Verbindung"</string>
+    <string name="ui_89b8134f16" formatted="false">"Annehmen (Test)"</string>
+    <string name="ui_a7066a4bb4" formatted="false">"Gespräch (Simulation)"</string>
+    <string name="ui_440407d1f1" formatted="false">"Test beenden"</string>
+    <string name="ui_604ed4d423" formatted="false">"Dauer 00:00"</string>
+    <string name="ui_03b21e2fdf" formatted="false">"Dauer 00:04"</string>
+    <string name="ui_de69ba4e06" formatted="false">"Anrufanzeige konnte nicht geöffnet werden"</string>
+    <string name="ui_052bb07d9c" formatted="false">"Telefonansicht konnte nicht geöffnet werden"</string>
+    <string name="ui_06ef498ced" formatted="false">"Telefon – Anrufanzeige"</string>
+    <string name="ui_b04e675708" formatted="false">"Telefonbereitschaft"</string>
+    <string name="ui_58bb5fc779" formatted="false">"Telefonbereitschaft aktiv"</string>
+    <string name="ui_4efd436b1b" formatted="false">"Eingehende Anrufe"</string>
+    <string name="ui_ee2f3db3e0" formatted="false">"Eingehender Anruf · Zum Annehmen öffnen"</string>
+    <string name="ui_cd8becfa5b" formatted="false">"Gespräch · Zum Anzeigen öffnen"</string>
+    <string name="ui_e364158602" formatted="false">"Verbindung zur P3 wird geprüft …"</string>
+    <string name="ui_25c415871f" formatted="false">"P3-Telefondienst nicht verbunden"</string>
+    <string name="ui_e413f248cd" formatted="false">"P3-Telefondienst ist nicht erreichbar"</string>
+    <string name="ui_de62c03d44" formatted="false">"Dieser P3-Telefondienst ist nicht freigegeben"</string>
+    <string name="ui_00a69f9f2c" formatted="false">"P3-Telefondienst momentan nicht verfügbar"</string>
+    <string name="ui_d9578646a3" formatted="false">"Der P3-Telefondienst hat die Aktion nicht bestätigt. Bitte am Handy prüfen."</string>
+    <string name="ui_c9705b7338" formatted="false">"Anforderung an die P3 übergeben"</string>
+    <string name="ui_5873032538" formatted="false">"Es gibt bereits ein Android-Telefonat."</string>
+    <string name="ui_65f33cec44" formatted="false">"Bitte eine gültige Telefonnummer eingeben."</string>
+    <string name="ui_0348cfac25" formatted="false">"Ein Anruf wurde bereits angefordert. Bitte am Handy prüfen."</string>
+    <string name="ui_0e55eb8da7" formatted="false">"Es gibt bereits ein Gespräch. Bitte zuerst die Gesprächsansicht öffnen."</string>
+    <string name="ui_99abb97541" formatted="false">"Telefon nicht verbunden oder inzwischen gewechselt. Bitte erneut prüfen."</string>
+    <string name="ui_80edc282f8" formatted="false">"Die letzte Aktion wird noch verarbeitet."</string>
+    <string name="ui_61c744e2b7" formatted="false">"Mehrere Gespräche bitte direkt am Handy bedienen."</string>
+    <string name="ui_8dbb50e240" formatted="false">"Der Gesprächszustand hat sich geändert. Bitte erneut prüfen."</string>
+    <string name="ui_5b0241d691" formatted="false">"Diese Aktion passt nicht mehr zum Gespräch."</string>
+    <string name="ui_73f0bb1f42" formatted="false">"Einstellung übernommen"</string>
+    <string name="ui_0724004d56" formatted="false">"Änderung nicht bestätigt. Bitte den angezeigten Zustand prüfen."</string>
+    <string name="ui_bc5b705d29" formatted="false">"Abgleich konnte nicht gestartet werden."</string>
+    <string name="ui_6650214d69" formatted="false">"Bitte zuerst ein Telefon verbinden."</string>
+    <string name="ui_4d223165b1" formatted="false">"Es läuft bereits ein Abgleich. Bitte später erneut versuchen."</string>
+    <string name="ui_6f937f3688" formatted="false">"Abgleich gestartet"</string>
+    <string name="ui_39e137bacc" formatted="false">"Status nicht verfügbar"</string>
+    <string name="ui_699793ea1b" formatted="false">"P3 Ausschalten"</string>
+    <string name="ui_3e5af3d1b0" formatted="false">"Einstellungen"</string>
+    <string name="ui_3234b7ec67" formatted="false">"Erneut versuchen"</string>
+    <string name="ui_da91bfa7f8" formatted="false">"Systemmenü nicht verfügbar. Kein Neustart während eines Gesprächs."</string>
+    <string name="ui_18a9234e5d" formatted="false">"Systemmenü weiterhin nicht verfügbar"</string>
+    <string name="ui_eee0336efa" formatted="false">"Das Systemmenü ist momentan nicht verfügbar. Während eines Gesprächs oder solange der Telefonstatus noch geprüft wird, bleibt es gesperrt."</string>
+    <string name="ui_8fa55abdf6" formatted="false">"Zum Öffnen des Systemmenüs muss die Bedienungshilfe „CallPilot – Anrufanzeige“ eingeschaltet sein. Sie wird auch von unserer Telefon-App verwendet."</string>
+    <string name="ui_47781239ea" formatted="false">"Android benötigt dafür eine Bedienungshilfe-Freigabe für „CallPilot – Anrufanzeige“. Unsere Umsetzung liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus.\n\nNach der Freigabe hier erneut auf Testen tippen. Die Vorschau endet nach 15 Sekunden, kann keine echten Anrufe auslösen und schließt bei einem echten Anruf. Die Original-App bleibt aktiv.\n\nDie Freigabe lässt sich in den Android-Bedienungshilfen jederzeit ausschalten."</string>
+    <string name="ui_dd7ef93831" formatted="false">"CallPilot – Anrufanzeige"</string>
+    <string name="ui_7574b2010c" formatted="false">"Zeigt die eigene Anrufanzeige über anderen Apps. Liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus. Annehmen und Auflegen erfolgen ausschließlich durch Antippen. Eine gesonderte Testvorschau endet nach 15 Sekunden und löst keine Anrufe aus. Öffnet außerdem die Telefon-App bei erkanntem Telefonmenü-Befehl und auf Wunsch das System-Ausschaltmenü."</string>
+    <string name="overlay_description" formatted="false">"Zeigt die eigene Anrufanzeige über anderen Apps. Liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus. Annehmen und Auflegen erfolgen ausschließlich durch Antippen. Eine gesonderte Testvorschau endet nach 15 Sekunden und löst keine Anrufe aus. Öffnet außerdem die Telefon-App bei erkanntem Telefonmenü-Befehl und auf Wunsch das System-Ausschaltmenü."</string>
+    <plurals name="saved_contacts">
+        <item quantity="one">"%1$d gespeichert · A–Z"</item>
+        <item quantity="other">"%1$d gespeichert · A–Z"</item>
+    </plurals>
+    <plurals name="matches">
+        <item quantity="one">"%1$d Treffer"</item>
+        <item quantity="other">"%1$d Treffer"</item>
+    </plurals>
+    <plurals name="selected_contacts">
+        <item quantity="one">"%1$d ausgewählt"</item>
+        <item quantity="other">"%1$d ausgewählt"</item>
+    </plurals>
+    <plurals name="call_count">
+        <item quantity="one">"%1$d Anruf · Gespeicherte Liste · Neueste zuerst"</item>
+        <item quantity="other">"%1$d Anrufe · Gespeicherte Liste · Neueste zuerst"</item>
+    </plurals>
+    <plurals name="example_call_count">
+        <item quantity="one">"%1$d Beispielanruf · Neueste zuerst"</item>
+        <item quantity="other">"%1$d Beispielanrufe · Neueste zuerst"</item>
+    </plurals>
+    <string name="phone_switch_confirm">"„%1$s“ für Telefonfunktionen auswählen?"</string>
+</resources>

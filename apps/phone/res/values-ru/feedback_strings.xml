@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="feedback_title">Связаться</string>
+    <string name="feedback_contact" formatted="false">Адрес: %1$s\n\nОткроется редактируемый черновик письма. Контакты, номера телефонов и журналы не прикладываются автоматически.</string>
+    <string name="feedback_compose">Написать письмо</string>
+    <string name="feedback_copy">Скопировать адрес</string>
+    <string name="feedback_copied">Адрес скопирован</string>
+    <string name="feedback_no_mail">Почтовое приложение не найдено. Можно скопировать адрес.</string>
+    <string name="feedback_body" formatted="false">Версия приложения: %1$s\nAndroid: %2$s\nМодель устройства: %3$s\n\nАвтомобиль / экран:\n\nЧто произошло?\n\nКак повторить:\n\nОжидаемое поведение:\n</string>
+    <string name="feedback_explanation">Проблемы? Предложения? Благодарности? Поделитесь со мной своим мнением об этом приложении. Каждый отзыв помогает улучшить приложение или исправить ошибки. Спасибо за ваше участие!</string>
+    <string name="feedback_qr">Написать со смартфона — QR-код</string>
+    <string name="feedback_qr_hint">Отсканируйте камерой смартфона, чтобы написать письмо. Ничего не отправляется автоматически.</string>
+</resources>

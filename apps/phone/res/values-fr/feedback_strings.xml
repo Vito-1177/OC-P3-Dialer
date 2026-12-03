@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="feedback_title">Contact</string>
+    <string name="feedback_contact" formatted="false">Contact : %1$s\n\nOuvre un brouillon modifiable. Aucun contact, numéro de téléphone ou journal n’est joint automatiquement.</string>
+    <string name="feedback_compose">Rédiger un e-mail</string>
+    <string name="feedback_copy">Copier l’adresse</string>
+    <string name="feedback_copied">Adresse e-mail copiée</string>
+    <string name="feedback_no_mail">Aucune application e-mail trouvée. Vous pouvez copier l’adresse.</string>
+    <string name="feedback_body" formatted="false">Version : %1$s\nAndroid : %2$s\nModèle : %3$s\n\nVéhicule / écran :\n\nQue s’est-il passé ?\n\nÉtapes pour reproduire :\n\nComportement attendu :\n</string>
+    <string name="feedback_explanation">Des problèmes ? Des suggestions ? Des compliments ? Faites-moi part de votre avis sur cette application. Chaque retour aide à améliorer l’application ou à corriger des erreurs. Merci pour votre contribution !</string>
+    <string name="feedback_qr">Écrire avec le smartphone – code QR</string>
+    <string name="feedback_qr_hint">Scannez avec l’appareil photo du smartphone pour rédiger un e-mail. Aucun envoi automatique.</string>
+</resources>

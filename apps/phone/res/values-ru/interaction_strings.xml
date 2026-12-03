@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hold_add" formatted="false">Ещё %1$d с · В избранное: %2$s</string>
+    <string name="hold_remove" formatted="false">Ещё %1$d с · Убрать из избранного: %2$s</string>
+    <string name="favorite_added" formatted="false">Добавлено в избранное: %1$s</string>
+    <string name="favorite_removed" formatted="false">Удалено из избранного: %1$s</string>
+</resources>

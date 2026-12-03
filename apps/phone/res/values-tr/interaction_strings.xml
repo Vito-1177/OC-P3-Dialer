@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hold_add" formatted="false">%1$d sn daha · Favorilere ekle: %2$s</string>
+    <string name="hold_remove" formatted="false">%1$d sn daha · Favorilerden çıkar: %2$s</string>
+    <string name="favorite_added" formatted="false">Favorilere eklendi: %1$s</string>
+    <string name="favorite_removed" formatted="false">Favorilerden çıkarıldı: %1$s</string>
+</resources>

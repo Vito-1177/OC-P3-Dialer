@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_40314f8828" formatted="false">"Téléphone"</string>
+    <string name="ui_4a7fd0ffba" formatted="false">"Contacts"</string>
+    <string name="ui_9f50b3eb22" formatted="false">"Favoris"</string>
+    <string name="ui_584ddfa1c3" formatted="false">"Clavier"</string>
+    <string name="ui_d233a94d85" formatted="false">"Appels"</string>
+    <string name="ui_3789b70204" formatted="false">"Options"</string>
+    <string name="ui_45a93dfb0e" formatted="false">"Appeler"</string>
+    <string name="ui_c1c1e0405a" formatted="false">"Répondre"</string>
+    <string name="ui_6a0ac7965b" formatted="false">"Refuser"</string>
+    <string name="ui_3808f81c00" formatted="false">"Raccrocher"</string>
+    <string name="ui_07af7cb30f" formatted="false">"Annuler"</string>
+    <string name="ui_44424b1870" formatted="false">"Fermer"</string>
+    <string name="ui_5e8d360bae" formatted="false">"Compris"</string>
+    <string name="ui_2ac692f438" formatted="false">"Sélectionner"</string>
+    <string name="ui_c3fafa0bd0" formatted="false">"Activer"</string>
+    <string name="ui_87c65f265a" formatted="false">"Actualiser"</string>
+    <string name="ui_4c7a986ffe" formatted="false">"Tous"</string>
+    <string name="ui_4ce7ccfe90" formatted="false">"Sortants"</string>
+    <string name="ui_3e28138c2e" formatted="false">"Entrants"</string>
+    <string name="ui_d7a4517cb6" formatted="false">"Manqués"</string>
+    <string name="ui_7bb209425a" formatted="false">"Effacer"</string>
+    <string name="ui_eaf7d94356" formatted="false">"Vide"</string>
+    <string name="ui_7509cb8e19" formatted="false">"Nom ou numéro"</string>
+    <string name="ui_b48461ea6f" formatted="false">"Saisir un numéro"</string>
+    <string name="ui_2c7ecfa18f" formatted="false">"Effacer le dernier chiffre"</string>
+    <string name="ui_46be9f09e5" formatted="false">"Effacer tout le numéro"</string>
+    <string name="ui_9c273b021e" formatted="false">"Effacer la recherche"</string>
+    <string name="ui_f8d7274d5a" formatted="false">"0. Maintenir pour plus"</string>
+    <string name="ui_451470509e" formatted="false">"Étoile"</string>
+    <string name="ui_c5f6f6af5c" formatted="false">"Dièse"</string>
+    <string name="ui_b492a1b0cc" formatted="false">"Aucun numéro saisi"</string>
+    <string name="ui_4a789d53d5" formatted="false">"Numéro saisi : "</string>
+    <string name="ui_ced2d643a9" formatted="false">"Relire les contacts"</string>
+    <string name="ui_ad5a2fca9e" formatted="false">"Actualiser l’état du téléphone"</string>
+    <string name="ui_54a04f91fc" formatted="false">"Appels récents"</string>
+    <string name="ui_9708daecf0" formatted="false">"Actualiser les appels"</string>
+    <string name="ui_8e9898f7bb" formatted="false">"Actualiser les appels ?"</string>
+    <string name="ui_ec300ad4c0" formatted="false">"Chargement des appels…"</string>
+    <string name="ui_b2ed664785" formatted="false">"Lecture de la liste enregistrée…"</string>
+    <string name="ui_075ecb7f9d" formatted="false">"Synchronisation avec le téléphone…"</string>
+    <string name="ui_c62acaf1c9" formatted="false">"Synchronisation déjà en cours"</string>
+    <string name="ui_72c7495e4e" formatted="false">"État de synchronisation inconnu · Liste relue"</string>
+    <string name="ui_3f631b3e3d" formatted="false">"Le P3 recharge les appels récents du téléphone sélectionné et remplace sa liste locale. Rien n’est supprimé sur le téléphone."</string>
+    <string name="ui_d5295dd20b" formatted="false">"La liste des appels n’est pas lisible sur cet appareil."</string>
+    <string name="ui_715c62a846" formatted="false">"La liste des appels est inaccessible."</string>
+    <string name="ui_431dcb1b10" formatted="false">"Aucun appel correspondant enregistré.\nAppuyez sur ↻ pour actualiser la liste."</string>
+    <string name="ui_53c503256a" formatted="false">" appels · Liste enregistrée · Plus récents d’abord"</string>
+    <string name="ui_7e43d54e14" formatted="false">" exemples d’appels · Plus récents d’abord"</string>
+    <string name="ui_9568c072f5" formatted="false">" résultats"</string>
+    <string name="ui_4f002f0b3d" formatted="false">" enregistrés · A–Z"</string>
+    <string name="ui_d4dcf8adce" formatted="false">" sélectionné"</string>
+    <string name="ui_1175fd5b3f" formatted="false">" · Choisir un numéro"</string>
+    <string name="ui_e5aece045f" formatted="false">"Heure indisponible"</string>
+    <string name="ui_d0b00a9fad" formatted="false">"Inconnu"</string>
+    <string name="ui_dd2b6f5d1f" formatted="false">"Contact inconnu"</string>
+    <string name="ui_168860b649" formatted="false">"Appelant inconnu"</string>
+    <string name="ui_123a8e9b20" formatted="false">"Sans nom"</string>
+    <string name="ui_2cb4848b46" formatted="false">"Numéro indisponible"</string>
+    <string name="ui_50586cb100" formatted="false">"Numéro masqué / indisponible"</string>
+    <string name="ui_172132b034" formatted="false">"Aucun numéro enregistré"</string>
+    <string name="ui_fa7549534d" formatted="false">"Ce numéro ne peut pas être utilisé"</string>
+    <string name="ui_f0914a3d19" formatted="false">"Aucun numéro composable n’est enregistré pour cette entrée."</string>
+    <string name="ui_ac6bb8a6ab" formatted="false">"Vos favoris"</string>
+    <string name="ui_634ca5d6cb" formatted="false">"Modifier les favoris : maintenir l’étoile 2 secondes"</string>
+    <string name="ui_cb60c99910" formatted="false">"Maintenir l’étoile 2 secondes pour modifier"</string>
+    <string name="ui_9809aa214d" formatted="false">"Ajouter aux favoris : "</string>
+    <string name="ui_6a7da1388c" formatted="false">"Retirer des favoris : "</string>
+    <string name="ui_51e57a5a12" formatted="false">". Maintenir l’étoile 2 secondes."</string>
+    <string name="ui_a2bfb344a7" formatted="false">"Vos contacts favoris sont à une étoile de vous.\nAjoutez-les dans Contacts."</string>
+    <string name="ui_164d70feae" formatted="false">"Aucun contact enregistré."</string>
+    <string name="ui_c3d731a0dc" formatted="false">"Aucun contact correspondant."</string>
+    <string name="ui_e5a6c5ee11" formatted="false">"Chargement des contacts…"</string>
+    <string name="ui_a616ad21f3" formatted="false">"Lecture des contacts…"</string>
+    <string name="ui_8f3fb6b016" formatted="false">"Liste indisponible"</string>
+    <string name="ui_20222596b7" formatted="false">"La liste des contacts ne répond pas pour le moment."</string>
+    <string name="ui_09b241c0b1" formatted="false">"Les contacts enregistrés sont momentanément inaccessibles."</string>
+    <string name="ui_c64807c564" formatted="false">"L’accès aux contacts n’est pas autorisé sur cet appareil."</string>
+    <string name="ui_7203ff76ec" formatted="false">"Appel téléphonique"</string>
+    <string name="ui_3cd76eb7ac" formatted="false">"Appel"</string>
+    <string name="ui_1a0e5f0dad" formatted="false">"Appel · Aperçu"</string>
+    <string name="ui_8e38fb5c0b" formatted="false">"En communication"</string>
+    <string name="ui_43df471cf5" formatted="false">"Appel entrant"</string>
+    <string name="ui_edb39590fb" formatted="false">"Autre appel entrant"</string>
+    <string name="ui_df92a229d0" formatted="false">"Autre appel"</string>
+    <string name="ui_132a54b852" formatted="false">"Appel en attente"</string>
+    <string name="ui_0c4bb2306f" formatted="false">"Connexion en cours…"</string>
+    <string name="ui_557c31dd22" formatted="false">"Sonnerie chez le correspondant…"</string>
+    <string name="ui_4e1b6e7f05" formatted="false">"Vérification de l’état de l’appel…"</string>
+    <string name="ui_8318f305bf" formatted="false">"Vérification de l’état de l’appel"</string>
+    <string name="ui_afabaf01b2" formatted="false">"Appel demandé · Vérification de l’état…"</string>
+    <string name="ui_9c6e34e60c" formatted="false">"Afficher l’appel"</string>
+    <string name="ui_7a0aa22a0f" formatted="false">"Répondre à l’appel"</string>
+    <string name="ui_e7159df933" formatted="false">"Refuser l’appel"</string>
+    <string name="ui_0f4cd29e58" formatted="false">"Terminer l’appel"</string>
+    <string name="ui_49f6c56020" formatted="false">"Appel en cours"</string>
+    <string name="ui_9f9b2b84b1" formatted="false">"Durée "</string>
+    <string name="ui_30f7ec39db" formatted="false">"Appel terminé"</string>
+    <string name="ui_05ce173f4d" formatted="false">"Fin de l’appel…"</string>
+    <string name="ui_2aab605971" formatted="false">"Appel non confirmé. Vérifiez sur le téléphone."</string>
+    <string name="ui_e7e0d24e32" formatted="false">"L’état de l’appel a changé. Vérifiez à nouveau."</string>
+    <string name="ui_8f47968cd7" formatted="false">"Plusieurs appels · Utilisez le téléphone"</string>
+    <string name="ui_3885874855" formatted="false">"Plusieurs appels · Utilisez le téléphone"</string>
+    <string name="ui_06b0209b23" formatted="false">"Vérification de la connexion / de l’appel"</string>
+    <string name="ui_e311193b27" formatted="false">"Appel Android"</string>
+    <string name="ui_a4c29dd0ee" formatted="false">"via le téléphone connecté"</string>
+    <string name="ui_088a8234eb" formatted="false">"via le téléphone connecté"</string>
+    <string name="ui_85b94c41f3" formatted="false">"téléphone connecté"</string>
+    <string name="ui_1aa36ab38b" formatted="false">"via "</string>
+    <string name="ui_1499277e89" formatted="false">"Accéder au clavier"</string>
+    <string name="ui_498843055d" formatted="false">"Retour au téléphone"</string>
+    <string name="ui_d41967bdff" formatted="false">"Un appel est déjà en cours"</string>
+    <string name="ui_a7f20790ec" formatted="false">"Vérification de la connexion téléphonique"</string>
+    <string name="ui_204bfd041c" formatted="false">"Aperçu · Aucun appel réel"</string>
+    <string name="ui_c3ae195191" formatted="false">"Téléphone actuel\n"</string>
+    <string name="ui_8d5d1e1583" formatted="false">"Aucun téléphone sélectionné"</string>
+    <string name="ui_26915946ab" formatted="false">"Aucun téléphone connecté"</string>
+    <string name="ui_db32c2b5c8" formatted="false">"Téléphone connecté"</string>
+    <string name="ui_f0152d77d2" formatted="false">"Choisir un téléphone"</string>
+    <string name="ui_41d8f2d961" formatted="false">"Choisir un téléphone connecté"</string>
+    <string name="ui_7bee12f1f9" formatted="false">"Changer de téléphone ?"</string>
+    <string name="ui_e89980fffa" formatted="false">"Téléphone "</string>
+    <string name="ui_5c1f0e3788" formatted="false">"» pour les fonctions téléphoniques ?"</string>
+    <string name="ui_590b6f1f88" formatted="false">"Connectez d’abord le téléphone dans le gestionnaire d’appareils de l’application Téléphone d’origine. Vous pourrez ensuite le sélectionner ici."</string>
+    <string name="ui_4bd5a1c847" formatted="false">"Connexion automatique"</string>
+    <string name="ui_8163040b9d" formatted="false">"Le P3 se connecte automatiquement à un téléphone connu."</string>
+    <string name="ui_8b65ec4f40" formatted="false">"Réponse automatique"</string>
+    <string name="ui_40909a0a79" formatted="false">"Répondre automatiquement aux appels ?"</string>
+    <string name="ui_b16cdea55d" formatted="false">"Facultatif. Si activé ici : réponse après 5 secondes."</string>
+    <string name="ui_95c31a67e5" formatted="false">"Les appels entrants sont acceptés après 5 secondes sans autre action. Les autres personnes dans le véhicule peuvent entendre la conversation."</string>
+    <string name="ui_ec1cffb021" formatted="false">"État momentanément indisponible"</string>
+    <string name="ui_f39dffbf22" formatted="false">"Utiliser comme application Téléphone par défaut"</string>
+    <string name="ui_6a024f4517" formatted="false">"Application Téléphone par défaut : active"</string>
+    <string name="ui_20855a2cda" formatted="false">"Choix de l’application par défaut indisponible sur cet appareil"</string>
+    <string name="ui_93577ee927" formatted="false">"Le choix Android s’applique aux liens téléphoniques. Les touches du P3 peuvent encore ouvrir l’application d’origine."</string>
+    <string name="ui_b8cd2b18a9" formatted="false">"Ce micrologiciel ne permet pas de choisir l’application Android par défaut"</string>
+    <string name="ui_10a6a6bb8d" formatted="false">"Notre application est déjà choisie comme téléphone Android"</string>
+    <string name="ui_77a652257f" formatted="false">"Le choix de l’application Android est indisponible ici"</string>
+    <string name="ui_0afc8ec534" formatted="false">"Ouvrir automatiquement l’écran d’appel"</string>
+    <string name="ui_7d29f66f8d" formatted="false">"Tester notre écran d’appel"</string>
+    <string name="ui_d9fb988602" formatted="false">"Notre écran au-dessus des autres applications"</string>
+    <string name="ui_11014b3eea" formatted="false">"Ouvrir les paramètres Android"</string>
+    <string name="ui_638f22cb90" formatted="false">"Paramètres indisponibles"</string>
+    <string name="ui_abcad0f2a5" formatted="false">"Disponible uniquement sur le P3"</string>
+    <string name="ui_ff6a6fcb08" formatted="false">"Le test nécessite un téléphone confirmé au repos"</string>
+    <string name="ui_72b2780b43" formatted="false">"Activez d’abord l’accessibilité pour l’écran d’appel"</string>
+    <string name="ui_068c969813" formatted="false">"Activez d’abord l’accessibilité pour l’écran d’appel"</string>
+    <string name="ui_86c4e3e81d" formatted="false">"Touche Téléphone : ouvrir l’application"</string>
+    <string name="ui_7e3abeca62" formatted="false">"Gérez les contacts sur votre téléphone. Ici, vous pouvez les consulter et ajouter des favoris.\n\nLa lecture de musique et la modification ou suppression de contacts ne sont pas proposées.\n\nChoisissez un contact, vérifiez le numéro, puis appuyez sur Appeler."</string>
+    <string name="ui_0ecf645352" formatted="false">"Toucher un contact remplit le clavier. Seul Appeler lance l’appel.\n\nPour ajouter ou retirer un favori, maintenez l’étoile 2 secondes. Relâcher ou glisser ailleurs annule.\n\nLes contacts proviennent de la liste enregistrée du téléphone choisi. Actualisez les appels depuis le téléphone dans Appels.\n\nLes favoris sont enregistrés uniquement dans cette application. L’application d’origine reste inchangée."</string>
+    <string name="ui_5b12915290" formatted="false">"À propos de cette version"</string>
+    <string name="ui_943c50dc62" formatted="false">"Téléphone sur le P3"</string>
+    <string name="ui_6b692e3ac3" formatted="false">"Aperçu : les paramètres ne sont pas modifiés"</string>
+    <string name="ui_135cebc0b1" formatted="false">"Aperçu : aucune donnée du téléphone modifiée"</string>
+    <string name="ui_1bed8ba483" formatted="false">"Aperçu · Aucune modification du système"</string>
+    <string name="ui_5402945073" formatted="false">"Exemple"</string>
+    <string name="ui_592ca5ab0c" formatted="false">"Téléphone exemple"</string>
+    <string name="ui_2b1a55d2f1" formatted="false">"Téléphone exemple · sélectionné\n\nLes téléphones connectés au P3 apparaissent ici."</string>
+    <string name="ui_c710206bf2" formatted="false">"ÉCRAN TEST · fermeture après 15 secondes"</string>
+    <string name="ui_c1a69501cf" formatted="false">"ÉCRAN TEST · aucune connexion réelle"</string>
+    <string name="ui_5ecfbf75f1" formatted="false">"Exemple d’appel"</string>
+    <string name="ui_5c5409dd98" formatted="false">"Appel entrant · aucune connexion réelle"</string>
+    <string name="ui_89b8134f16" formatted="false">"Répondre (test)"</string>
+    <string name="ui_a7066a4bb4" formatted="false">"Appel (simulation)"</string>
+    <string name="ui_440407d1f1" formatted="false">"Terminer le test"</string>
+    <string name="ui_604ed4d423" formatted="false">"Durée 00:00"</string>
+    <string name="ui_03b21e2fdf" formatted="false">"Durée 00:04"</string>
+    <string name="ui_de69ba4e06" formatted="false">"Impossible d’ouvrir l’écran d’appel"</string>
+    <string name="ui_052bb07d9c" formatted="false">"Impossible d’ouvrir l’écran Téléphone"</string>
+    <string name="ui_06ef498ced" formatted="false">"Téléphone – Écran d’appel"</string>
+    <string name="ui_b04e675708" formatted="false">"Veille téléphonique"</string>
+    <string name="ui_58bb5fc779" formatted="false">"Veille téléphonique active"</string>
+    <string name="ui_4efd436b1b" formatted="false">"Appels entrants"</string>
+    <string name="ui_ee2f3db3e0" formatted="false">"Appel entrant · Ouvrir pour répondre"</string>
+    <string name="ui_cd8becfa5b" formatted="false">"Appel · Ouvrir pour afficher"</string>
+    <string name="ui_e364158602" formatted="false">"Vérification de la connexion au P3…"</string>
+    <string name="ui_25c415871f" formatted="false">"Service téléphonique P3 déconnecté"</string>
+    <string name="ui_e413f248cd" formatted="false">"Service téléphonique P3 inaccessible"</string>
+    <string name="ui_de62c03d44" formatted="false">"L’accès à ce service téléphonique P3 n’est pas autorisé"</string>
+    <string name="ui_00a69f9f2c" formatted="false">"Service téléphonique P3 momentanément indisponible"</string>
+    <string name="ui_d9578646a3" formatted="false">"Le service téléphonique P3 n’a pas confirmé l’action. Vérifiez sur le téléphone."</string>
+    <string name="ui_c9705b7338" formatted="false">"Demande transmise au P3"</string>
+    <string name="ui_5873032538" formatted="false">"Un appel Android est déjà en cours."</string>
+    <string name="ui_65f33cec44" formatted="false">"Veuillez saisir un numéro de téléphone valide."</string>
+    <string name="ui_0348cfac25" formatted="false">"Un appel a déjà été demandé. Vérifiez sur le téléphone."</string>
+    <string name="ui_0e55eb8da7" formatted="false">"Un appel est déjà en cours. Ouvrez d’abord l’écran d’appel."</string>
+    <string name="ui_99abb97541" formatted="false">"Téléphone déconnecté ou changé. Vérifiez à nouveau."</string>
+    <string name="ui_80edc282f8" formatted="false">"La dernière action est encore en cours de traitement."</string>
+    <string name="ui_61c744e2b7" formatted="false">"Gérez les appels multiples directement sur le téléphone."</string>
+    <string name="ui_8dbb50e240" formatted="false">"L’état de l’appel a changé. Vérifiez à nouveau."</string>
+    <string name="ui_5b0241d691" formatted="false">"Cette action ne correspond plus à l’état de l’appel."</string>
+    <string name="ui_73f0bb1f42" formatted="false">"Paramètre appliqué"</string>
+    <string name="ui_0724004d56" formatted="false">"Modification non confirmée. Vérifiez l’état affiché."</string>
+    <string name="ui_bc5b705d29" formatted="false">"Impossible de démarrer la synchronisation."</string>
+    <string name="ui_6650214d69" formatted="false">"Connectez d’abord un téléphone."</string>
+    <string name="ui_4d223165b1" formatted="false">"Une synchronisation est déjà en cours. Réessayez plus tard."</string>
+    <string name="ui_6f937f3688" formatted="false">"Synchronisation démarrée"</string>
+    <string name="ui_39e137bacc" formatted="false">"État indisponible"</string>
+    <string name="ui_699793ea1b" formatted="false">"Éteindre le P3"</string>
+    <string name="ui_3e5af3d1b0" formatted="false">"Paramètres"</string>
+    <string name="ui_3234b7ec67" formatted="false">"Réessayer"</string>
+    <string name="ui_da91bfa7f8" formatted="false">"Menu système indisponible. Le redémarrage est bloqué pendant un appel."</string>
+    <string name="ui_18a9234e5d" formatted="false">"Menu système toujours indisponible"</string>
+    <string name="ui_eee0336efa" formatted="false">"Le menu système est momentanément indisponible. Il reste bloqué pendant un appel ou la vérification de l’état du téléphone."</string>
+    <string name="ui_8fa55abdf6" formatted="false">"Pour ouvrir le menu système, activez le service d’accessibilité « CallPilot – Appels ». Notre application Téléphone l’utilise aussi."</string>
+    <string name="ui_47781239ea" formatted="false">"Android nécessite l’autorisation d’accessibilité pour « CallPilot – Appels ». Notre application ne lit pas le contenu de l’écran et n’effectue aucun appui automatique.\n\nAprès activation, relancez le test ici. L’aperçu se ferme après 15 secondes, ne peut pas passer d’appels réels et se ferme lors d’un appel réel. L’application d’origine reste active.\n\nVous pouvez désactiver cette autorisation dans les paramètres d’accessibilité Android."</string>
+    <string name="ui_dd7ef93831" formatted="false">"CallPilot – Appels"</string>
+    <string name="ui_7574b2010c" formatted="false">"Affiche notre écran d’appel au-dessus des autres applications. Ne lit pas le contenu de l’écran et n’effectue aucun appui automatique. Répondre et raccrocher nécessitent un appui. Un aperçu de test distinct se ferme après 15 secondes et ne peut pas passer d’appels. Ouvre aussi l’application Téléphone sur commande reconnue et le menu d’alimentation sur demande."</string>
+    <string name="overlay_description" formatted="false">"Affiche notre écran d’appel au-dessus des autres applications. Ne lit pas le contenu de l’écran et n’effectue aucun appui automatique. Répondre et raccrocher nécessitent un appui. Un aperçu de test distinct se ferme après 15 secondes et ne peut pas passer d’appels. Ouvre aussi l’application Téléphone sur commande reconnue et le menu d’alimentation sur demande."</string>
+    <plurals name="saved_contacts">
+        <item quantity="one">"%1$d enregistrés · A–Z"</item>
+        <item quantity="other">"%1$d enregistrés · A–Z"</item>
+    </plurals>
+    <plurals name="matches">
+        <item quantity="one">"%1$d résultat"</item>
+        <item quantity="other">"%1$d résultats"</item>
+    </plurals>
+    <plurals name="selected_contacts">
+        <item quantity="one">"%1$d sélectionné"</item>
+        <item quantity="other">"%1$d sélectionnés"</item>
+    </plurals>
+    <plurals name="call_count">
+        <item quantity="one">"%1$d appel · Liste enregistrée · Plus récents d’abord"</item>
+        <item quantity="other">"%1$d appels · Liste enregistrée · Plus récents d’abord"</item>
+    </plurals>
+    <plurals name="example_call_count">
+        <item quantity="one">"%1$d exemple d’appel · Plus récents d’abord"</item>
+        <item quantity="other">"%1$d exemples d’appels · Plus récents d’abord"</item>
+    </plurals>
+    <string name="phone_switch_confirm">"Utiliser « %1$s » pour les appels ?"</string>
+</resources>

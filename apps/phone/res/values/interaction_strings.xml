@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hold_add" formatted="false">Hold %1$d s · Add favourite: %2$s</string>
+    <string name="hold_remove" formatted="false">Hold %1$d s · Remove favourite: %2$s</string>
+    <string name="favorite_added" formatted="false">Favourite added: %1$s</string>
+    <string name="favorite_removed" formatted="false">Favourite removed: %1$s</string>
+</resources>

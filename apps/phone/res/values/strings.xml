@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_40314f8828" formatted="false">"Phone"</string>
+    <string name="ui_4a7fd0ffba" formatted="false">"Contacts"</string>
+    <string name="ui_9f50b3eb22" formatted="false">"Favourites"</string>
+    <string name="ui_584ddfa1c3" formatted="false">"Keypad"</string>
+    <string name="ui_d233a94d85" formatted="false">"Calls"</string>
+    <string name="ui_3789b70204" formatted="false">"Options"</string>
+    <string name="ui_45a93dfb0e" formatted="false">"Call"</string>
+    <string name="ui_c1c1e0405a" formatted="false">"Answer"</string>
+    <string name="ui_6a0ac7965b" formatted="false">"Decline"</string>
+    <string name="ui_3808f81c00" formatted="false">"End call"</string>
+    <string name="ui_07af7cb30f" formatted="false">"Cancel"</string>
+    <string name="ui_44424b1870" formatted="false">"Close"</string>
+    <string name="ui_5e8d360bae" formatted="false">"Got it"</string>
+    <string name="ui_2ac692f438" formatted="false">"Select"</string>
+    <string name="ui_c3fafa0bd0" formatted="false">"Enable"</string>
+    <string name="ui_87c65f265a" formatted="false">"Refresh"</string>
+    <string name="ui_4c7a986ffe" formatted="false">"All"</string>
+    <string name="ui_4ce7ccfe90" formatted="false">"Outgoing"</string>
+    <string name="ui_3e28138c2e" formatted="false">"Incoming"</string>
+    <string name="ui_d7a4517cb6" formatted="false">"Missed"</string>
+    <string name="ui_7bb209425a" formatted="false">"Clear"</string>
+    <string name="ui_eaf7d94356" formatted="false">"Empty"</string>
+    <string name="ui_7509cb8e19" formatted="false">"Name or number"</string>
+    <string name="ui_b48461ea6f" formatted="false">"Enter number"</string>
+    <string name="ui_2c7ecfa18f" formatted="false">"Delete last digit"</string>
+    <string name="ui_46be9f09e5" formatted="false">"Clear entire number"</string>
+    <string name="ui_9c273b021e" formatted="false">"Clear search"</string>
+    <string name="ui_f8d7274d5a" formatted="false">"0. Hold for plus"</string>
+    <string name="ui_451470509e" formatted="false">"Star"</string>
+    <string name="ui_c5f6f6af5c" formatted="false">"Hash"</string>
+    <string name="ui_b492a1b0cc" formatted="false">"No number entered"</string>
+    <string name="ui_4a789d53d5" formatted="false">"Entered number: "</string>
+    <string name="ui_ced2d643a9" formatted="false">"Reload contacts"</string>
+    <string name="ui_ad5a2fca9e" formatted="false">"Refresh phone status"</string>
+    <string name="ui_54a04f91fc" formatted="false">"Recent calls"</string>
+    <string name="ui_9708daecf0" formatted="false">"Refresh call history"</string>
+    <string name="ui_8e9898f7bb" formatted="false">"Refresh call history?"</string>
+    <string name="ui_ec300ad4c0" formatted="false">"Loading call history …"</string>
+    <string name="ui_b2ed664785" formatted="false">"Reading saved history …"</string>
+    <string name="ui_075ecb7f9d" formatted="false">"Syncing with phone …"</string>
+    <string name="ui_c62acaf1c9" formatted="false">"Sync already in progress"</string>
+    <string name="ui_72c7495e4e" formatted="false">"Sync status unknown · History reloaded"</string>
+    <string name="ui_3f631b3e3d" formatted="false">"The P3 reloads recent calls from the selected phone, replacing its local call history. Nothing is deleted on your phone."</string>
+    <string name="ui_d5295dd20b" formatted="false">"Call history cannot be read on this device."</string>
+    <string name="ui_715c62a846" formatted="false">"Call history is unavailable."</string>
+    <string name="ui_431dcb1b10" formatted="false">"No matching calls saved yet.\nTap ↻ to refresh the history."</string>
+    <string name="ui_53c503256a" formatted="false">" calls · Saved history · Newest first"</string>
+    <string name="ui_7e43d54e14" formatted="false">" sample calls · Newest first"</string>
+    <string name="ui_9568c072f5" formatted="false">" matches"</string>
+    <string name="ui_4f002f0b3d" formatted="false">" saved · A–Z"</string>
+    <string name="ui_d4dcf8adce" formatted="false">" selected"</string>
+    <string name="ui_1175fd5b3f" formatted="false">" · Choose number"</string>
+    <string name="ui_e5aece045f" formatted="false">"Time unavailable"</string>
+    <string name="ui_d0b00a9fad" formatted="false">"Unknown"</string>
+    <string name="ui_dd2b6f5d1f" formatted="false">"Unknown contact"</string>
+    <string name="ui_168860b649" formatted="false">"Unknown caller"</string>
+    <string name="ui_123a8e9b20" formatted="false">"Unnamed"</string>
+    <string name="ui_2cb4848b46" formatted="false">"Number unavailable"</string>
+    <string name="ui_50586cb100" formatted="false">"Withheld / unavailable number"</string>
+    <string name="ui_172132b034" formatted="false">"No number saved"</string>
+    <string name="ui_fa7549534d" formatted="false">"This number cannot be used"</string>
+    <string name="ui_f0914a3d19" formatted="false">"No dialable number is saved for this entry."</string>
+    <string name="ui_ac6bb8a6ab" formatted="false">"Your favourites"</string>
+    <string name="ui_634ca5d6cb" formatted="false">"Change favourites: hold star for 2 seconds"</string>
+    <string name="ui_cb60c99910" formatted="false">"Hold star for 2 seconds to change"</string>
+    <string name="ui_9809aa214d" formatted="false">"Add to favourites: "</string>
+    <string name="ui_6a7da1388c" formatted="false">"Remove favourite: "</string>
+    <string name="ui_51e57a5a12" formatted="false">". Hold star for 2 seconds."</string>
+    <string name="ui_a2bfb344a7" formatted="false">"Your favourite contacts are just a star away.\nMark them under Contacts."</string>
+    <string name="ui_164d70feae" formatted="false">"No contacts saved yet."</string>
+    <string name="ui_c3d731a0dc" formatted="false">"No matching contacts found."</string>
+    <string name="ui_e5a6c5ee11" formatted="false">"Loading contacts …"</string>
+    <string name="ui_a616ad21f3" formatted="false">"Reading contacts …"</string>
+    <string name="ui_8f3fb6b016" formatted="false">"List unavailable"</string>
+    <string name="ui_20222596b7" formatted="false">"Contacts are not responding right now."</string>
+    <string name="ui_09b241c0b1" formatted="false">"Saved contacts are currently unavailable."</string>
+    <string name="ui_c64807c564" formatted="false">"Contacts access is not available on this device."</string>
+    <string name="ui_7203ff76ec" formatted="false">"Phone call"</string>
+    <string name="ui_3cd76eb7ac" formatted="false">"Call"</string>
+    <string name="ui_1a0e5f0dad" formatted="false">"Call · Preview"</string>
+    <string name="ui_8e38fb5c0b" formatted="false">"In call"</string>
+    <string name="ui_43df471cf5" formatted="false">"Incoming call"</string>
+    <string name="ui_edb39590fb" formatted="false">"Another incoming call"</string>
+    <string name="ui_df92a229d0" formatted="false">"Other call"</string>
+    <string name="ui_132a54b852" formatted="false">"Call on hold"</string>
+    <string name="ui_0c4bb2306f" formatted="false">"Connecting …"</string>
+    <string name="ui_557c31dd22" formatted="false">"Ringing …"</string>
+    <string name="ui_4e1b6e7f05" formatted="false">"Checking call status …"</string>
+    <string name="ui_8318f305bf" formatted="false">"Checking call status"</string>
+    <string name="ui_afabaf01b2" formatted="false">"Call requested · Checking status …"</string>
+    <string name="ui_9c6e34e60c" formatted="false">"Show call"</string>
+    <string name="ui_7a0aa22a0f" formatted="false">"Answer call"</string>
+    <string name="ui_e7159df933" formatted="false">"Decline call"</string>
+    <string name="ui_0f4cd29e58" formatted="false">"End call"</string>
+    <string name="ui_49f6c56020" formatted="false">"Call in progress"</string>
+    <string name="ui_9f9b2b84b1" formatted="false">"Duration "</string>
+    <string name="ui_30f7ec39db" formatted="false">"Call ended"</string>
+    <string name="ui_05ce173f4d" formatted="false">"Ending call …"</string>
+    <string name="ui_2aab605971" formatted="false">"Call not confirmed. Please check your phone."</string>
+    <string name="ui_e7e0d24e32" formatted="false">"Call status changed. Please check again."</string>
+    <string name="ui_8f47968cd7" formatted="false">"Multiple calls · Use your phone"</string>
+    <string name="ui_3885874855" formatted="false">"Multiple calls · Use your phone"</string>
+    <string name="ui_06b0209b23" formatted="false">"Checking connection / call status"</string>
+    <string name="ui_e311193b27" formatted="false">"Android phone call"</string>
+    <string name="ui_a4c29dd0ee" formatted="false">"via connected phone"</string>
+    <string name="ui_088a8234eb" formatted="false">"via connected phone"</string>
+    <string name="ui_85b94c41f3" formatted="false">"connected phone"</string>
+    <string name="ui_1aa36ab38b" formatted="false">"via "</string>
+    <string name="ui_1499277e89" formatted="false">"Go to keypad"</string>
+    <string name="ui_498843055d" formatted="false">"Back to phone"</string>
+    <string name="ui_d41967bdff" formatted="false">"A call is already in progress"</string>
+    <string name="ui_a7f20790ec" formatted="false">"Checking phone connection"</string>
+    <string name="ui_204bfd041c" formatted="false">"Preview · No real call"</string>
+    <string name="ui_c3ae195191" formatted="false">"Current phone\n"</string>
+    <string name="ui_8d5d1e1583" formatted="false">"No phone selected"</string>
+    <string name="ui_26915946ab" formatted="false">"No phone connected"</string>
+    <string name="ui_db32c2b5c8" formatted="false">"Connected phone"</string>
+    <string name="ui_f0152d77d2" formatted="false">"Select phone"</string>
+    <string name="ui_41d8f2d961" formatted="false">"Select connected phone"</string>
+    <string name="ui_7bee12f1f9" formatted="false">"Switch phone?"</string>
+    <string name="ui_e89980fffa" formatted="false">"Phone "</string>
+    <string name="ui_5c1f0e3788" formatted="false">"” for phone functions?"</string>
+    <string name="ui_590b6f1f88" formatted="false">"First connect the phone in the original phone app’s device manager. Then you can select it here."</string>
+    <string name="ui_4bd5a1c847" formatted="false">"Auto-connect"</string>
+    <string name="ui_8163040b9d" formatted="false">"The P3 automatically connects to a known phone."</string>
+    <string name="ui_8b65ec4f40" formatted="false">"Auto-answer calls"</string>
+    <string name="ui_40909a0a79" formatted="false">"Automatically answer calls?"</string>
+    <string name="ui_b16cdea55d" formatted="false">"Optional. When enabled here: answer after 5 seconds."</string>
+    <string name="ui_95c31a67e5" formatted="false">"Incoming calls are answered after 5 seconds without another tap. Other people in the vehicle can hear the conversation."</string>
+    <string name="ui_ec1cffb021" formatted="false">"Status currently unavailable"</string>
+    <string name="ui_f39dffbf22" formatted="false">"Use as default phone app"</string>
+    <string name="ui_6a024f4517" formatted="false">"Default phone app: active"</string>
+    <string name="ui_20855a2cda" formatted="false">"Default app selection unavailable on this device"</string>
+    <string name="ui_93577ee927" formatted="false">"The Android default applies to phone links. P3 phone buttons may still open the original app."</string>
+    <string name="ui_b8cd2b18a9" formatted="false">"This firmware does not offer Android default app selection"</string>
+    <string name="ui_10a6a6bb8d" formatted="false">"Our app is already the default Android phone app"</string>
+    <string name="ui_77a652257f" formatted="false">"Android app selection is unavailable here"</string>
+    <string name="ui_0afc8ec534" formatted="false">"Open call screen automatically"</string>
+    <string name="ui_7d29f66f8d" formatted="false">"Test our call screen"</string>
+    <string name="ui_d9fb988602" formatted="false">"Our screen over other apps"</string>
+    <string name="ui_11014b3eea" formatted="false">"Open Android settings"</string>
+    <string name="ui_638f22cb90" formatted="false">"Settings unavailable"</string>
+    <string name="ui_abcad0f2a5" formatted="false">"Only available on the P3"</string>
+    <string name="ui_ff6a6fcb08" formatted="false">"Test requires confirmed idle phone status"</string>
+    <string name="ui_72b2780b43" formatted="false">"First enable accessibility for the call screen"</string>
+    <string name="ui_068c969813" formatted="false">"First enable accessibility for the call screen"</string>
+    <string name="ui_86c4e3e81d" formatted="false">"Phone button opens phone app"</string>
+    <string name="ui_7e3abeca62" formatted="false">"Manage contacts on your phone. Here you can view them and mark favourites.\n\nMusic playback and editing or deleting contacts are not available here.\n\nSelect a contact, check the number, then tap Call."</string>
+    <string name="ui_0ecf645352" formatted="false">"Tapping a contact fills the keypad. Only Call starts dialling.\n\nTo add or remove a favourite, hold the star for 2 seconds. Releasing or moving away cancels.\n\nContacts come from the selected phone’s saved list. Refresh call history from the phone under Calls.\n\nFavourites are saved only in this app. The original phone app is unchanged."</string>
+    <string name="ui_5b12915290" formatted="false">"About this version"</string>
+    <string name="ui_943c50dc62" formatted="false">"Phone on the P3"</string>
+    <string name="ui_6b692e3ac3" formatted="false">"Preview: settings are not changed"</string>
+    <string name="ui_135cebc0b1" formatted="false">"Preview: no phone data changed"</string>
+    <string name="ui_1bed8ba483" formatted="false">"Preview · No system changes"</string>
+    <string name="ui_5402945073" formatted="false">"Example"</string>
+    <string name="ui_592ca5ab0c" formatted="false">"Example phone"</string>
+    <string name="ui_2b1a55d2f1" formatted="false">"Example phone · selected\n\nPhones connected to the P3 appear here."</string>
+    <string name="ui_c710206bf2" formatted="false">"TEST SCREEN · closes after 15 seconds"</string>
+    <string name="ui_c1a69501cf" formatted="false">"TEST SCREEN · no real connection"</string>
+    <string name="ui_5ecfbf75f1" formatted="false">"Example call"</string>
+    <string name="ui_5c5409dd98" formatted="false">"Incoming call · no real connection"</string>
+    <string name="ui_89b8134f16" formatted="false">"Answer (test)"</string>
+    <string name="ui_a7066a4bb4" formatted="false">"Call (simulation)"</string>
+    <string name="ui_440407d1f1" formatted="false">"End test"</string>
+    <string name="ui_604ed4d423" formatted="false">"Duration 00:00"</string>
+    <string name="ui_03b21e2fdf" formatted="false">"Duration 00:04"</string>
+    <string name="ui_de69ba4e06" formatted="false">"Could not open call screen"</string>
+    <string name="ui_052bb07d9c" formatted="false">"Could not open phone screen"</string>
+    <string name="ui_06ef498ced" formatted="false">"Phone – Call screen"</string>
+    <string name="ui_b04e675708" formatted="false">"Phone standby"</string>
+    <string name="ui_58bb5fc779" formatted="false">"Phone standby active"</string>
+    <string name="ui_4efd436b1b" formatted="false">"Incoming calls"</string>
+    <string name="ui_ee2f3db3e0" formatted="false">"Incoming call · Open to answer"</string>
+    <string name="ui_cd8becfa5b" formatted="false">"Call · Open to view"</string>
+    <string name="ui_e364158602" formatted="false">"Checking P3 connection …"</string>
+    <string name="ui_25c415871f" formatted="false">"P3 phone service disconnected"</string>
+    <string name="ui_e413f248cd" formatted="false">"P3 phone service unreachable"</string>
+    <string name="ui_de62c03d44" formatted="false">"Access to this P3 phone service is not permitted"</string>
+    <string name="ui_00a69f9f2c" formatted="false">"P3 phone service temporarily unavailable"</string>
+    <string name="ui_d9578646a3" formatted="false">"The P3 phone service did not confirm the action. Please check your phone."</string>
+    <string name="ui_c9705b7338" formatted="false">"Request sent to P3"</string>
+    <string name="ui_5873032538" formatted="false">"An Android call is already in progress."</string>
+    <string name="ui_65f33cec44" formatted="false">"Please enter a valid phone number."</string>
+    <string name="ui_0348cfac25" formatted="false">"A call has already been requested. Please check your phone."</string>
+    <string name="ui_0e55eb8da7" formatted="false">"A call is already in progress. Please open the call screen first."</string>
+    <string name="ui_99abb97541" formatted="false">"Phone disconnected or changed. Please check again."</string>
+    <string name="ui_80edc282f8" formatted="false">"The last action is still being processed."</string>
+    <string name="ui_61c744e2b7" formatted="false">"Please manage multiple calls directly on your phone."</string>
+    <string name="ui_8dbb50e240" formatted="false">"The call status has changed. Please check again."</string>
+    <string name="ui_5b0241d691" formatted="false">"This action no longer matches the call state."</string>
+    <string name="ui_73f0bb1f42" formatted="false">"Setting applied"</string>
+    <string name="ui_0724004d56" formatted="false">"Change not confirmed. Please check the displayed status."</string>
+    <string name="ui_bc5b705d29" formatted="false">"Could not start sync."</string>
+    <string name="ui_6650214d69" formatted="false">"Please connect a phone first."</string>
+    <string name="ui_4d223165b1" formatted="false">"Sync already in progress. Please try again later."</string>
+    <string name="ui_6f937f3688" formatted="false">"Sync started"</string>
+    <string name="ui_39e137bacc" formatted="false">"Status unavailable"</string>
+    <string name="ui_699793ea1b" formatted="false">"P3 Power off"</string>
+    <string name="ui_3e5af3d1b0" formatted="false">"Settings"</string>
+    <string name="ui_3234b7ec67" formatted="false">"Try again"</string>
+    <string name="ui_da91bfa7f8" formatted="false">"System menu unavailable. Restart is blocked during calls."</string>
+    <string name="ui_18a9234e5d" formatted="false">"System menu still unavailable"</string>
+    <string name="ui_eee0336efa" formatted="false">"The system menu is currently unavailable. It is blocked during a call or while phone status is being checked."</string>
+    <string name="ui_8fa55abdf6" formatted="false">"To open the system menu, enable the “CallPilot – Call screen” accessibility service. Our phone app also uses it."</string>
+    <string name="ui_47781239ea" formatted="false">"Android requires accessibility permission for “CallPilot – Call screen”. Our implementation does not read screen content or perform automatic taps.\n\nAfter enabling it, tap Test here again. The preview closes after 15 seconds, cannot make real calls and closes when a real call arrives. The original app stays active.\n\nYou can disable this permission at any time in Android accessibility settings."</string>
+    <string name="ui_dd7ef93831" formatted="false">"CallPilot – Call screen"</string>
+    <string name="ui_7574b2010c" formatted="false">"Shows our call screen over other apps. Does not read screen content or perform automatic taps. Answering and ending calls require a tap. A separate test preview closes after 15 seconds and cannot make calls. Also opens the phone app on a recognised phone-menu button request and the system power menu on request."</string>
+    <string name="overlay_description" formatted="false">"Shows our call screen over other apps. Does not read screen content or perform automatic taps. Answering and ending calls require a tap. A separate test preview closes after 15 seconds and cannot make calls. Also opens the phone app on a recognised phone-menu button request and the system power menu on request."</string>
+    <plurals name="saved_contacts">
+        <item quantity="one">"%1$d saved · A–Z"</item>
+        <item quantity="other">"%1$d saved · A–Z"</item>
+    </plurals>
+    <plurals name="matches">
+        <item quantity="one">"%1$d match"</item>
+        <item quantity="other">"%1$d matches"</item>
+    </plurals>
+    <plurals name="selected_contacts">
+        <item quantity="one">"%1$d selected"</item>
+        <item quantity="other">"%1$d selected"</item>
+    </plurals>
+    <plurals name="call_count">
+        <item quantity="one">"%1$d call · Saved history · Newest first"</item>
+        <item quantity="other">"%1$d calls · Saved history · Newest first"</item>
+    </plurals>
+    <plurals name="example_call_count">
+        <item quantity="one">"%1$d sample call · Newest first"</item>
+        <item quantity="other">"%1$d sample calls · Newest first"</item>
+    </plurals>
+    <string name="phone_switch_confirm">"Use “%1$s” for phone calls?"</string>
+</resources>

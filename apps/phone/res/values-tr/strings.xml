@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_40314f8828" formatted="false">"Telefon"</string>
+    <string name="ui_4a7fd0ffba" formatted="false">"Kişiler"</string>
+    <string name="ui_9f50b3eb22" formatted="false">"Favoriler"</string>
+    <string name="ui_584ddfa1c3" formatted="false">"Tuş takımı"</string>
+    <string name="ui_d233a94d85" formatted="false">"Aramalar"</string>
+    <string name="ui_3789b70204" formatted="false">"Seçenekler"</string>
+    <string name="ui_45a93dfb0e" formatted="false">"Ara"</string>
+    <string name="ui_c1c1e0405a" formatted="false">"Yanıtla"</string>
+    <string name="ui_6a0ac7965b" formatted="false">"Reddet"</string>
+    <string name="ui_3808f81c00" formatted="false">"Bitir"</string>
+    <string name="ui_07af7cb30f" formatted="false">"İptal"</string>
+    <string name="ui_44424b1870" formatted="false">"Kapat"</string>
+    <string name="ui_5e8d360bae" formatted="false">"Anladım"</string>
+    <string name="ui_2ac692f438" formatted="false">"Seç"</string>
+    <string name="ui_c3fafa0bd0" formatted="false">"Etkinleştir"</string>
+    <string name="ui_87c65f265a" formatted="false">"Yenile"</string>
+    <string name="ui_4c7a986ffe" formatted="false">"Tümü"</string>
+    <string name="ui_4ce7ccfe90" formatted="false">"Giden"</string>
+    <string name="ui_3e28138c2e" formatted="false">"Gelen"</string>
+    <string name="ui_d7a4517cb6" formatted="false">"Cevapsız"</string>
+    <string name="ui_7bb209425a" formatted="false">"Temizle"</string>
+    <string name="ui_eaf7d94356" formatted="false">"Boş"</string>
+    <string name="ui_7509cb8e19" formatted="false">"Ad veya numara"</string>
+    <string name="ui_b48461ea6f" formatted="false">"Numara girin"</string>
+    <string name="ui_2c7ecfa18f" formatted="false">"Son rakamı sil"</string>
+    <string name="ui_46be9f09e5" formatted="false">"Numaranın tamamını sil"</string>
+    <string name="ui_9c273b021e" formatted="false">"Aramayı temizle"</string>
+    <string name="ui_f8d7274d5a" formatted="false">"0. Artı için basılı tutun"</string>
+    <string name="ui_451470509e" formatted="false">"Yıldız"</string>
+    <string name="ui_c5f6f6af5c" formatted="false">"Kare"</string>
+    <string name="ui_b492a1b0cc" formatted="false">"Henüz numara girilmedi"</string>
+    <string name="ui_4a789d53d5" formatted="false">"Girilen numara: "</string>
+    <string name="ui_ced2d643a9" formatted="false">"Kişileri yeniden yükle"</string>
+    <string name="ui_ad5a2fca9e" formatted="false">"Telefon durumunu yenile"</string>
+    <string name="ui_54a04f91fc" formatted="false">"Son aramalar"</string>
+    <string name="ui_9708daecf0" formatted="false">"Arama geçmişini yenile"</string>
+    <string name="ui_8e9898f7bb" formatted="false">"Arama geçmişi yenilensin mi?"</string>
+    <string name="ui_ec300ad4c0" formatted="false">"Arama geçmişi yükleniyor…"</string>
+    <string name="ui_b2ed664785" formatted="false">"Kayıtlı liste okunuyor…"</string>
+    <string name="ui_075ecb7f9d" formatted="false">"Telefonla eşitleniyor…"</string>
+    <string name="ui_c62acaf1c9" formatted="false">"Eşitleme zaten sürüyor"</string>
+    <string name="ui_72c7495e4e" formatted="false">"Eşitleme durumu belirsiz · Liste yeniden okundu"</string>
+    <string name="ui_3f631b3e3d" formatted="false">"P3, seçili telefondan son aramaları yeniden yükler ve kendi yerel listesini değiştirir. Telefonda hiçbir şey silinmez."</string>
+    <string name="ui_d5295dd20b" formatted="false">"Bu cihazda arama geçmişi okunamıyor."</string>
+    <string name="ui_715c62a846" formatted="false">"Arama geçmişine erişilemiyor."</string>
+    <string name="ui_431dcb1b10" formatted="false">"Henüz eşleşen arama kaydı yok.\nListeyi yenilemek için ↻ simgesine dokunun."</string>
+    <string name="ui_53c503256a" formatted="false">" arama · Kayıtlı liste · En yeniler önce"</string>
+    <string name="ui_7e43d54e14" formatted="false">" örnek arama · En yeniler önce"</string>
+    <string name="ui_9568c072f5" formatted="false">" sonuç"</string>
+    <string name="ui_4f002f0b3d" formatted="false">" kayıtlı · A–Z"</string>
+    <string name="ui_d4dcf8adce" formatted="false">" seçili"</string>
+    <string name="ui_1175fd5b3f" formatted="false">" · Numara seçin"</string>
+    <string name="ui_e5aece045f" formatted="false">"Saat bilgisi yok"</string>
+    <string name="ui_d0b00a9fad" formatted="false">"Bilinmiyor"</string>
+    <string name="ui_dd2b6f5d1f" formatted="false">"Bilinmeyen kişi"</string>
+    <string name="ui_168860b649" formatted="false">"Bilinmeyen arayan"</string>
+    <string name="ui_123a8e9b20" formatted="false">"Adsız"</string>
+    <string name="ui_2cb4848b46" formatted="false">"Numara bilgisi yok"</string>
+    <string name="ui_50586cb100" formatted="false">"Gizli / kullanılamayan numara"</string>
+    <string name="ui_172132b034" formatted="false">"Kayıtlı numara yok"</string>
+    <string name="ui_fa7549534d" formatted="false">"Bu numara kullanılamıyor"</string>
+    <string name="ui_f0914a3d19" formatted="false">"Bu kayıt için aranabilir bir numara yok."</string>
+    <string name="ui_ac6bb8a6ab" formatted="false">"Favorileriniz"</string>
+    <string name="ui_634ca5d6cb" formatted="false">"Favorileri değiştir: yıldıza 2 saniye basılı tutun"</string>
+    <string name="ui_cb60c99910" formatted="false">"Değiştirmek için yıldıza 2 saniye basılı tutun"</string>
+    <string name="ui_9809aa214d" formatted="false">"Favorilere ekle: "</string>
+    <string name="ui_6a7da1388c" formatted="false">"Favorilerden çıkar: "</string>
+    <string name="ui_51e57a5a12" formatted="false">". Yıldıza 2 saniye basılı tutun."</string>
+    <string name="ui_a2bfb344a7" formatted="false">"Favori kişileriniz bir yıldız kadar yakın.\nKişiler bölümünde işaretleyin."</string>
+    <string name="ui_164d70feae" formatted="false">"Henüz kayıtlı kişi yok."</string>
+    <string name="ui_c3d731a0dc" formatted="false">"Eşleşen kişi bulunamadı."</string>
+    <string name="ui_e5a6c5ee11" formatted="false">"Kişiler yükleniyor…"</string>
+    <string name="ui_a616ad21f3" formatted="false">"Kişiler okunuyor…"</string>
+    <string name="ui_8f3fb6b016" formatted="false">"Liste kullanılamıyor"</string>
+    <string name="ui_20222596b7" formatted="false">"Kişi listesi şu anda yanıt vermiyor."</string>
+    <string name="ui_09b241c0b1" formatted="false">"Kayıtlı kişilere şu anda erişilemiyor."</string>
+    <string name="ui_c64807c564" formatted="false">"Bu cihazda kişi listesine erişim izni yok."</string>
+    <string name="ui_7203ff76ec" formatted="false">"Telefon görüşmesi"</string>
+    <string name="ui_3cd76eb7ac" formatted="false">"Görüşme"</string>
+    <string name="ui_1a0e5f0dad" formatted="false">"Görüşme · Önizleme"</string>
+    <string name="ui_8e38fb5c0b" formatted="false">"Görüşmede"</string>
+    <string name="ui_43df471cf5" formatted="false">"Gelen arama"</string>
+    <string name="ui_edb39590fb" formatted="false">"Başka bir gelen arama"</string>
+    <string name="ui_df92a229d0" formatted="false">"Diğer arama"</string>
+    <string name="ui_132a54b852" formatted="false">"Görüşme beklemede"</string>
+    <string name="ui_0c4bb2306f" formatted="false">"Bağlanıyor…"</string>
+    <string name="ui_557c31dd22" formatted="false">"Karşı tarafın telefonu çalıyor…"</string>
+    <string name="ui_4e1b6e7f05" formatted="false">"Görüşme durumu kontrol ediliyor…"</string>
+    <string name="ui_8318f305bf" formatted="false">"Görüşme durumu kontrol ediliyor"</string>
+    <string name="ui_afabaf01b2" formatted="false">"Arama istendi · Durum kontrol ediliyor…"</string>
+    <string name="ui_9c6e34e60c" formatted="false">"Görüşmeyi göster"</string>
+    <string name="ui_7a0aa22a0f" formatted="false">"Aramayı yanıtla"</string>
+    <string name="ui_e7159df933" formatted="false">"Aramayı reddet"</string>
+    <string name="ui_0f4cd29e58" formatted="false">"Görüşmeyi bitir"</string>
+    <string name="ui_49f6c56020" formatted="false">"Görüşme sürüyor"</string>
+    <string name="ui_9f9b2b84b1" formatted="false">"Süre "</string>
+    <string name="ui_30f7ec39db" formatted="false">"Görüşme sona erdi"</string>
+    <string name="ui_05ce173f4d" formatted="false">"Görüşme sonlandırılıyor…"</string>
+    <string name="ui_2aab605971" formatted="false">"Arama doğrulanmadı. Lütfen telefonu kontrol edin."</string>
+    <string name="ui_e7e0d24e32" formatted="false">"Görüşme durumu değişti. Lütfen yeniden kontrol edin."</string>
+    <string name="ui_8f47968cd7" formatted="false">"Birden çok görüşme · Telefonu kullanın"</string>
+    <string name="ui_3885874855" formatted="false">"Birden çok görüşme · Telefonu kullanın"</string>
+    <string name="ui_06b0209b23" formatted="false">"Bağlantı / görüşme durumu kontrol ediliyor"</string>
+    <string name="ui_e311193b27" formatted="false">"Android telefon görüşmesi"</string>
+    <string name="ui_a4c29dd0ee" formatted="false">"bağlı telefon üzerinden"</string>
+    <string name="ui_088a8234eb" formatted="false">"bağlı telefon üzerinden"</string>
+    <string name="ui_85b94c41f3" formatted="false">"bağlı telefon"</string>
+    <string name="ui_1aa36ab38b" formatted="false">"üzerinden: "</string>
+    <string name="ui_1499277e89" formatted="false">"Tuş takımına git"</string>
+    <string name="ui_498843055d" formatted="false">"Telefon ekranına dön"</string>
+    <string name="ui_d41967bdff" formatted="false">"Zaten bir görüşme sürüyor"</string>
+    <string name="ui_a7f20790ec" formatted="false">"Telefon bağlantısı kontrol ediliyor"</string>
+    <string name="ui_204bfd041c" formatted="false">"Önizleme · Gerçek arama yok"</string>
+    <string name="ui_c3ae195191" formatted="false">"Geçerli telefon\n"</string>
+    <string name="ui_8d5d1e1583" formatted="false">"Telefon seçilmedi"</string>
+    <string name="ui_26915946ab" formatted="false">"Bağlı telefon yok"</string>
+    <string name="ui_db32c2b5c8" formatted="false">"Bağlı telefon"</string>
+    <string name="ui_f0152d77d2" formatted="false">"Telefon seç"</string>
+    <string name="ui_41d8f2d961" formatted="false">"Bağlı telefonu seç"</string>
+    <string name="ui_7bee12f1f9" formatted="false">"Telefon değiştirilsin mi?"</string>
+    <string name="ui_e89980fffa" formatted="false">"Telefon "</string>
+    <string name="ui_5c1f0e3788" formatted="false">"” telefon işlevleri için seçilsin mi?"</string>
+    <string name="ui_590b6f1f88" formatted="false">"Önce asıl telefon uygulamasının cihaz yönetiminden telefonu bağlayın. Ardından burada seçebilirsiniz."</string>
+    <string name="ui_4bd5a1c847" formatted="false">"Otomatik bağlan"</string>
+    <string name="ui_8163040b9d" formatted="false">"P3, bilinen bir telefona otomatik bağlanır."</string>
+    <string name="ui_8b65ec4f40" formatted="false">"Aramaları otomatik yanıtla"</string>
+    <string name="ui_40909a0a79" formatted="false">"Aramalar otomatik yanıtlansın mı?"</string>
+    <string name="ui_b16cdea55d" formatted="false">"İsteğe bağlı. Buradan etkinleştirilirse 5 saniye sonra yanıtlanır."</string>
+    <string name="ui_95c31a67e5" formatted="false">"Gelen aramalar başka bir dokunuş olmadan 5 saniye sonra yanıtlanır. Araçtaki diğer kişiler görüşmeyi duyabilir."</string>
+    <string name="ui_ec1cffb021" formatted="false">"Durum şu anda kullanılamıyor"</string>
+    <string name="ui_f39dffbf22" formatted="false">"Varsayılan telefon uygulaması yap"</string>
+    <string name="ui_6a024f4517" formatted="false">"Varsayılan telefon uygulaması: etkin"</string>
+    <string name="ui_20855a2cda" formatted="false">"Bu cihazda varsayılan uygulama seçimi yok"</string>
+    <string name="ui_93577ee927" formatted="false">"Android varsayılanı telefon bağlantıları için geçerlidir. P3 telefon tuşları asıl uygulamayı açabilir."</string>
+    <string name="ui_b8cd2b18a9" formatted="false">"Bu yazılım Android varsayılan uygulama seçimini sunmuyor"</string>
+    <string name="ui_10a6a6bb8d" formatted="false">"Uygulamamız zaten Android telefon uygulaması olarak seçili"</string>
+    <string name="ui_77a652257f" formatted="false">"Android uygulama seçimi burada kullanılamıyor"</string>
+    <string name="ui_0afc8ec534" formatted="false">"Görüşme ekranını otomatik aç"</string>
+    <string name="ui_7d29f66f8d" formatted="false">"Görüşme ekranımızı dene"</string>
+    <string name="ui_d9fb988602" formatted="false">"Diğer uygulamaların üzerinde göster"</string>
+    <string name="ui_11014b3eea" formatted="false">"Android ayarlarını aç"</string>
+    <string name="ui_638f22cb90" formatted="false">"Ayarlar kullanılamıyor"</string>
+    <string name="ui_abcad0f2a5" formatted="false">"Yalnızca P3 üzerinde kullanılabilir"</string>
+    <string name="ui_ff6a6fcb08" formatted="false">"Test için telefonun boşta olduğu doğrulanmalıdır"</string>
+    <string name="ui_72b2780b43" formatted="false">"Önce görüşme ekranı erişilebilirliğini etkinleştirin"</string>
+    <string name="ui_068c969813" formatted="false">"Önce görüşme ekranı erişilebilirliğini etkinleştirin"</string>
+    <string name="ui_86c4e3e81d" formatted="false">"Telefon tuşu telefon uygulamasını açar"</string>
+    <string name="ui_7e3abeca62" formatted="false">"Kişileri telefonunuzdan yönetin. Burada görüntüleyebilir ve favori olarak işaretleyebilirsiniz.\n\nMüzik çalma, kişi düzenleme veya silme burada sunulmaz.\n\nBir kişi seçin, numarayı kontrol edin ve Ara düğmesine dokunun."</string>
+    <string name="ui_0ecf645352" formatted="false">"Bir kişiye dokunmak numarayı tuş takımına aktarır. Yalnızca Ara düğmesi aramayı başlatır.\n\nFavori eklemek veya çıkarmak için yıldıza 2 saniye basılı tutun. Bırakmak veya parmağı uzaklaştırmak işlemi iptal eder.\n\nKişiler seçili telefonun kayıtlı listesinden okunur. Aramalar bölümünde geçmişi telefondan yenileyebilirsiniz.\n\nFavoriler yalnızca bu uygulamada saklanır. Asıl telefon uygulaması değişmez."</string>
+    <string name="ui_5b12915290" formatted="false">"Bu sürüm hakkında"</string>
+    <string name="ui_943c50dc62" formatted="false">"P3 üzerinde telefon"</string>
+    <string name="ui_6b692e3ac3" formatted="false">"Önizleme: ayarlar değiştirilmez"</string>
+    <string name="ui_135cebc0b1" formatted="false">"Önizleme: telefondaki veriler değiştirilmez"</string>
+    <string name="ui_1bed8ba483" formatted="false">"Önizleme · Sistem değişikliği yok"</string>
+    <string name="ui_5402945073" formatted="false">"Örnek"</string>
+    <string name="ui_592ca5ab0c" formatted="false">"Örnek telefon"</string>
+    <string name="ui_2b1a55d2f1" formatted="false">"Örnek telefon · seçili\n\nP3’e bağlı telefonlar burada görünür."</string>
+    <string name="ui_c710206bf2" formatted="false">"TEST EKRANI · 15 saniye sonra kapanır"</string>
+    <string name="ui_c1a69501cf" formatted="false">"TEST EKRANI · gerçek bağlantı yok"</string>
+    <string name="ui_5ecfbf75f1" formatted="false">"Örnek arama"</string>
+    <string name="ui_5c5409dd98" formatted="false">"Gelen arama · gerçek bağlantı yok"</string>
+    <string name="ui_89b8134f16" formatted="false">"Yanıtla (test)"</string>
+    <string name="ui_a7066a4bb4" formatted="false">"Görüşme (simülasyon)"</string>
+    <string name="ui_440407d1f1" formatted="false">"Testi bitir"</string>
+    <string name="ui_604ed4d423" formatted="false">"Süre 00:00"</string>
+    <string name="ui_03b21e2fdf" formatted="false">"Süre 00:04"</string>
+    <string name="ui_de69ba4e06" formatted="false">"Görüşme ekranı açılamadı"</string>
+    <string name="ui_052bb07d9c" formatted="false">"Telefon ekranı açılamadı"</string>
+    <string name="ui_06ef498ced" formatted="false">"Telefon – Görüşme ekranı"</string>
+    <string name="ui_b04e675708" formatted="false">"Telefon bekleme"</string>
+    <string name="ui_58bb5fc779" formatted="false">"Telefon bekleme etkin"</string>
+    <string name="ui_4efd436b1b" formatted="false">"Gelen aramalar"</string>
+    <string name="ui_ee2f3db3e0" formatted="false">"Gelen arama · Yanıtlamak için açın"</string>
+    <string name="ui_cd8becfa5b" formatted="false">"Görüşme · Görmek için açın"</string>
+    <string name="ui_e364158602" formatted="false">"P3 bağlantısı kontrol ediliyor…"</string>
+    <string name="ui_25c415871f" formatted="false">"P3 telefon hizmeti bağlı değil"</string>
+    <string name="ui_e413f248cd" formatted="false">"P3 telefon hizmetine erişilemiyor"</string>
+    <string name="ui_de62c03d44" formatted="false">"Bu P3 telefon hizmetine erişim izni yok"</string>
+    <string name="ui_00a69f9f2c" formatted="false">"P3 telefon hizmeti şu anda kullanılamıyor"</string>
+    <string name="ui_d9578646a3" formatted="false">"P3 telefon hizmeti işlemi doğrulamadı. Lütfen telefonu kontrol edin."</string>
+    <string name="ui_c9705b7338" formatted="false">"İstek P3’e iletildi"</string>
+    <string name="ui_5873032538" formatted="false">"Zaten bir Android görüşmesi sürüyor."</string>
+    <string name="ui_65f33cec44" formatted="false">"Lütfen geçerli bir telefon numarası girin."</string>
+    <string name="ui_0348cfac25" formatted="false">"Zaten bir arama istendi. Lütfen telefonu kontrol edin."</string>
+    <string name="ui_0e55eb8da7" formatted="false">"Zaten bir görüşme sürüyor. Lütfen önce görüşme ekranını açın."</string>
+    <string name="ui_99abb97541" formatted="false">"Telefon bağlı değil veya değişti. Lütfen yeniden kontrol edin."</string>
+    <string name="ui_80edc282f8" formatted="false">"Son işlem hâlâ işleniyor."</string>
+    <string name="ui_61c744e2b7" formatted="false">"Birden çok görüşmeyi lütfen doğrudan telefondan yönetin."</string>
+    <string name="ui_8dbb50e240" formatted="false">"Görüşme durumu değişti. Lütfen yeniden kontrol edin."</string>
+    <string name="ui_5b0241d691" formatted="false">"Bu işlem artık görüşme durumuna uygun değil."</string>
+    <string name="ui_73f0bb1f42" formatted="false">"Ayar uygulandı"</string>
+    <string name="ui_0724004d56" formatted="false">"Değişiklik doğrulanmadı. Lütfen gösterilen durumu kontrol edin."</string>
+    <string name="ui_bc5b705d29" formatted="false">"Eşitleme başlatılamadı."</string>
+    <string name="ui_6650214d69" formatted="false">"Lütfen önce bir telefon bağlayın."</string>
+    <string name="ui_4d223165b1" formatted="false">"Zaten bir eşitleme sürüyor. Lütfen daha sonra yeniden deneyin."</string>
+    <string name="ui_6f937f3688" formatted="false">"Eşitleme başlatıldı"</string>
+    <string name="ui_39e137bacc" formatted="false">"Durum kullanılamıyor"</string>
+    <string name="ui_699793ea1b" formatted="false">"P3 Kapat"</string>
+    <string name="ui_3e5af3d1b0" formatted="false">"Ayarlar"</string>
+    <string name="ui_3234b7ec67" formatted="false">"Yeniden dene"</string>
+    <string name="ui_da91bfa7f8" formatted="false">"Sistem menüsü kullanılamıyor. Görüşme sırasında yeniden başlatılamaz."</string>
+    <string name="ui_18a9234e5d" formatted="false">"Sistem menüsü hâlâ kullanılamıyor"</string>
+    <string name="ui_eee0336efa" formatted="false">"Sistem menüsü şu anda kullanılamıyor. Görüşme sırasında veya telefon durumu kontrol edilirken kilitli kalır."</string>
+    <string name="ui_8fa55abdf6" formatted="false">"Sistem menüsünü açmak için “CallPilot – Görüşme” erişilebilirlik hizmetini etkinleştirin. Telefon uygulamamız da bu hizmeti kullanır."</string>
+    <string name="ui_47781239ea" formatted="false">"Android, “CallPilot – Görüşme” için erişilebilirlik izni gerektirir. Uygulamamız ekran içeriğini okumaz ve otomatik dokunuş yapmaz.\n\nİzni verdikten sonra burada testi yeniden başlatın. Önizleme 15 saniye sonra kapanır, gerçek arama başlatamaz ve gerçek arama geldiğinde kapanır. Asıl uygulama etkin kalır.\n\nİzni Android erişilebilirlik ayarlarından istediğiniz zaman kapatabilirsiniz."</string>
+    <string name="ui_dd7ef93831" formatted="false">"CallPilot – Görüşme"</string>
+    <string name="ui_7574b2010c" formatted="false">"Görüşme ekranımızı diğer uygulamaların üzerinde gösterir. Ekran içeriğini okumaz ve otomatik dokunuş yapmaz. Yanıtlama ve bitirme için dokunmak gerekir. Ayrı test önizlemesi 15 saniye sonra kapanır ve arama yapamaz. Ayrıca tanınan telefon menüsü tuşuyla telefon uygulamasını ve istek üzerine güç menüsünü açar."</string>
+    <string name="overlay_description" formatted="false">"Görüşme ekranımızı diğer uygulamaların üzerinde gösterir. Ekran içeriğini okumaz ve otomatik dokunuş yapmaz. Yanıtlama ve bitirme için dokunmak gerekir. Ayrı test önizlemesi 15 saniye sonra kapanır ve arama yapamaz. Ayrıca tanınan telefon menüsü tuşuyla telefon uygulamasını ve istek üzerine güç menüsünü açar."</string>
+    <plurals name="saved_contacts">
+        <item quantity="one">"%1$d kayıtlı · A–Z"</item>
+        <item quantity="other">"%1$d kayıtlı · A–Z"</item>
+    </plurals>
+    <plurals name="matches">
+        <item quantity="one">"%1$d sonuç"</item>
+        <item quantity="other">"%1$d sonuç"</item>
+    </plurals>
+    <plurals name="selected_contacts">
+        <item quantity="one">"%1$d seçili"</item>
+        <item quantity="other">"%1$d seçili"</item>
+    </plurals>
+    <plurals name="call_count">
+        <item quantity="one">"%1$d arama · Kayıtlı liste · En yeniler önce"</item>
+        <item quantity="other">"%1$d arama · Kayıtlı liste · En yeniler önce"</item>
+    </plurals>
+    <plurals name="example_call_count">
+        <item quantity="one">"%1$d örnek arama · En yeniler önce"</item>
+        <item quantity="other">"%1$d örnek arama · En yeniler önce"</item>
+    </plurals>
+    <string name="phone_switch_confirm">"Telefon görüşmeleri için “%1$s” seçilsin mi?"</string>
+</resources>

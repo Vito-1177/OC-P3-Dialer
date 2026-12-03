@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.ocp3.callpilot.power" android:versionCode="10000" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="32" />
+    <uses-permission android:name="org.ocp3.callpilot.permission.OPEN_POWER_MENU" />
+    <queries><package android:name="org.ocp3.callpilot" /></queries>
+    <application android:label="@string/app_name" android:icon="@drawable/power_icon" android:allowBackup="false" android:debuggable="false" android:theme="@android:style/Theme.Material.Dialog.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true" android:excludeFromRecents="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+    </application>
+</manifest>
