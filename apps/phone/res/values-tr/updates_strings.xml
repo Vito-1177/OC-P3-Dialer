@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_check_version">Güncellemeleri denetle · Sürüm %1$s</string>
+    <string name="update_automatic">Günde bir kez otomatik denetle</string>
+    <string name="update_privacy">İsteğe bağlı: Uygulama açıkken GitHub üzerinden herkese açık sürüm bilgilerini alır. Kişiler veya cihaz kimlikleri gönderilmez.</string>
+    <string name="update_wait_call">Görüşme bittikten ve telefon hizmeti hazır olduktan sonra denetleyin.</string>
+    <string name="update_checking">Güncellemeler denetleniyor…</string>
+    <string name="update_unpublished">Henüz herkese açık bir sürüm yok veya proje özel.</string>
+    <string name="update_failed">Güncellemeler denetlenemedi. Daha sonra tekrar deneyin.</string>
+    <string name="update_current">Kullanılabilir en son sürümü kullanıyorsunuz.</string>
+    <string name="update_available">Güncelleme mevcut: %1$s</string>
+    <string name="update_no_notes">Değişiklik açıklaması bulunmuyor.</string>
+    <string name="update_download_hint">Sürüm sayfası tarayıcıda açılır. APK dosyasını indirme ve yükleme kararını siz verirsiniz.</string>
+    <string name="update_download">İndirme sayfasına git</string>
+    <string name="update_later">7 gün sonra hatırlat</string>
+    <string name="update_skip">Bu sürümü atla</string>
+    <string name="update_no_browser">Sürüm sayfasını açacak tarayıcı bulunamadı.</string>
+</resources>

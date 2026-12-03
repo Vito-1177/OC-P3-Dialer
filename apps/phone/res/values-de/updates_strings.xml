@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_check_version">Nach Updates suchen · Version %1$s</string>
+    <string name="update_automatic">Einmal täglich automatisch prüfen</string>
+    <string name="update_privacy">Freiwillig: Ruft bei geöffneter App öffentliche Versionsinformationen von GitHub ab. Keine Kontakte oder Gerätekennungen werden gesendet.</string>
+    <string name="update_wait_call">Bitte nach dem Telefonat prüfen, sobald der Telefondienst bereit ist.</string>
+    <string name="update_checking">Suche nach Updates …</string>
+    <string name="update_unpublished">Noch keine öffentliche Veröffentlichung verfügbar, oder das Projekt ist privat.</string>
+    <string name="update_failed">Update-Prüfung nicht möglich. Bitte später erneut versuchen.</string>
+    <string name="update_current">Sie verwenden die neueste verfügbare Version.</string>
+    <string name="update_available">Update verfügbar: %1$s</string>
+    <string name="update_no_notes">Keine Änderungsbeschreibung vorhanden.</string>
+    <string name="update_download_hint">Die Veröffentlichungsseite öffnet sich im Browser. Download und Installation der APK bestätigen Sie selbst.</string>
+    <string name="update_download">Zum Download</string>
+    <string name="update_later">In 7 Tagen erinnern</string>
+    <string name="update_skip">Diese Version überspringen</string>
+    <string name="update_no_browser">Kein Browser zum Öffnen der Veröffentlichungsseite gefunden.</string>
+</resources>

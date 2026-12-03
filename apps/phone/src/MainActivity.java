@@ -71,6 +71,7 @@ public final class MainActivity extends Activity {
     private int demoAutoAnswerDelay=5;
     private P3Backend backend;
     private boolean callMode,callBusy; private String dialContactName="",phoneSignature="",demoDuration="00:03:12";
+    private UpdateChecker updates;
     private PhoneCall demoCall; private TextView callDuration,dialContactLabel,callHintLabel;
     private View dialCallButton; private P3Backend.Snapshot previousPhoneMeta; private boolean previousCallsKnown;
     private final Runnable phoneObserver=()->onPhoneChanged();
@@ -679,7 +680,8 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onStart(){super.onStart();if(!demo){backend=PhoneService.connect(this);PhoneService.observers.add(phoneObserver);handler.post(this::onPhoneChanged);}}
     @Override protected void onStop(){PhoneService.observers.remove(phoneObserver);super.onStop();}
-    @Override protected void onResume(){super.onResume();if(settingsMode&&content!=null)buildLayout();}
+    @Override protected void onResume(){super.onResume();if(updates==null)updates=new UpdateChecker(this,()->{if(settingsMode&&content!=null&&!destroyed)buildLayout();});updates.resume();if(settingsMode&&content!=null)buildLayout();}
+    @Override protected void onPause(){if(updates!=null)updates.pause();super.onPause();}
     private boolean samePhoneMeta(P3Backend.Snapshot a,P3Backend.Snapshot b){return a!=null&&a.ready==b.ready&&Objects.equals(a.active,b.active)&&Objects.equals(a.name,b.name)&&Objects.equals(a.autoConnect,b.autoConnect)&&Objects.equals(a.autoAnswer,b.autoAnswer)&&a.connected.equals(b.connected);}
     private void onPhoneChanged(){
         if(destroyed||demo)return;backend=PhoneService.backend;if(backend==null){updateDialAvailability();return;}
@@ -693,7 +695,7 @@ public final class MainActivity extends Activity {
             else if(callMode){callMode=false;buildLayout();if(!old.isEmpty()){Toast.makeText(this,old.startsWith("pending/")?L10n.t("ui_2aab605971"):L10n.t("ui_30f7ec39db"),Toast.LENGTH_LONG).show();readHistory();}}
         }else if(settingsMode&&!samePhoneMeta(previousPhoneMeta,backend.state)&&!callMode)buildLayout();
         else if(callMode&&(previousCallsKnown!=backend.callsKnown||!samePhoneMeta(previousPhoneMeta,backend.state)))buildLayout();
-        previousPhoneMeta=backend.state;previousCallsKnown=backend.callsKnown;updateDialAvailability();updateCallDuration();
+        previousPhoneMeta=backend.state;previousCallsKnown=backend.callsKnown;updateDialAvailability();updateCallDuration();if(updates!=null)updates.tick();
     }
     private void prepareDial(String name,String raw){
         String n=PhoneCall.cleanNumber(raw);if(n.isEmpty()){Toast.makeText(this,L10n.t("ui_fa7549534d"),Toast.LENGTH_LONG).show();return;}
@@ -864,6 +866,13 @@ public final class MainActivity extends Activity {
         if(Feedback.available()){
             TextView contact=action(L10n.t("feedback_title"),0,()->Feedback.show(this));
             contact.setMinHeight(dp(48));list.addView(contact,new LinearLayout.LayoutParams(-1,-2));
+        }
+        if(updates!=null){
+            TextView check=action(L10n.format("update_check_version",updates.version()),0,()->updates.manual());
+            LinearLayout.LayoutParams updateP=new LinearLayout.LayoutParams(-1,-2);updateP.topMargin=dp(8);updateP.bottomMargin=dp(4);list.addView(check,updateP);
+            Switch automatic=new Switch(uiContext);automatic.setText(L10n.t("update_automatic"));automatic.setTextColor(TEXT);automatic.setMinHeight(dp(48));automatic.setChecked(updates.automatic());automatic.setOnCheckedChangeListener((v,on)->updates.automatic(on));list.addView(automatic,new LinearLayout.LayoutParams(-1,-2));
+            TextView updateHint=text(L10n.t("update_privacy"),12,MUTED);updateHint.setPadding(dp(4),dp(4),dp(4),dp(10));list.addView(updateHint);
+            if(!updates.status().isEmpty()){TextView status=text(updates.status(),13,MINT);status.setPadding(dp(4),0,dp(4),dp(10));list.addView(status);}
         }
         P3Backend.Snapshot state=backend==null?new P3Backend.Snapshot():backend.state;
         Boolean answerState=demo?Boolean.valueOf(demoAutoAnswer):state.autoAnswer;
@@ -1374,7 +1383,7 @@ public final class MainActivity extends Activity {
 
     @Override public void onSaveInstanceState(Bundle state){state.putBoolean("fromCarPhoneKey",fromCarPhoneKey);state.putString("dialName",dialContactName);state.putBoolean("callMode",callMode);state.putBoolean("calls",callsMode);state.putBoolean("settings",settingsMode);state.putInt("callFilter",callFilter);state.putString("query",query);state.putBoolean("favorites",onlyFavorites);state.putBoolean("dial",dialMode);state.putString("number",dialNumber);super.onSaveInstanceState(state);}
 
-    @Override public void onDestroy(){destroyed=true;PhoneService.observers.remove(phoneObserver);if(cancellation!=null)cancellation.cancel();handler.removeCallbacksAndMessages(null);super.onDestroy();}
+    @Override public void onDestroy(){destroyed=true;if(updates!=null)updates.close();PhoneService.observers.remove(phoneObserver);if(cancellation!=null)cancellation.cancel();handler.removeCallbacksAndMessages(null);super.onDestroy();}
 
 }
 

@@ -49,3 +49,7 @@ For reports, include the app version, P3 firmware, vehicle/display and steps to 
 ## Project scope
 
 This is a community project and is not affiliated with or endorsed by Ottocast or Peugeot. Manufacturer names identify compatibility. Original manufacturer APKs, decompiled source and signing keys are not distributed in this project. The MIT licence covers this project's own source and icons.
+
+## Update checks
+
+Options offers manual checks and an initially disabled, opt-in daily check while the app is open and the phone service is idle. New stable public GitHub releases show their version and release notes. The user can open the download page, snooze for seven days, or skip that version. Manual checks bypass snooze/skip. No APK is downloaded or installed automatically. Private repositories, drafts and prereleases are not update sources. See PRIVACY.md for network behaviour.

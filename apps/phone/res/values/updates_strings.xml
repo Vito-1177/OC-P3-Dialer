@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_check_version">Check for updates · Version %1$s</string>
+    <string name="update_automatic">Check automatically once a day</string>
+    <string name="update_privacy">Optional: retrieves public version information from GitHub when the app is open. No contacts or device identifiers are sent.</string>
+    <string name="update_wait_call">Please check after the call has ended and the phone service is ready.</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_unpublished">No public release is available yet, or the project is private.</string>
+    <string name="update_failed">Could not check for updates. Please try again later.</string>
+    <string name="update_current">You are using the latest available version.</string>
+    <string name="update_available">Update available: %1$s</string>
+    <string name="update_no_notes">No change description is available.</string>
+    <string name="update_download_hint">The release page opens in your browser. You choose whether to download and install the APK.</string>
+    <string name="update_download">Go to download</string>
+    <string name="update_later">Remind me in 7 days</string>
+    <string name="update_skip">Skip this version</string>
+    <string name="update_no_browser">No browser found to open the release page.</string>
+</resources>

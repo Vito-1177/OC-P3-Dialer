@@ -40,3 +40,9 @@ Bitte keine echten Kontaktnamen oder Telefonnummern in öffentlichen Fehlerberic
 Die Dateien werden als Version **1.0** vorbereitet. Das Paket wurde noch nicht öffentlich hochgeladen. Die Ergebnisse der Prüfung der konkreten APKs stehen im beiliegenden Freigabebericht. Der App-Name ist die Projektbezeichnung; eine umfassende Markenprüfung wird nicht behauptet.
 
 Unabhängiges Communityprojekt, ohne Zugehörigkeit zu Ottocast oder Peugeot. Nutzung und Weiterentwicklung des eigenen Projektcodes unter der [MIT-Lizenz](LICENSE).
+
+## Updates
+
+Unter Optionen → Nach Updates suchen lässt sich manuell prüfen, ob eine neuere öffentliche GitHub-Version verfügbar ist. Die automatische tägliche Prüfung ist freiwillig und zunächst ausgeschaltet. Ein Updatefenster zeigt Versionsnummer und Änderungsbeschreibung. „Zum Download“ öffnet die Veröffentlichungsseite; „In 7 Tagen erinnern“ verschiebt die Meldung, „Diese Version überspringen“ unterdrückt sie für diese Version. Eine manuelle Suche berücksichtigt diese Ausnahmen nicht. Es gibt keine automatische Installation und keine Meldungen während eines Telefonats.
+
+Solange das Projekt privat ist oder noch keine öffentliche reguläre Veröffentlichung mit Telefon-APK existiert, ist die Update-Prüfung nicht verfügbar. Beta-/Vorabversionen werden nicht angeboten.
