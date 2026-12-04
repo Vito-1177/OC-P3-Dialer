@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="ui_40314f8828" formatted="false">"Telefon"</string>
     <string name="ui_4a7fd0ffba" formatted="false">"Kontakte"</string>
@@ -137,16 +137,16 @@
     <string name="ui_b8cd2b18a9" formatted="false">"Diese Firmware bietet keine Android-Standardzuordnung an"</string>
     <string name="ui_10a6a6bb8d" formatted="false">"Unsere App ist bereits als Android-Telefon-App gewählt"</string>
     <string name="ui_77a652257f" formatted="false">"Die Android-Auswahl ist hier nicht verfügbar"</string>
-    <string name="ui_0afc8ec534" formatted="false">"Anrufanzeige automatisch öffnen"</string>
+    <string name="ui_0afc8ec534" formatted="false">CallPilot-Anrufanzeige immer im Vordergrund anzeigen (empfohlen)</string>
     <string name="ui_7d29f66f8d" formatted="false">"Eigene Anrufanzeige testen"</string>
     <string name="ui_d9fb988602" formatted="false">"Eigene Anzeige über anderen Apps"</string>
     <string name="ui_11014b3eea" formatted="false">"Android-Einstellungen öffnen"</string>
     <string name="ui_638f22cb90" formatted="false">"Einstellungen nicht verfügbar"</string>
     <string name="ui_abcad0f2a5" formatted="false">"Nur auf der P3 verfügbar"</string>
     <string name="ui_ff6a6fcb08" formatted="false">"Test nur bei bestätigtem Ruhezustand möglich"</string>
-    <string name="ui_72b2780b43" formatted="false">"Zuerst die Bedienungshilfe für die Testansicht freigeben"</string>
+    <string name="ui_72b2780b43" formatted="false">Zuerst die Bedienungshilfe für die CallPilot-Anrufanzeige aktivieren</string>
     <string name="ui_068c969813" formatted="false">"Zuerst die Bedienungshilfe für die Anrufanzeige freigeben"</string>
-    <string name="ui_86c4e3e81d" formatted="false">"Telefontaste öffnet Telefon-App"</string>
+    <string name="ui_86c4e3e81d" formatted="false">Fahrzeug-Telefontaste öffnet CallPilot</string>
     <string name="ui_7e3abeca62" formatted="false">"Kontakte verwaltest du auf deinem Handy. In dieser App kannst du sie ansehen und als Favoriten markieren.\n\nMusikwiedergabe und das Bearbeiten oder Löschen von Kontakten sind hier nicht vorgesehen.\n\nKontakt auswählen, Nummer prüfen und anschließend Anrufen antippen."</string>
     <string name="ui_0ecf645352" formatted="false">"Kontakt antippen übernimmt eine Nummer ins Tastenfeld. Erst Anrufen startet die Wahl.\n\nFavoriten hinzufügen oder entfernen: den Stern 2 Sekunden halten. Loslassen oder Wegziehen bricht den Vorgang ab.\n\nDie Kontakte werden aus der gespeicherten Liste des ausgewählten Telefons gelesen. Die Anrufliste lässt sich unter Anrufe vom Handy aktualisieren.\n\nSterne werden ausschließlich in dieser App gespeichert. Die ursprüngliche Telefon-App bleibt unverändert."</string>
     <string name="ui_5b12915290" formatted="false">"Über diesen Entwurf"</string>
@@ -197,7 +197,6 @@
     <string name="ui_4d223165b1" formatted="false">"Es läuft bereits ein Abgleich. Bitte später erneut versuchen."</string>
     <string name="ui_6f937f3688" formatted="false">"Abgleich gestartet"</string>
     <string name="ui_39e137bacc" formatted="false">"Status nicht verfügbar"</string>
-    <string name="ui_699793ea1b" formatted="false">"P3 Ausschalten"</string>
     <string name="ui_3e5af3d1b0" formatted="false">"Einstellungen"</string>
     <string name="ui_3234b7ec67" formatted="false">"Erneut versuchen"</string>
     <string name="ui_da91bfa7f8" formatted="false">"Systemmenü nicht verfügbar. Kein Neustart während eines Gesprächs."</string>
@@ -206,8 +205,8 @@
     <string name="ui_8fa55abdf6" formatted="false">"Zum Öffnen des Systemmenüs muss die Bedienungshilfe „CallPilot – Anrufanzeige“ eingeschaltet sein. Sie wird auch von unserer Telefon-App verwendet."</string>
     <string name="ui_47781239ea" formatted="false">"Android benötigt dafür eine Bedienungshilfe-Freigabe für „CallPilot – Anrufanzeige“. Unsere Umsetzung liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus.\n\nNach der Freigabe hier erneut auf Testen tippen. Die Vorschau endet nach 15 Sekunden, kann keine echten Anrufe auslösen und schließt bei einem echten Anruf. Die Original-App bleibt aktiv.\n\nDie Freigabe lässt sich in den Android-Bedienungshilfen jederzeit ausschalten."</string>
     <string name="ui_dd7ef93831" formatted="false">"CallPilot – Anrufanzeige"</string>
-    <string name="ui_7574b2010c" formatted="false">"Zeigt die eigene Anrufanzeige über anderen Apps. Liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus. Annehmen und Auflegen erfolgen ausschließlich durch Antippen. Eine gesonderte Testvorschau endet nach 15 Sekunden und löst keine Anrufe aus. Öffnet außerdem die Telefon-App bei erkanntem Telefonmenü-Befehl und auf Wunsch das System-Ausschaltmenü."</string>
-    <string name="overlay_description" formatted="false">"Zeigt die eigene Anrufanzeige über anderen Apps. Liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus. Annehmen und Auflegen erfolgen ausschließlich durch Antippen. Eine gesonderte Testvorschau endet nach 15 Sekunden und löst keine Anrufe aus. Öffnet außerdem die Telefon-App bei erkanntem Telefonmenü-Befehl und auf Wunsch das System-Ausschaltmenü."</string>
+    <string name="ui_7574b2010c" formatted="false">Zeigt die CallPilot-Anrufanzeige über der originalen P3-Telefonansicht und öffnet CallPilot beim unterstützten Telefontasten-Befehl. Liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus. Nur den Dienst aktivieren; die Verknüpfung wird nicht benötigt.</string>
+    <string name="overlay_description" formatted="false">Zeigt die CallPilot-Anrufanzeige über der originalen P3-Telefonansicht und öffnet CallPilot beim unterstützten Telefontasten-Befehl. Liest keine Bildschirminhalte und führt keine automatischen Tippaktionen aus. Nur den Dienst aktivieren; die Verknüpfung wird nicht benötigt.</string>
     <plurals name="saved_contacts">
         <item quantity="one">"%1$d gespeichert · A–Z"</item>
         <item quantity="other">"%1$d gespeichert · A–Z"</item>

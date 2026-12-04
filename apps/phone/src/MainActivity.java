@@ -72,6 +72,8 @@ public final class MainActivity extends Activity {
     private P3Backend backend;
     private boolean callMode,callBusy; private String dialContactName="",phoneSignature="",demoDuration="00:03:12";
     private UpdateChecker updates;
+    private boolean resumed,previousAccessibilityReady;
+    private AlertDialog recommendedSetup;
     private PhoneCall demoCall; private TextView callDuration,dialContactLabel,callHintLabel;
     private View dialCallButton; private P3Backend.Snapshot previousPhoneMeta; private boolean previousCallsKnown;
     private final Runnable phoneObserver=()->onPhoneChanged();
@@ -277,6 +279,7 @@ public final class MainActivity extends Activity {
         // Public build: external intents cannot enable demo or protocol checks.
 
         super.onCreate(state);
+        initializeRecommendedOptions();
         fromCarPhoneKey=state==null?getIntent().getBooleanExtra("fromCarPhoneKey",false):state.getBoolean("fromCarPhoneKey",false);
 
         L10n.preview(demo?getIntent().getStringExtra("previewLanguage"):null);
@@ -680,8 +683,8 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onStart(){super.onStart();if(!demo){backend=PhoneService.connect(this);PhoneService.observers.add(phoneObserver);handler.post(this::onPhoneChanged);}}
     @Override protected void onStop(){PhoneService.observers.remove(phoneObserver);super.onStop();}
-    @Override protected void onResume(){super.onResume();if(updates==null)updates=new UpdateChecker(this,()->{if(settingsMode&&content!=null&&!destroyed)buildLayout();});updates.resume();if(settingsMode&&content!=null)buildLayout();}
-    @Override protected void onPause(){if(updates!=null)updates.pause();super.onPause();}
+    @Override protected void onResume(){super.onResume();resumed=true;if(updates==null)updates=new UpdateChecker(this,()->{if(settingsMode&&content!=null&&!destroyed)buildLayout();});updates.resume();if(settingsMode&&content!=null)buildLayout();handler.post(this::maybeOfferRecommendedSetup);}
+    @Override protected void onPause(){resumed=false;if(recommendedSetup!=null){recommendedSetup.dismiss();recommendedSetup=null;}if(updates!=null)updates.pause();super.onPause();}
     private boolean samePhoneMeta(P3Backend.Snapshot a,P3Backend.Snapshot b){return a!=null&&a.ready==b.ready&&Objects.equals(a.active,b.active)&&Objects.equals(a.name,b.name)&&Objects.equals(a.autoConnect,b.autoConnect)&&Objects.equals(a.autoAnswer,b.autoAnswer)&&a.connected.equals(b.connected);}
     private void onPhoneChanged(){
         if(destroyed||demo)return;backend=PhoneService.backend;if(backend==null){updateDialAvailability();return;}
@@ -696,6 +699,8 @@ public final class MainActivity extends Activity {
         }else if(settingsMode&&!samePhoneMeta(previousPhoneMeta,backend.state)&&!callMode)buildLayout();
         else if(callMode&&(previousCallsKnown!=backend.callsKnown||!samePhoneMeta(previousPhoneMeta,backend.state)))buildLayout();
         previousPhoneMeta=backend.state;previousCallsKnown=backend.callsKnown;updateDialAvailability();updateCallDuration();if(updates!=null)updates.tick();
+        boolean accessibilityReady=CallOverlayService.available();if(settingsMode&&previousAccessibilityReady!=accessibilityReady)buildLayout();previousAccessibilityReady=accessibilityReady;
+        if(!phoneCalls().isEmpty()&&recommendedSetup!=null){recommendedSetup.dismiss();recommendedSetup=null;}else maybeOfferRecommendedSetup();
     }
     private void prepareDial(String name,String raw){
         String n=PhoneCall.cleanNumber(raw);if(n.isEmpty()){Toast.makeText(this,L10n.t("ui_fa7549534d"),Toast.LENGTH_LONG).show();return;}
@@ -881,8 +886,13 @@ public final class MainActivity extends Activity {
         TextView choose=action(L10n.t("ui_f0152d77d2"),0,this::choosePhone);LinearLayout.LayoutParams cp=new LinearLayout.LayoutParams(-1,dp(48));cp.topMargin=dp(6);list.addView(choose,cp);
         TextView standard=action(defaultPhoneStatus(),0,this::requestDefaultPhone);standard.setTextSize(14);standard.setMinHeight(dp(48));LinearLayout.LayoutParams defaultP=new LinearLayout.LayoutParams(-1,-2);defaultP.topMargin=dp(8);list.addView(standard,defaultP);
         TextView defaultNote=text(L10n.t("ui_93577ee927"),12,MUTED);defaultNote.setPadding(dp(4),dp(6),dp(4),dp(4));list.addView(defaultNote);
-        Switch ownCalls=new Switch(uiContext);ownCalls.setText(L10n.t("ui_0afc8ec534"));ownCalls.setTextColor(TEXT);ownCalls.setMinHeight(dp(56));ownCalls.setChecked(!demo&&CallOverlayService.enabled(this));ownCalls.setOnCheckedChangeListener((v,on)->{if(demo)return;if(on&&!CallOverlayService.available()){v.setChecked(false);requestCallAccessibility();return;}CallOverlayService.enable(this,on);});list.addView(ownCalls,new LinearLayout.LayoutParams(-1,-2));
-        Switch phoneKey=new Switch(uiContext);phoneKey.setText(L10n.t("ui_86c4e3e81d"));phoneKey.setTextColor(TEXT);phoneKey.setMinHeight(dp(56));phoneKey.setChecked(!demo&&CallOverlayService.redirectEnabled(this));phoneKey.setOnCheckedChangeListener((v,on)->{if(demo)return;if(on&&!CallOverlayService.available()){v.setChecked(false);requestCallAccessibility();return;}CallOverlayService.redirect(this,on);});list.addView(phoneKey,new LinearLayout.LayoutParams(-1,-2));
+        if(!demo&&!CallOverlayService.available()&&(CallOverlayService.enabled(this)||CallOverlayService.redirectEnabled(this))){
+            TextView setup=action(L10n.t("recommended_setup_finish"),0,this::showRecommendedSetup);
+            list.addView(setup,new LinearLayout.LayoutParams(-1,-2));
+            TextView missing=text(L10n.t("recommended_setup_missing"),12,MUTED);missing.setPadding(dp(4),dp(6),dp(4),dp(10));list.addView(missing);
+        }
+        Switch ownCalls=new Switch(uiContext);ownCalls.setText(L10n.t("ui_0afc8ec534"));ownCalls.setTextColor(TEXT);ownCalls.setMinHeight(dp(56));ownCalls.setChecked(!demo&&CallOverlayService.enabled(this));ownCalls.setTextSize(15);ownCalls.setSwitchPadding(dp(12));ownCalls.setOnClickListener(v->{boolean requested=ownCalls.isChecked();ownCalls.setChecked(!demo&&CallOverlayService.enabled(this));if(demo)return;if(requested)explainCallOverlay();else{CallOverlayService.enable(this,false);buildLayout();}});list.addView(ownCalls,new LinearLayout.LayoutParams(-1,-2));
+        Switch phoneKey=new Switch(uiContext);phoneKey.setText(L10n.t("ui_86c4e3e81d"));phoneKey.setTextColor(TEXT);phoneKey.setTextSize(15);phoneKey.setSwitchPadding(dp(12));phoneKey.setMinHeight(dp(56));phoneKey.setChecked(!demo&&CallOverlayService.redirectEnabled(this));phoneKey.setOnClickListener(v->{boolean requested=phoneKey.isChecked();phoneKey.setChecked(!demo&&CallOverlayService.redirectEnabled(this));if(demo)return;if(requested)explainPhoneKey();else{CallOverlayService.redirect(this,false);buildLayout();}});list.addView(phoneKey,new LinearLayout.LayoutParams(-1,-2));
         addSetting(list,L10n.t("ui_4bd5a1c847"),L10n.t("ui_8163040b9d"),demo?Boolean.TRUE:state.autoConnect,true);
         addSetting(list,L10n.t("ui_8b65ec4f40"),Boolean.TRUE.equals(answerState)&&getSharedPreferences("phone",MODE_PRIVATE).contains("auto_answer_delay_seconds")?L10n.format("auto_answer_hint_delay",autoAnswerDelaySeconds()):L10n.t("auto_answer_hint_choice"),answerState,false);
     }
@@ -913,11 +923,63 @@ public final class MainActivity extends Activity {
         if(settingBusy||backend==null)return;settingBusy=true;buildLayout();
         backend.autoAnswer(enabled,seconds,(ok,msg)->{if(ok&&enabled)getSharedPreferences("phone",MODE_PRIVATE).edit().putInt("auto_answer_delay_seconds",seconds).apply();settingBusy=false;buildLayout();Toast.makeText(this,msg,Toast.LENGTH_LONG).show();});
     }
+    private void initializeRecommendedOptions(){
+        android.content.SharedPreferences prefs=getSharedPreferences("call_overlay",MODE_PRIVATE);
+        if(prefs.getBoolean("recommended_defaults_v1",false))return;
+        Boolean overlay=prefs.contains("enabled")?prefs.getBoolean("enabled",false):null;
+        Boolean phoneKey=prefs.contains("redirect_phone_key")?prefs.getBoolean("redirect_phone_key",false):null;
+        android.content.SharedPreferences.Editor edit=prefs.edit();
+        if(overlay==null)edit.putBoolean("enabled",SetupDefaults.recommended(overlay));
+        if(phoneKey==null)edit.putBoolean("redirect_phone_key",SetupDefaults.recommended(phoneKey));
+        edit.putBoolean("recommended_setup_offer",SetupDefaults.needsIntroduction(overlay,phoneKey));
+        edit.putBoolean("recommended_defaults_v1",true).apply();
+    }
+    private void maybeOfferRecommendedSetup(){
+        if(demo||destroyed||!resumed||recommendedSetup!=null)return;
+        android.content.SharedPreferences prefs=getSharedPreferences("call_overlay",MODE_PRIVATE);
+        if(!prefs.getBoolean("recommended_setup_offer",false))return;
+        if(CallOverlayService.available()){prefs.edit().putBoolean("recommended_setup_offer",false).apply();return;}
+        if(!phoneCalls().isEmpty()||backend!=null&&android.os.SystemClock.elapsedRealtime()<backend.pendingDialUntil)return;
+        showRecommendedSetup();
+    }
+    private void showRecommendedSetup(){
+        if(destroyed||!resumed||recommendedSetup!=null||!phoneCalls().isEmpty())return;
+        getSharedPreferences("call_overlay",MODE_PRIVATE).edit().putBoolean("recommended_setup_offer",false).apply();
+        recommendedSetup=new AlertDialog.Builder(this).setTitle(L10n.t("recommended_setup_title"))
+            .setMessage(L10n.t("overlay_explanation")+"\n\n"+L10n.t("phone_key_hint")+"\n\n"+L10n.format("accessibility_setup_hint",L10n.t("ui_dd7ef93831")))
+            .setNegativeButton(L10n.t("recommended_setup_later"),null)
+            .setPositiveButton(L10n.t("ui_11014b3eea"),(d,w)->openCallAccessibility()).create();
+        recommendedSetup.setOnDismissListener(d->recommendedSetup=null);recommendedSetup.show();
+    }
+    private void openCallAccessibility(){
+        try{startActivity(new Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS));}
+        catch(RuntimeException e){Toast.makeText(this,L10n.t("ui_638f22cb90"),Toast.LENGTH_LONG).show();}
+    }
+    private void explainPhoneKey(){
+        new AlertDialog.Builder(this).setTitle(L10n.t("ui_86c4e3e81d"))
+            .setMessage(L10n.t("phone_key_hint"))
+            .setNegativeButton(L10n.t("ui_07af7cb30f"),(d,w)->buildLayout())
+            .setOnCancelListener(d->buildLayout())
+            .setPositiveButton(L10n.t("ui_c3fafa0bd0"),(d,w)->{
+                if(!CallOverlayService.available()){requestCallAccessibility();return;}
+                CallOverlayService.redirect(this,true);buildLayout();
+            }).show();
+    }
+    private void explainCallOverlay(){
+        new AlertDialog.Builder(this).setTitle(L10n.t("overlay_explanation_title"))
+            .setMessage(L10n.t("overlay_explanation"))
+            .setNegativeButton(L10n.t("ui_07af7cb30f"),(d,w)->buildLayout())
+            .setOnCancelListener(d->buildLayout())
+            .setPositiveButton(L10n.t("ui_c3fafa0bd0"),(d,w)->{
+                if(!CallOverlayService.available()){requestCallAccessibility();return;}
+                CallOverlayService.enable(this,true);buildLayout();
+            }).show();
+    }
     private void requestCallAccessibility(){
         new AlertDialog.Builder(this).setTitle(L10n.t("accessibility_setup_title"))
             .setMessage(L10n.format("accessibility_setup_hint",L10n.t("ui_dd7ef93831")))
             .setNegativeButton(L10n.t("ui_07af7cb30f"),null)
-            .setPositiveButton(L10n.t("ui_11014b3eea"),(d,w)->{try{startActivity(new Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS));}catch(RuntimeException e){Toast.makeText(this,L10n.t("ui_638f22cb90"),Toast.LENGTH_LONG).show();}}).show();
+            .setPositiveButton(L10n.t("ui_11014b3eea"),(d,w)->openCallAccessibility()).show();
     }
     private void choosePhone(){
         if(demo){new AlertDialog.Builder(this).setTitle(L10n.t("ui_f0152d77d2")).setMessage(L10n.t("ui_2b1a55d2f1")).setPositiveButton(L10n.t("ui_44424b1870"),null).show();return;}
@@ -1383,7 +1445,7 @@ public final class MainActivity extends Activity {
 
     @Override public void onSaveInstanceState(Bundle state){state.putBoolean("fromCarPhoneKey",fromCarPhoneKey);state.putString("dialName",dialContactName);state.putBoolean("callMode",callMode);state.putBoolean("calls",callsMode);state.putBoolean("settings",settingsMode);state.putInt("callFilter",callFilter);state.putString("query",query);state.putBoolean("favorites",onlyFavorites);state.putBoolean("dial",dialMode);state.putString("number",dialNumber);super.onSaveInstanceState(state);}
 
-    @Override public void onDestroy(){destroyed=true;if(updates!=null)updates.close();PhoneService.observers.remove(phoneObserver);if(cancellation!=null)cancellation.cancel();handler.removeCallbacksAndMessages(null);super.onDestroy();}
+    @Override public void onDestroy(){destroyed=true;if(recommendedSetup!=null){recommendedSetup.dismiss();recommendedSetup=null;}if(updates!=null)updates.close();PhoneService.observers.remove(phoneObserver);if(cancellation!=null)cancellation.cancel();handler.removeCallbacksAndMessages(null);super.onDestroy();}
 
 }
 

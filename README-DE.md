@@ -1,48 +1,86 @@
 # OC-P3-CallPilot 1.0
 
-Eine unabhängige Telefonoberfläche für unterstützte Ottocast-P3-/PCS46-Systeme. Die vorhandenen Bluetooth-Dienste der P3 arbeiten im Hintergrund weiter.
+![CallPilot-Kontaktansicht im Peugeot-Touchscreen mit freien Klimabereichen links und rechts](docs/screenshots/00-peugeot-titelbild.png)
 
-## Enthalten
+*Fotomontage mit Beispieldaten: CallPilot im mittleren Displaybereich; die seitlichen Peugeot-Bedienflächen bleiben frei.*
 
-- Kontakte des ausgewählten Handys, Favoriten, Tastenfeld und letzte Anrufe.
-- Große Schaltflächen und eine an den verfügbaren Platz angepasste Seitennavigation.
-- Zwei Sekunden auf einen Stern halten, um einen Favoriten zu ändern. Fortschritt und Countdown stehen sichtbar unter dem Suchfeld.
-- Leeres Suchfeld beim Wechsel zwischen den Bereichen.
-- Annehmen, Ablehnen, Auflegen und Gesprächsdauer in der eigenen Anrufanzeige.
-- Automatische Verbindung und auf Wunsch automatische Rufannahme nach drei oder fünf Sekunden.
-- Deutsch, Englisch, Französisch, Türkisch und Russisch, automatisch nach Systemsprache; Englisch als Rückfall.
+**Telefonieren auf der Ottocast P3 – mit einer übersichtlichen Oberfläche, großen Schaltflächen und den wichtigsten Kontakten im direkten Zugriff.**
 
-## Dateien
+[English](README-EN.md) · [APK und Veröffentlichungen](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases) · [Installation](INSTALLATION-DE.md) · [Datenschutz](PRIVACY.md)
 
-**`OC-P3-CallPilot-1.0.apk` installieren.** Es gibt nur eine App im Veröffentlichungspaket.
+CallPilot bündelt Kontakte, Favoriten, Tastenfeld und letzte Anrufe in einer gemeinsamen Oberfläche. Eine eigene Anrufanzeige bietet die Bedienelemente zum Annehmen, Ablehnen und Auflegen. Dunkle Flächen, deutliche Kontraste und farbige Symbole helfen dabei, die Bereiche schnell zu erkennen. Die Aufteilung passt sich an den verfügbaren Platz an.
 
+Die originalen Bluetooth- und Telefon-Dienste der P3 arbeiten im Hintergrund weiter und müssen installiert und aktiviert bleiben. CallPilot nutzt diese vorhandene Telefonfunktion.
 
-[Installation und Wechsel von der Testversion](INSTALLATION-DE.md) · [Datenschutzhinweise](PRIVACY.md) · [Technische Grenzen](COMPATIBILITY.md) · [Selbst bauen](BUILDING.md)
+## Ein Blick in die App
 
-## Erste Einrichtung
+Die folgenden Aufnahmen stammen aus einer separaten Screenshot-Vorschau. Namen, Telefonnummern, Anrufliste und das angezeigte Handy sind erfunden. Die Gesprächsansicht ist simuliert; für diese Bilder wurde kein echter Anruf gestartet. Die Vorschau-App gehört nicht zum Downloadpaket.
 
-1. Handy wie gewohnt mit der P3 verbinden. Die originale Bluetooth-/Telefon-App bleibt aktiviert.
-2. CallPilot öffnen und prüfen, ob das richtige Handy ausgewählt ist.
-3. Optional CallPilot als Android-Standard-Telefon-App wählen.
-4. Für die eigene Anrufanzeige die Android-Bedienungshilfe **CallPilot – Anrufanzeige** freigeben. Anschließend die gewünschten Schalter in CallPilot einschalten.
-5. Im geparkten Fahrzeug Telefontaste und einen vereinbarten Testanruf prüfen.
+| Kontakte | Favoriten |
+| --- | --- |
+| ![Kontaktübersicht mit erfundenen Namen und Nummern](docs/screenshots/01-kontakte.png) | ![Favoriten mit zwei Beispielkontakten](docs/screenshots/02-favoriten.png) |
+| Kontakte suchen und eine Nummer ins Tastenfeld übernehmen. | Wichtige Kontakte schnell wiederfinden. |
 
-Eine Kontaktwahl übernimmt zunächst die Nummer ins Tastenfeld. Erst **Anrufen** startet die Wahl.
+| Tastenfeld | Letzte Anrufe |
+| --- | --- |
+| ![Tastenfeld mit großen Zifferntasten](docs/screenshots/03-tastenfeld.png) | ![Beispiel-Anrufliste mit farbigen Richtungssymbolen](docs/screenshots/04-anrufliste.png) |
+| Große Zifferntasten und eine breite Anrufschaltfläche. | Nach ausgehenden, eingehenden oder verpassten Anrufen filtern. |
 
-## Rückmeldungen
+| Anrufanzeige | Optionen |
+| --- | --- |
+| ![Simulierter Anruf mit Anna Berger](docs/screenshots/05-anrufanzeige.png) | ![Optionen mit dem erfundenen Gerät Beispiel-Handy](docs/screenshots/06-optionen.png) |
+| Gesprächspartner, Gesprächszustand und Dauer im Blick. | Telefon auswählen, Update-Prüfung einstellen und Kontakt aufnehmen. |
 
-Feedback-Adresse: **oc.p3.callpilot@gmail.com**. Unter Optionen → Kontakt erscheint ein QR-Code. Mit der Smartphone-Kamera scannen und die E-Mail auf dem Smartphone verfassen. Auf der P3 wird kein E-Mail-Konto benötigt.
+## Was Version 1.0 bietet
 
-Bitte keine echten Kontaktnamen oder Telefonnummern in öffentlichen Fehlerberichten zeigen. Nützlich sind App-Version, P3-Firmware, Fahrzeug, Bildschirmformat und die Schritte zum Nachstellen.
+- **Kontakte und Suche:** Kontakte des ausgewählten Handys aus dem P3-Telefonbuch anzeigen. Gleichartige doppelte Einträge werden zusammengeführt. Beim Wechsel des Bereichs wird die Suche geleert.
+- **Favoriten:** Zum Hinzufügen oder Entfernen den Stern zwei Sekunden halten. Ein breiter blauer Balken und ein Countdown zeigen den Fortschritt an.
+- **Bewusst wählen:** Ein Tipp auf einen Kontakt übernimmt die Nummer ins Tastenfeld. Erst die Schaltfläche „Anrufen“ startet den Anruf.
+- **Letzte Anrufe:** Übersicht mit Filtern für alle, ausgehende, eingehende und verpasste Anrufe sowie einer Aktualisierungsfunktion.
+- **Eigene Anrufanzeige:** Annehmen, Ablehnen, Auflegen und Gesprächsdauer. Auf Wunsch liegt die CallPilot-Anzeige über der originalen System-Anrufanzeige.
+- **Fahrzeug-Telefontaste:** Kann CallPilot öffnen, sofern das Fahrzeug beziehungsweise die P3-Firmware den unterstützten Befehl liefert. Die Funktion ist nicht für jedes Fahrzeugmodell bestätigt.
+- **Verbindung und Rufannahme:** Automatische Verbindung und optional automatische Rufannahme mit drei oder fünf Sekunden Verzögerung.
+- **Fünf Sprachen:** Deutsch, Englisch, Französisch, Türkisch und Russisch, automatisch anhand der Systemsprache. Englisch dient als Rückfall.
+- **Freiwillige Update-Prüfung:** Manuell oder auf Wunsch einmal täglich. Neue Versionen werden mit Änderungsbeschreibung angeboten; Download und Installation bleiben Entscheidungen des Nutzers.
+- **Feedback per Smartphone:** Unter „Optionen → Kontakt“ den QR-Code scannen und die Rückmeldung bequem am Smartphone verfassen.
 
-## Veröffentlichung
+## Herunterladen und einrichten
 
-Die Dateien werden als Version **1.0** vorbereitet. Das Paket wurde noch nicht öffentlich hochgeladen. Die Ergebnisse der Prüfung der konkreten APKs stehen im beiliegenden Freigabebericht. Der App-Name ist die Projektbezeichnung; eine umfassende Markenprüfung wird nicht behauptet.
+Die installierbare Datei heißt **`OC-P3-CallPilot-1.0.apk`**. Sie gehört bei GitHub zu den **Assets** der [Veröffentlichung](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). Die automatisch angebotenen Quellcode-ZIPs sind keine Installationsdateien.
 
-Unabhängiges Communityprojekt, ohne Zugehörigkeit zu Ottocast oder Peugeot. Nutzung und Weiterentwicklung des eigenen Projektcodes unter der [MIT-Lizenz](LICENSE).
+1. APK auf die P3 kopieren und dort im Dateimanager öffnen.
+2. CallPilot starten und der einmaligen Einrichtung folgen. Bei einer frischen Installation sind die eigene Anrufanzeige und die Fahrzeug-Telefontasten-Verknüpfung in der App vorbereitet.
+3. In Android **„CallPilot – Anrufanzeige verwenden“** freigeben. **Die separate „Verknüpfung“ ausgeschaltet lassen** – sie würde nur einen zusätzlichen schwebenden Knopf erzeugen.
+4. Zu CallPilot zurückkehren und das verbundene Handy prüfen. Die originalen P3-Dienste bleiben aktiviert.
+5. Falls gewünscht, CallPilot als Android-Standard-Telefon-App auswählen. Die Zuordnung ersetzt nicht automatisch jeden herstellerspezifischen Tastenweg.
+6. Einrichtung, Telefontaste und einen vereinbarten Testanruf im geparkten Fahrzeug prüfen.
+
+Vorhandene bewusst gewählte Einstellungen bleiben bei Updates erhalten. Details und Hinweise zum Wechsel von der alten Entwicklungsversion stehen in der [Installationsanleitung](INSTALLATION-DE.md).
+
+## Kompatibilität
+
+Entwickelt und erprobt auf einer **Ottocast P3 / PCS46 mit Android 12**, im Fahrzeug auf einem **Peugeot 5008, Baujahr 2022, mit dem größeren Display**. Die Entwicklungsversion wurde dabei auch mit echten Telefonaten geprüft. Die konkreten Prüfungen des Veröffentlichungspakets sind im beigefügten Freigabebericht dokumentiert.
+
+Andere Firmwarestände, P3-Varianten und Fahrzeugkombinationen wurden bislang nicht bestätigt. Die App benötigt die unterstützten Hersteller-Schnittstellen. Android 10 ist das deklarierte technische Minimum und allein keine Kompatibilitätszusage. [Technische Grenzen](COMPATIBILITY.md).
 
 ## Updates
 
-Unter Optionen → Nach Updates suchen lässt sich manuell prüfen, ob eine neuere öffentliche GitHub-Version verfügbar ist. Die automatische tägliche Prüfung ist freiwillig und zunächst ausgeschaltet. Ein Updatefenster zeigt Versionsnummer und Änderungsbeschreibung. „Zum Download“ öffnet die Veröffentlichungsseite; „In 7 Tagen erinnern“ verschiebt die Meldung, „Diese Version überspringen“ unterdrückt sie für diese Version. Eine manuelle Suche berücksichtigt diese Ausnahmen nicht. Es gibt keine automatische Installation und keine Meldungen während eines Telefonats.
+Unter „Optionen → Nach Updates suchen“ lässt sich manuell prüfen, ob eine neuere öffentliche GitHub-Version vorliegt. Die automatische Prüfung ist bei neuen Installationen zunächst ausgeschaltet und kann freiwillig aktiviert werden. Sie prüft höchstens einmal täglich bei geöffneter App und ohne laufendes Gespräch.
 
-Solange das Projekt privat ist oder noch keine öffentliche reguläre Veröffentlichung mit Telefon-APK existiert, ist die Update-Prüfung nicht verfügbar. Beta-/Vorabversionen werden nicht angeboten.
+Ein verfügbares Update zeigt Versionsnummer und Änderungsbeschreibung. Zur Auswahl stehen **„Zum Download“**, **„In 7 Tagen erinnern“** und **„Diese Version überspringen“**. Eine manuelle Suche berücksichtigt diese Ausnahmen nicht. Es gibt keine automatischen APK-Downloads oder Installationen und keine Updatefenster während eines Gesprächs.
+
+Für die Prüfung muss das Projekt öffentlich sein und eine reguläre Veröffentlichung mit passender APK bereitstehen. Private Projekte, Entwürfe und Vorabversionen werden nicht als Updates angeboten.
+
+## Rückmeldungen
+
+**Probleme? Anregungen? Lob?** Jede Rückmeldung hilft dabei, die App zu verbessern oder Fehler zu beseitigen. Vielen Dank für Ihre Mitwirkung!
+
+Kontakt: **oc.p3.callpilot@gmail.com**. Über den QR-Code unter „Optionen → Kontakt“ lässt sich die E-Mail auf dem Smartphone verfassen. Auf der P3 ist kein E-Mail-Konto erforderlich.
+
+Hilfreich sind App-Version, P3-Firmware, Fahrzeugmodell, Bildschirm und eine kurze Beschreibung der Schritte, bei denen ein Problem auftritt. Bitte echte Kontaktdaten aus Screenshots entfernen. Die App übermittelt keine Kontakte, Telefonnummern oder Gerätekennungen an die Update-Prüfung. [Datenschutzhinweise](PRIVACY.md).
+
+## Projekt und Quellcode
+
+CallPilot ist ein unabhängiges Communityprojekt und steht in keiner Verbindung zu Ottocast oder Peugeot. Der eigene Projektcode steht unter der [MIT-Lizenz](LICENSE). Hersteller-Apps und private Signaturschlüssel sind nicht Bestandteil dieses Projekts.
+
+[Selbst bauen](BUILDING.md) · [Änderungen](CHANGELOG.md) · [Veröffentlichungsablauf](RELEASING.md)

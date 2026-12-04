@@ -14,7 +14,9 @@ Die P3 muss zunächst wieder regulär am Fahrzeug funktionieren. Nach Laptop-Dia
 4. App öffnen. Handy in der originalen P3-Geräteverwaltung koppeln; ein bereits verbundenes Handy kann in CallPilot ausgewählt werden.
 5. Bei Bedarf über Optionen die Android-Standardzuordnung anfordern. Diese Zuordnung alleine ersetzt nicht jede herstellerspezifische Telefontaste.
 6. Für die eigene Anrufanzeige und die Tasten-Umleitung in Android unter Bedienungshilfen **CallPilot – Anrufanzeige** einschalten. Die Oberfläche führt bei fehlender Freigabe zu diesen Einstellungen.
-7. Zurück in CallPilot die gewünschten Schalter aktivieren. Den zusätzlich angebotenen schwebenden Bedienungshilfe-Knopf braucht die App nicht; die Freigabe des Dienstes selbst muss bestehen bleiben.
+7. Bei einer frischen Installation sind CallPilot-Anrufanzeige und Fahrzeug-Telefontaste bereits vorbelegt. Nach der Android-Freigabe funktionieren sie ohne weitere Schalter. Bestehende Entscheidungen bleiben bei Updates erhalten. Die separate Verknüpfung mit dem schwebenden Bedienungshilfe-Knopf bleibt aus; die Freigabe des Dienstes selbst muss bestehen bleiben.
+
+Beim ersten Start erklärt die einmalige Einrichtung beide Funktionen und führt zu den Android-Bedienungshilfen. „Später einrichten“ verschiebt die Freigabe; unter Optionen lässt sie sich über „Einrichtung abschließen“ nachholen. Die App schaltet keine Android-Berechtigungen selbst ein.
 
 ## Automatische Rufannahme
 

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="ui_40314f8828" formatted="false">"Telefon"</string>
     <string name="ui_4a7fd0ffba" formatted="false">"Kişiler"</string>
@@ -137,16 +137,16 @@
     <string name="ui_b8cd2b18a9" formatted="false">"Bu yazılım Android varsayılan uygulama seçimini sunmuyor"</string>
     <string name="ui_10a6a6bb8d" formatted="false">"Uygulamamız zaten Android telefon uygulaması olarak seçili"</string>
     <string name="ui_77a652257f" formatted="false">"Android uygulama seçimi burada kullanılamıyor"</string>
-    <string name="ui_0afc8ec534" formatted="false">"Görüşme ekranını otomatik aç"</string>
+    <string name="ui_0afc8ec534" formatted="false">CallPilot arama ekranını her zaman önde göster (önerilir)</string>
     <string name="ui_7d29f66f8d" formatted="false">"Görüşme ekranımızı dene"</string>
     <string name="ui_d9fb988602" formatted="false">"Diğer uygulamaların üzerinde göster"</string>
     <string name="ui_11014b3eea" formatted="false">"Android ayarlarını aç"</string>
     <string name="ui_638f22cb90" formatted="false">"Ayarlar kullanılamıyor"</string>
     <string name="ui_abcad0f2a5" formatted="false">"Yalnızca P3 üzerinde kullanılabilir"</string>
     <string name="ui_ff6a6fcb08" formatted="false">"Test için telefonun boşta olduğu doğrulanmalıdır"</string>
-    <string name="ui_72b2780b43" formatted="false">"Önce görüşme ekranı erişilebilirliğini etkinleştirin"</string>
+    <string name="ui_72b2780b43" formatted="false">Önce CallPilot arama ekranı erişilebilirlik hizmetini etkinleştirin</string>
     <string name="ui_068c969813" formatted="false">"Önce görüşme ekranı erişilebilirliğini etkinleştirin"</string>
-    <string name="ui_86c4e3e81d" formatted="false">"Telefon tuşu telefon uygulamasını açar"</string>
+    <string name="ui_86c4e3e81d" formatted="false">Araç telefon tuşu CallPilot uygulamasını açar</string>
     <string name="ui_7e3abeca62" formatted="false">"Kişileri telefonunuzdan yönetin. Burada görüntüleyebilir ve favori olarak işaretleyebilirsiniz.\n\nMüzik çalma, kişi düzenleme veya silme burada sunulmaz.\n\nBir kişi seçin, numarayı kontrol edin ve Ara düğmesine dokunun."</string>
     <string name="ui_0ecf645352" formatted="false">"Bir kişiye dokunmak numarayı tuş takımına aktarır. Yalnızca Ara düğmesi aramayı başlatır.\n\nFavori eklemek veya çıkarmak için yıldıza 2 saniye basılı tutun. Bırakmak veya parmağı uzaklaştırmak işlemi iptal eder.\n\nKişiler seçili telefonun kayıtlı listesinden okunur. Aramalar bölümünde geçmişi telefondan yenileyebilirsiniz.\n\nFavoriler yalnızca bu uygulamada saklanır. Asıl telefon uygulaması değişmez."</string>
     <string name="ui_5b12915290" formatted="false">"Bu sürüm hakkında"</string>
@@ -197,7 +197,6 @@
     <string name="ui_4d223165b1" formatted="false">"Zaten bir eşitleme sürüyor. Lütfen daha sonra yeniden deneyin."</string>
     <string name="ui_6f937f3688" formatted="false">"Eşitleme başlatıldı"</string>
     <string name="ui_39e137bacc" formatted="false">"Durum kullanılamıyor"</string>
-    <string name="ui_699793ea1b" formatted="false">"P3 Kapat"</string>
     <string name="ui_3e5af3d1b0" formatted="false">"Ayarlar"</string>
     <string name="ui_3234b7ec67" formatted="false">"Yeniden dene"</string>
     <string name="ui_da91bfa7f8" formatted="false">"Sistem menüsü kullanılamıyor. Görüşme sırasında yeniden başlatılamaz."</string>
@@ -206,8 +205,8 @@
     <string name="ui_8fa55abdf6" formatted="false">"Sistem menüsünü açmak için “CallPilot – Görüşme” erişilebilirlik hizmetini etkinleştirin. Telefon uygulamamız da bu hizmeti kullanır."</string>
     <string name="ui_47781239ea" formatted="false">"Android, “CallPilot – Görüşme” için erişilebilirlik izni gerektirir. Uygulamamız ekran içeriğini okumaz ve otomatik dokunuş yapmaz.\n\nİzni verdikten sonra burada testi yeniden başlatın. Önizleme 15 saniye sonra kapanır, gerçek arama başlatamaz ve gerçek arama geldiğinde kapanır. Asıl uygulama etkin kalır.\n\nİzni Android erişilebilirlik ayarlarından istediğiniz zaman kapatabilirsiniz."</string>
     <string name="ui_dd7ef93831" formatted="false">"CallPilot – Görüşme"</string>
-    <string name="ui_7574b2010c" formatted="false">"Görüşme ekranımızı diğer uygulamaların üzerinde gösterir. Ekran içeriğini okumaz ve otomatik dokunuş yapmaz. Yanıtlama ve bitirme için dokunmak gerekir. Ayrı test önizlemesi 15 saniye sonra kapanır ve arama yapamaz. Ayrıca tanınan telefon menüsü tuşuyla telefon uygulamasını ve istek üzerine güç menüsünü açar."</string>
-    <string name="overlay_description" formatted="false">"Görüşme ekranımızı diğer uygulamaların üzerinde gösterir. Ekran içeriğini okumaz ve otomatik dokunuş yapmaz. Yanıtlama ve bitirme için dokunmak gerekir. Ayrı test önizlemesi 15 saniye sonra kapanır ve arama yapamaz. Ayrıca tanınan telefon menüsü tuşuyla telefon uygulamasını ve istek üzerine güç menüsünü açar."</string>
+    <string name="ui_7574b2010c" formatted="false">CallPilot arama ekranını orijinal P3 telefon ekranının üzerinde gösterir ve desteklenen araç telefon tuşu komutuyla CallPilot uygulamasını açar. Ekran içeriğini okumaz ve otomatik dokunma yapmaz. Yalnızca hizmeti etkinleştirin; kısayol gerekli değildir.</string>
+    <string name="overlay_description" formatted="false">CallPilot arama ekranını orijinal P3 telefon ekranının üzerinde gösterir ve desteklenen araç telefon tuşu komutuyla CallPilot uygulamasını açar. Ekran içeriğini okumaz ve otomatik dokunma yapmaz. Yalnızca hizmeti etkinleştirin; kısayol gerekli değildir.</string>
     <plurals name="saved_contacts">
         <item quantity="one">"%1$d kayıtlı · A–Z"</item>
         <item quantity="other">"%1$d kayıtlı · A–Z"</item>

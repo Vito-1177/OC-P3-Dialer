@@ -8,6 +8,8 @@ public final class UpdateChecks {
     public static void main(String[] args)throws Exception{
         ok(UpdatePolicy.compare("1.10","1.9")>0);ok(UpdatePolicy.compare("v1.0.1","1.0")>0);ok(UpdatePolicy.compare("1.0.0","v1.0")==0);ok(UpdatePolicy.compare("0.9","1.0")<0);
         for(String invalid:new String[]{"v1.1-beta.1","1","1.0.0.0","1.0?x","-1.0","1.9999999",null})ok(UpdatePolicy.version(invalid)==null);
+        ok(SetupDefaults.recommended(null));ok(SetupDefaults.recommended(true));ok(!SetupDefaults.recommended(false));
+        ok(SetupDefaults.needsIntroduction(null,null));ok(SetupDefaults.needsIntroduction(false,null));ok(!SetupDefaults.needsIntroduction(false,false));
         long now=20*UpdatePolicy.DAY;
         ok(UpdatePolicy.idle(true,true,7,true,100,0));
         ok(!UpdatePolicy.idle(false,true,7,true,100,0));ok(!UpdatePolicy.idle(true,false,7,true,100,0));
@@ -24,6 +26,6 @@ public final class UpdateChecks {
         wrong=release();wrong.getJSONArray("assets").getJSONObject(0).put("state","new");reject(wrong);
         wrong=release();wrong.getJSONArray("assets").getJSONObject(0).put("name","OC-P3-CallPilot-1.0.apk");reject(wrong);
         ok(UpdateChecker.Release.parse(release().put("body",new String(new char[3000]).replace('\0','a')).toString()).notes.length()<1900);
-        System.out.println("PASS: "+checks+" update checks; no device commands or network requests.");
+        System.out.println("PASS: "+checks+" update/setup checks; no device commands or network requests.");
     }
 }

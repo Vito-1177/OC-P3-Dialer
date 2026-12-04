@@ -1,8 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="auto_answer_hint_choice">Réponse automatique après 3/5 secondes</string>
     <string name="auto_answer_hint_delay" formatted="false">Réponse automatique après %1$d secondes</string>
     <string name="delay_seconds" formatted="false">%1$d secondes</string>
     <string name="accessibility_setup_title">Activer le service d’accessibilité</string>
-    <string name="accessibility_setup_hint" formatted="false">Activez « %1$s » dans les paramètres d’accessibilité Android. Revenez ensuite activer l’option souhaitée. Le service ne lit pas le contenu de l’écran.</string>
+    <string name="accessibility_setup_hint" formatted="false">Dans les paramètres d’accessibilité Android, ouvrez « %1$s » et activez uniquement le commutateur supérieur « Utiliser ». Laissez le raccourci désactivé : il ajoute seulement un bouton flottant. Revenez dans CallPilot. Les réglages existants sont conservés.</string>
+    <string name="overlay_explanation_title">Écran d’appel CallPilot</string>
+    <string name="overlay_explanation">L’application téléphonique système d’origine doit continuer à fonctionner en arrière-plan pour permettre les appels. Son écran s’ouvre donc toujours lors des appels entrants et sortants. Il n’a pas encore été possible de le masquer de manière fiable sans perturber la téléphonie.\n\nCette option superpose l’écran d’appel CallPilot à celui du système pendant les appels. Il est recommandé de l’activer.</string>
+    <string name="phone_key_hint">Associe le bouton téléphone du véhicule à CallPilot. Il n’est malheureusement pas possible de garantir le fonctionnement avec tous les modèles de véhicules.</string>
+    <string name="recommended_setup_title">Configurer CallPilot</string>
+    <string name="recommended_setup_finish">Terminer la configuration</string>
+    <string name="recommended_setup_later">Configurer plus tard</string>
+    <string name="recommended_setup_missing">Les options recommandées sont préparées. Elles nécessitent l’autorisation Android pour fonctionner. Laissez le raccourci séparé désactivé.</string>
 </resources>

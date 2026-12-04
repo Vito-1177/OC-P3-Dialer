@@ -1,8 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="auto_answer_hint_choice">Автоответ через 3/5 с</string>
     <string name="auto_answer_hint_delay" formatted="false">Автоответ через %1$d с</string>
     <string name="delay_seconds" formatted="false">%1$d с</string>
     <string name="accessibility_setup_title">Включить специальные возможности</string>
-    <string name="accessibility_setup_hint" formatted="false">Включите «%1$s» в настройках специальных возможностей Android. Затем вернитесь и включите нужную опцию. Служба не читает содержимое экрана.</string>
+    <string name="accessibility_setup_hint" formatted="false">В настройках специальных возможностей Android откройте «%1$s» и включите только верхний переключатель «Использовать». Отдельный ярлык оставьте выключенным: он лишь добавляет плавающую кнопку. Вернитесь в CallPilot. Существующие настройки сохранятся.</string>
+    <string name="overlay_explanation_title">Экран звонка CallPilot</string>
+    <string name="overlay_explanation">Для работы телефонной связи штатное системное приложение должно оставаться запущенным в фоне. Поэтому при входящих и исходящих звонках его экран по-прежнему открывается. Пока не удалось надёжно отключить его без нарушения работы телефонии.\n\nЭта опция показывает экран звонка CallPilot поверх системного экрана во время звонка, скрывая его. Рекомендуется включить эту опцию.</string>
+    <string name="phone_key_hint">Связывает телефонную кнопку автомобиля с CallPilot. К сожалению, работа этой функции на всех моделях автомобилей не гарантируется.</string>
+    <string name="recommended_setup_title">Настроить CallPilot</string>
+    <string name="recommended_setup_finish">Завершить настройку</string>
+    <string name="recommended_setup_later">Настроить позже</string>
+    <string name="recommended_setup_missing">Рекомендуемые опции подготовлены. Они работают только после разрешения Android. Отдельный ярлык оставьте выключенным.</string>
 </resources>

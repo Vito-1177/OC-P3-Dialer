@@ -13,6 +13,8 @@ First public-release preparation under the name **OC-P3-CallPilot**.
 - Public builds ignore the development demo/protocol-check intent extras.
 - Offline contact QR code for smartphone feedback to oc.p3.callpilot@gmail.com.
 - Manual update check and optional daily public GitHub release check; release notes, seven-day reminder and per-version skip. Downloads and installation require user action.
-- Private test companion apps and their exported bridges excluded.
+- Private test companion apps, exported bridges and unused overlay preview excluded.
+- Clearer overlay and vehicle-phone-button labels; explanations on activation, without long-press help.
+- One-time setup with recommended defaults for missing preferences only; explicit disabled settings are preserved. Android accessibility authorization remains manual; setup can be resumed from Options.
 
 See the release validation report for what was checked on the actual 1.0 artifacts. This preparation does not itself publish a GitHub release.

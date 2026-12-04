@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="ui_40314f8828" formatted="false">"Téléphone"</string>
     <string name="ui_4a7fd0ffba" formatted="false">"Contacts"</string>
@@ -137,16 +137,16 @@
     <string name="ui_b8cd2b18a9" formatted="false">"Ce micrologiciel ne permet pas de choisir l’application Android par défaut"</string>
     <string name="ui_10a6a6bb8d" formatted="false">"Notre application est déjà choisie comme téléphone Android"</string>
     <string name="ui_77a652257f" formatted="false">"Le choix de l’application Android est indisponible ici"</string>
-    <string name="ui_0afc8ec534" formatted="false">"Ouvrir automatiquement l’écran d’appel"</string>
+    <string name="ui_0afc8ec534" formatted="false">Toujours afficher l’écran d’appel CallPilot au premier plan (recommandé)</string>
     <string name="ui_7d29f66f8d" formatted="false">"Tester notre écran d’appel"</string>
     <string name="ui_d9fb988602" formatted="false">"Notre écran au-dessus des autres applications"</string>
     <string name="ui_11014b3eea" formatted="false">"Ouvrir les paramètres Android"</string>
     <string name="ui_638f22cb90" formatted="false">"Paramètres indisponibles"</string>
     <string name="ui_abcad0f2a5" formatted="false">"Disponible uniquement sur le P3"</string>
     <string name="ui_ff6a6fcb08" formatted="false">"Le test nécessite un téléphone confirmé au repos"</string>
-    <string name="ui_72b2780b43" formatted="false">"Activez d’abord l’accessibilité pour l’écran d’appel"</string>
+    <string name="ui_72b2780b43" formatted="false">Activez d’abord le service d’accessibilité de l’écran d’appel CallPilot</string>
     <string name="ui_068c969813" formatted="false">"Activez d’abord l’accessibilité pour l’écran d’appel"</string>
-    <string name="ui_86c4e3e81d" formatted="false">"Touche Téléphone : ouvrir l’application"</string>
+    <string name="ui_86c4e3e81d" formatted="false">Le bouton téléphone du véhicule ouvre CallPilot</string>
     <string name="ui_7e3abeca62" formatted="false">"Gérez les contacts sur votre téléphone. Ici, vous pouvez les consulter et ajouter des favoris.\n\nLa lecture de musique et la modification ou suppression de contacts ne sont pas proposées.\n\nChoisissez un contact, vérifiez le numéro, puis appuyez sur Appeler."</string>
     <string name="ui_0ecf645352" formatted="false">"Toucher un contact remplit le clavier. Seul Appeler lance l’appel.\n\nPour ajouter ou retirer un favori, maintenez l’étoile 2 secondes. Relâcher ou glisser ailleurs annule.\n\nLes contacts proviennent de la liste enregistrée du téléphone choisi. Actualisez les appels depuis le téléphone dans Appels.\n\nLes favoris sont enregistrés uniquement dans cette application. L’application d’origine reste inchangée."</string>
     <string name="ui_5b12915290" formatted="false">"À propos de cette version"</string>
@@ -197,7 +197,6 @@
     <string name="ui_4d223165b1" formatted="false">"Une synchronisation est déjà en cours. Réessayez plus tard."</string>
     <string name="ui_6f937f3688" formatted="false">"Synchronisation démarrée"</string>
     <string name="ui_39e137bacc" formatted="false">"État indisponible"</string>
-    <string name="ui_699793ea1b" formatted="false">"Éteindre le P3"</string>
     <string name="ui_3e5af3d1b0" formatted="false">"Paramètres"</string>
     <string name="ui_3234b7ec67" formatted="false">"Réessayer"</string>
     <string name="ui_da91bfa7f8" formatted="false">"Menu système indisponible. Le redémarrage est bloqué pendant un appel."</string>
@@ -206,8 +205,8 @@
     <string name="ui_8fa55abdf6" formatted="false">"Pour ouvrir le menu système, activez le service d’accessibilité « CallPilot – Appels ». Notre application Téléphone l’utilise aussi."</string>
     <string name="ui_47781239ea" formatted="false">"Android nécessite l’autorisation d’accessibilité pour « CallPilot – Appels ». Notre application ne lit pas le contenu de l’écran et n’effectue aucun appui automatique.\n\nAprès activation, relancez le test ici. L’aperçu se ferme après 15 secondes, ne peut pas passer d’appels réels et se ferme lors d’un appel réel. L’application d’origine reste active.\n\nVous pouvez désactiver cette autorisation dans les paramètres d’accessibilité Android."</string>
     <string name="ui_dd7ef93831" formatted="false">"CallPilot – Appels"</string>
-    <string name="ui_7574b2010c" formatted="false">"Affiche notre écran d’appel au-dessus des autres applications. Ne lit pas le contenu de l’écran et n’effectue aucun appui automatique. Répondre et raccrocher nécessitent un appui. Un aperçu de test distinct se ferme après 15 secondes et ne peut pas passer d’appels. Ouvre aussi l’application Téléphone sur commande reconnue et le menu d’alimentation sur demande."</string>
-    <string name="overlay_description" formatted="false">"Affiche notre écran d’appel au-dessus des autres applications. Ne lit pas le contenu de l’écran et n’effectue aucun appui automatique. Répondre et raccrocher nécessitent un appui. Un aperçu de test distinct se ferme après 15 secondes et ne peut pas passer d’appels. Ouvre aussi l’application Téléphone sur commande reconnue et le menu d’alimentation sur demande."</string>
+    <string name="ui_7574b2010c" formatted="false">Affiche les commandes CallPilot au-dessus de l’écran téléphonique P3 et ouvre CallPilot avec la commande prise en charge du bouton téléphone. Ne lit pas l’écran et ne simule aucun appui. Activez uniquement le service ; le raccourci est inutile.</string>
+    <string name="overlay_description" formatted="false">Affiche les commandes CallPilot au-dessus de l’écran téléphonique P3 et ouvre CallPilot avec la commande prise en charge du bouton téléphone. Ne lit pas l’écran et ne simule aucun appui. Activez uniquement le service ; le raccourci est inutile.</string>
     <plurals name="saved_contacts">
         <item quantity="one">"%1$d enregistrés · A–Z"</item>
         <item quantity="other">"%1$d enregistrés · A–Z"</item>

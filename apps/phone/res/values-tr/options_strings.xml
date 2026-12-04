@@ -1,8 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="auto_answer_hint_choice">3/5 saniye sonra otomatik yanıtla</string>
     <string name="auto_answer_hint_delay" formatted="false">%1$d saniye sonra otomatik yanıtla</string>
     <string name="delay_seconds" formatted="false">%1$d saniye</string>
     <string name="accessibility_setup_title">Erişilebilirlik hizmetini etkinleştir</string>
-    <string name="accessibility_setup_hint" formatted="false">Android erişilebilirlik ayarlarında “%1$s” hizmetini etkinleştirin. Ardından geri dönüp istediğiniz seçeneği açın. Hizmet ekran içeriğini okumaz.</string>
+    <string name="accessibility_setup_hint" formatted="false">Android erişilebilirlik ayarlarında “%1$s” hizmetini açın ve yalnızca üstteki “Kullan” anahtarını etkinleştirin. Ayrı kısayolu kapalı bırakın; yalnızca yüzen düğme ekler. Ardından CallPilot uygulamasına dönün. Mevcut ayarlar korunur.</string>
+    <string name="overlay_explanation_title">CallPilot arama ekranı</string>
+    <string name="overlay_explanation">Telefon görüşmelerinin çalışması için orijinal sistem telefon uygulaması arka planda çalışmaya devam etmelidir. Bu nedenle gelen ve giden aramalarda sistemin arama ekranı da açılır. Telefon işlevini etkilemeden bu ekranı güvenilir biçimde engellemek henüz mümkün olmadı.\n\nBu seçenek, görüşme sırasında CallPilot arama ekranını sistem ekranının üzerine yerleştirerek onu kapatır. Bu seçeneği etkinleştirmeniz önerilir.</string>
+    <string name="phone_key_hint">Aracın telefon tuşunu CallPilot ile ilişkilendirir. Ne yazık ki bunun her araç modelinde çalışacağı garanti edilemez.</string>
+    <string name="recommended_setup_title">CallPilot kurulumu</string>
+    <string name="recommended_setup_finish">Kurulumu tamamla</string>
+    <string name="recommended_setup_later">Daha sonra kur</string>
+    <string name="recommended_setup_missing">Önerilen seçenekler hazırdır. Yalnızca Android izninden sonra çalışırlar. Ayrı kısayolu kapalı bırakın.</string>
 </resources>
