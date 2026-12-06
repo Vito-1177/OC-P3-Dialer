@@ -12,7 +12,7 @@ import java.nio.charset.StandardCharsets;
 
 /** Opt-in public release lookup; APK download and installation require an explicit tap. */
 final class UpdateChecker {
-    private static final String API="https://api.github.com/repos/P3-Callpilot/OC-P3-CallPilot/releases/latest";
+    private static final String API="https://api.github.com/repos/Vito-1177/OC-P3-Dialer/releases/latest";
     private final Activity activity;
     private final SharedPreferences preferences;
     private final Handler handler=new Handler(Looper.getMainLooper());

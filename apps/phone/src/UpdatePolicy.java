@@ -5,7 +5,7 @@ import java.net.URI;
 /** Pure release rules, independent of networking and Android UI. */
 final class UpdatePolicy {
     static final long DAY=24L*60*60*1000, WEEK=7*DAY;
-    static final String REPOSITORY="https://github.com/P3-Callpilot/OC-P3-CallPilot";
+    static final String REPOSITORY="https://github.com/Vito-1177/OC-P3-Dialer";
     static long[] version(String value){
         if(value==null||!value.matches("v?[0-9]{1,6}(\\.[0-9]{1,6}){1,2}"))return null;
         String[] parts=value.replaceFirst("^v","").split("\\.");long[] result={0,0,0};
@@ -21,6 +21,6 @@ final class UpdatePolicy {
         return compare(remote,local)>0&&(manual||((version(skipped)==null||compare(remote,skipped)!=0)&&now>=later));
     }
     static boolean releaseUrl(String value){
-        try{URI u=new URI(value);String prefix="/P3-Callpilot/OC-P3-CallPilot/releases/tag/";return "https".equals(u.getScheme())&&"github.com".equals(u.getHost())&&u.getPort()==-1&&u.getUserInfo()==null&&u.getRawQuery()==null&&u.getRawFragment()==null&&u.getRawPath()!=null&&u.getRawPath().startsWith(prefix)&&version(u.getRawPath().substring(prefix.length()))!=null;}catch(Exception e){return false;}
+        try{URI u=new URI(value);String prefix="/Vito-1177/OC-P3-Dialer/releases/tag/";return "https".equals(u.getScheme())&&"github.com".equals(u.getHost())&&u.getPort()==-1&&u.getUserInfo()==null&&u.getRawQuery()==null&&u.getRawFragment()==null&&u.getRawPath()!=null&&u.getRawPath().startsWith(prefix)&&version(u.getRawPath().substring(prefix.length()))!=null;}catch(Exception e){return false;}
     }
 }

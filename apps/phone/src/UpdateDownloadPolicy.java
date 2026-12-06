@@ -11,7 +11,7 @@ final class UpdateDownloadPolicy {
     static boolean size(long bytes){return bytes>0&&bytes<=MAX_BYTES;}
     static String assetName(String version,boolean legacy){return (legacy?"OC-P3-CallPilot-":"OC-P3-Dialer-")+version+".apk";}
     static boolean assetUrl(String value,String tag,String name){
-        try{URI u=new URI(value);return secure(u)&&"github.com".equals(u.getHost())&&u.getRawQuery()==null&&u.getRawFragment()==null&&u.getRawPath().equals("/P3-Callpilot/OC-P3-CallPilot/releases/download/"+tag+"/"+name);}
+        try{URI u=new URI(value);return secure(u)&&"github.com".equals(u.getHost())&&u.getRawQuery()==null&&u.getRawFragment()==null&&u.getRawPath().equals("/Vito-1177/OC-P3-Dialer/releases/download/"+tag+"/"+name);}
         catch(Exception e){return false;}
     }
     private static boolean secure(URI u){return "https".equals(u.getScheme())&&u.getUserInfo()==null&&u.getPort()==-1;}
