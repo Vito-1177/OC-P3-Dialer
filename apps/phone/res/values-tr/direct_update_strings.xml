@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_install" formatted="false">Güncellemeyi yükle</string>
+    <string name="update_downloading" formatted="false">Güncelleme indiriliyor</string>
+    <string name="update_progress" formatted="false">İndirildi: %1$d%%</string>
+    <string name="update_cancel" formatted="false">İptal</string>
+    <string name="update_download_failed" formatted="false">İndirme iptal edildi veya APK doğrulanamadı. Lütfen tekrar deneyin.</string>
+    <string name="update_ready" formatted="false">Güncelleme doğrulandı ve yüklemeye hazır.</string>
+    <string name="update_permission_title" formatted="false">Yüklemeye izin ver</string>
+    <string name="update_permission_hint" formatted="false">Android, OC-P3 Dialer üzerinden yüklemeyi açmak için bir kez izin ister. Sonraki ekranda bu kaynağa izin verin, uygulamaya dönün ve Güncellemeyi yükle seçeneğine dokunun. Her yüklemeyi Android içinde ayrıca onaylarsınız.</string>
+    <string name="update_settings" formatted="false">Ayarları aç</string>
+    <string name="update_install_failed" formatted="false">Android yükleyicisi açılamadı.</string>
+</resources>

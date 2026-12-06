@@ -1,4 +1,4 @@
-# OC-P3 Dialer 1.1
+# OC-P3 Dialer 1.2
 
 *Die Abbildungen zeigen Version 1.0 mit dem früheren Namen. Version 1.1 heißt OC-P3 Dialer.*
 ![OC-P3 Dialer-Kontaktansicht im Peugeot-Touchscreen mit freien Klimabereichen links und rechts](docs/screenshots/00-peugeot-titelbild.png)
@@ -47,7 +47,7 @@ Die folgenden Aufnahmen stammen aus einer separaten Screenshot-Vorschau. Namen, 
 
 ## Herunterladen und einrichten
 
-Die installierbare Datei heißt **`OC-P3-Dialer-1.1.apk`**. Sie gehört bei GitHub zu den **Assets** der [Veröffentlichung](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). Die automatisch angebotenen Quellcode-ZIPs sind keine Installationsdateien.
+Die installierbare Datei heißt **`OC-P3-Dialer-1.2.apk`**. Sie gehört bei GitHub zu den **Assets** der [Veröffentlichung](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). Die automatisch angebotenen Quellcode-ZIPs sind keine Installationsdateien.
 
 1. APK auf die P3 kopieren und dort im Dateimanager öffnen.
 2. OC-P3 Dialer starten und der einmaligen Einrichtung folgen. Bei einer frischen Installation sind die eigene Anrufanzeige und die Fahrzeug-Telefontasten-Verknüpfung in der App vorbereitet.
@@ -68,7 +68,7 @@ Andere Firmwarestände, P3-Varianten und Fahrzeugkombinationen wurden bislang ni
 
 Unter „Optionen → Nach Updates suchen“ lässt sich manuell prüfen, ob eine neuere öffentliche GitHub-Version vorliegt. Die automatische Prüfung ist bei neuen Installationen zunächst ausgeschaltet und kann freiwillig aktiviert werden. Sie prüft höchstens einmal täglich bei geöffneter App und ohne laufendes Gespräch.
 
-Ein verfügbares Update zeigt Versionsnummer und Änderungsbeschreibung. Zur Auswahl stehen **„Zum Download“**, **„In 7 Tagen erinnern“** und **„Diese Version überspringen“**. Eine manuelle Suche berücksichtigt diese Ausnahmen nicht. Es gibt keine automatischen APK-Downloads oder Installationen und keine Updatefenster während eines Gesprächs.
+Ein verfügbares Update zeigt Versionsnummer und Änderungsbeschreibung. Zur Auswahl stehen **„Jetzt aktualisieren“**, **„In 7 Tagen erinnern“** und **„Diese Version überspringen“**. Eine manuelle Suche berücksichtigt diese Ausnahmen nicht. Der Download startet nur nach Antippen. Die App prüft die APK und öffnet anschließend den Android-Installer. Beim ersten Mal ist die Android-Freigabe für Installationen aus dieser Quelle erforderlich. Jede Installation muss bestätigt werden. Während erkannter Gespräche erscheinen keine Updatefenster; laufende Downloads werden abgebrochen.
 
 Für die Prüfung muss das Projekt öffentlich sein und eine reguläre Veröffentlichung mit passender APK bereitstehen. Private Projekte, Entwürfe und Vorabversionen werden nicht als Updates angeboten.
 

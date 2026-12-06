@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2 — 2026-12-06
+
+**Verbesserung der Updatefunktion**
+
+- Explicit APK download within the app, progress display and cancellation.
+- Verify size, optional GitHub SHA-256 digest, package, higher version code and identical signing certificate before offering installation.
+- Temporary read-only APK grant to Android installer; source authorization and each installation remain user-confirmed.
+- Download cancellation on detected calls; no installer launch during detected calls.
+- Complete app name on two lines in narrow navigation rails.
+- All five languages and privacy notices updated. Existing favourites and settings retained by in-place updates.
+- Local device test with separate test package passed; this test does not perform phone calls or alter the installed phone app.
+
 ## 1.1 — 2026-12-06
 
 - Renamed the visible app and all five language versions to **OC-P3 Dialer**.

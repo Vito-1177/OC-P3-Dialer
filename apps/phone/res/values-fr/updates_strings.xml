@@ -2,7 +2,7 @@
 <resources>
     <string name="update_check_version">Rechercher des mises à jour · Version %1$s</string>
     <string name="update_automatic">Vérifier automatiquement une fois par jour</string>
-    <string name="update_privacy">Facultatif : consulte les versions publiques sur GitHub lorsque l’application est ouverte. Aucun contact ni identifiant d’appareil n’est envoyé.</string>
+    <string name="update_privacy">Facultatif : recherche les versions publiques GitHub lorsque l’application est ouverte. Une APK est téléchargée uniquement après votre demande. Aucun contact ni identifiant d’appareil n’est transmis.</string>
     <string name="update_wait_call">Veuillez vérifier après l’appel, lorsque le service téléphonique est prêt.</string>
     <string name="update_checking">Recherche de mises à jour…</string>
     <string name="update_unpublished">Aucune version publique disponible, ou le projet est privé.</string>
@@ -10,8 +10,8 @@
     <string name="update_current">Vous utilisez la dernière version disponible.</string>
     <string name="update_available">Mise à jour disponible : %1$s</string>
     <string name="update_no_notes">Aucune description des modifications disponible.</string>
-    <string name="update_download_hint">La page de publication s’ouvre dans le navigateur. Vous décidez du téléchargement et de l’installation de l’APK.</string>
-    <string name="update_download">Ouvrir le téléchargement</string>
+    <string name="update_download_hint">Télécharge l’APK depuis GitHub et vérifie l’application, la version et la signature. Vous confirmez l’installation dans Android.</string>
+    <string name="update_download">Mettre à jour maintenant</string>
     <string name="update_later">Rappeler dans 7 jours</string>
     <string name="update_skip">Ignorer cette version</string>
     <string name="update_no_browser">Aucun navigateur trouvé pour ouvrir la page de publication.</string>

@@ -515,7 +515,9 @@ public final class MainActivity extends Activity {
         LinearLayout nav=new LinearLayout(uiContext);nav.setOrientation(LinearLayout.VERTICAL);nav.setPadding(dp(10),dp(8),dp(10),dp(8));
         // Fill taller windows evenly, retaining a scrollable touch target minimum on short displays.
         nav.setMinimumHeight(dp(40+5*(48+4)+16));scroll.addView(nav,new ScrollView.LayoutParams(-1,-2));
-        TextView title=text(L10n.t("brand_short"),20,MINT);title.setSingleLine();title.setAutoSizeTextTypeUniformWithConfiguration(15,20,1,android.util.TypedValue.COMPLEX_UNIT_SP);title.setTypeface(null,Typeface.BOLD);title.setGravity(Gravity.CENTER_VERTICAL);
+        String brand=L10n.t("brand_short");
+        if(lastWidth<dp(800))brand=brand.replace(" ","\n");
+        TextView title=text(brand,20,MINT);title.setSingleLine(false);title.setMaxLines(2);title.setIncludeFontPadding(false);title.setAutoSizeTextTypeUniformWithConfiguration(14,20,1,android.util.TypedValue.COMPLEX_UNIT_SP);title.setTypeface(null,Typeface.BOLD);title.setGravity(Gravity.CENTER);
         if(!phoneCalls().isEmpty()){title.setText(L10n.t("ui_3cd76eb7ac"));title.setContentDescription(L10n.t("ui_9c6e34e60c"));title.setOnClickListener(v->{callMode=true;buildLayout();});}
         nav.addView(title,new LinearLayout.LayoutParams(-1,dp(40)));railBrand=title;
         for(TextView tab:navigation()){tab.setMinHeight(dp(48));LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,0,1);p.topMargin=dp(4);nav.addView(tab,p);}

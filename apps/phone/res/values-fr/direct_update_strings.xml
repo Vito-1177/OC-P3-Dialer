@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_install" formatted="false">Installer la mise à jour</string>
+    <string name="update_downloading" formatted="false">Téléchargement de la mise à jour</string>
+    <string name="update_progress" formatted="false">Téléchargé : %1$d%%</string>
+    <string name="update_cancel" formatted="false">Annuler</string>
+    <string name="update_download_failed" formatted="false">Le téléchargement a été annulé ou la vérification de l’APK a échoué. Réessayez.</string>
+    <string name="update_ready" formatted="false">Mise à jour vérifiée et prête à être installée.</string>
+    <string name="update_permission_title" formatted="false">Autoriser l’installation</string>
+    <string name="update_permission_hint" formatted="false">Android demande une autorisation initiale pour ouvrir une installation depuis OC-P3 Dialer. Autorisez cette source dans l’écran suivant, revenez dans l’application et appuyez sur Installer la mise à jour. Chaque installation doit être confirmée dans Android.</string>
+    <string name="update_settings" formatted="false">Ouvrir les paramètres</string>
+    <string name="update_install_failed" formatted="false">Impossible d’ouvrir le programme d’installation Android.</string>
+</resources>

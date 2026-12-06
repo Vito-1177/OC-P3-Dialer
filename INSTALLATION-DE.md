@@ -10,7 +10,7 @@ Die P3 muss zunächst wieder regulär am Fahrzeug funktionieren. Nach Laptop-Dia
 
 1. APKs nur aus dem angekündigten Projekt-Release beziehen. Die SHA-256-Prüfsummen mit der beigefügten Liste vergleichen.
 2. APK auf die P3 kopieren und über den Dateimanager öffnen. Falls Android fragt, diesem Dateimanager das Installieren aus dieser Quelle erlauben.
-3. **OC-P3-Dialer-1.1.apk** installieren.
+3. **OC-P3-Dialer-1.2.apk** installieren.
 4. App öffnen. Handy in der originalen P3-Geräteverwaltung koppeln; ein bereits verbundenes Handy kann in OC-P3 Dialer ausgewählt werden.
 5. Bei Bedarf über Optionen die Android-Standardzuordnung anfordern. Diese Zuordnung alleine ersetzt nicht jede herstellerspezifische Telefontaste.
 6. Für die eigene Anrufanzeige und die Tasten-Umleitung in Android unter Bedienungshilfen **OC-P3 Dialer – Anrufanzeige** einschalten. Die Oberfläche führt bei fehlender Freigabe zu diesen Einstellungen.

@@ -1,9 +1,10 @@
 package org.ocp3.callpilot;
 import org.json.*;
+import java.io.*;
 public final class UpdateChecks {
     static int checks;
     static void ok(boolean v){checks++;if(!v)throw new AssertionError("Check "+checks);}
-    static JSONObject release()throws Exception{return new JSONObject().put("tag_name","v1.1").put("html_url",UpdatePolicy.REPOSITORY+"/releases/tag/v1.1").put("draft",false).put("prerelease",false).put("body","Fixed contacts\nImproved layout").put("assets",new JSONArray().put(new JSONObject().put("name","OC-P3-CallPilot-1.1.apk").put("state","uploaded").put("size",12345)));}
+    static JSONObject release()throws Exception{return new JSONObject().put("tag_name","v1.1").put("html_url",UpdatePolicy.REPOSITORY+"/releases/tag/v1.1").put("draft",false).put("prerelease",false).put("body","Fixed contacts\nImproved layout").put("assets",new JSONArray().put(new JSONObject().put("name","OC-P3-CallPilot-1.1.apk").put("state","uploaded").put("size",12345).put("browser_download_url",UpdatePolicy.REPOSITORY+"/releases/download/v1.1/OC-P3-CallPilot-1.1.apk")));}
     static void reject(JSONObject json){boolean rejected=false;try{UpdateChecker.Release.parse(json.toString());}catch(Exception e){rejected=true;}ok(rejected);}
     public static void main(String[] args)throws Exception{
         ok(UpdatePolicy.compare("1.10","1.9")>0);ok(UpdatePolicy.compare("v1.0.1","1.0")>0);ok(UpdatePolicy.compare("1.0.0","v1.0")==0);ok(UpdatePolicy.compare("0.9","1.0")<0);
@@ -26,7 +27,22 @@ public final class UpdateChecks {
         wrong=release();wrong.getJSONArray("assets").getJSONObject(0).put("state","new");reject(wrong);
         wrong=release();wrong.getJSONArray("assets").getJSONObject(0).put("name","OC-P3-CallPilot-1.0.apk");reject(wrong);
         ok(UpdateChecker.Release.parse(release().put("body",new String(new char[3000]).replace('\0','a')).toString()).notes.length()<1900);
-        JSONObject renamed=release();renamed.getJSONArray("assets").getJSONObject(0).put("name","OC-P3-Dialer-1.1.apk");ok(UpdateChecker.Release.parse(renamed.toString()).version.equals("1.1"));
+        JSONObject renamed=release();renamed.getJSONArray("assets").getJSONObject(0).put("name","OC-P3-Dialer-1.1.apk").put("browser_download_url",UpdatePolicy.REPOSITORY+"/releases/download/v1.1/OC-P3-Dialer-1.1.apk");ok(UpdateChecker.Release.parse(renamed.toString()).version.equals("1.1"));
+        reject(release().put("assets",new JSONArray().put(release().getJSONArray("assets").getJSONObject(0).put("browser_download_url","https://evil.example/a.apk"))));
+        JSONObject huge=release();huge.getJSONArray("assets").getJSONObject(0).put("size",UpdateDownloadPolicy.MAX_BYTES+1);reject(huge);
+        JSONObject digest=release();digest.getJSONArray("assets").getJSONObject(0).put("digest","sha256:bad");reject(digest);
+        digest=release();digest.getJSONArray("assets").getJSONObject(0).put("digest","sha256:"+new String(new char[64]).replace('\0','a'));ok(UpdateChecker.Release.parse(digest.toString()).apkDigest.length()==71);
+        JSONObject both=release();both.getJSONArray("assets").put(renamed.getJSONArray("assets").getJSONObject(0));ok(UpdateChecker.Release.parse(both.toString()).apkName.equals("OC-P3-Dialer-1.1.apk"));
+        ok(!UpdateDownloadPolicy.size(0));ok(UpdateDownloadPolicy.size(UpdateDownloadPolicy.MAX_BYTES));ok(!UpdateDownloadPolicy.size(UpdateDownloadPolicy.MAX_BYTES+1));
+        String asset=UpdatePolicy.REPOSITORY+"/releases/download/v1.1/OC-P3-Dialer-1.1.apk";
+        ok(UpdateDownloadPolicy.assetUrl(asset,"v1.1","OC-P3-Dialer-1.1.apk"));
+        for(String bad:new String[]{asset.replace("https:","http:"),asset+"?x=1",asset+"#x",asset.replace("github.com","github.com.evil.example"),asset.replace("github.com","evil@github.com"),asset.replace("v1.1/","v1.2/"),asset.replace("github.com","github.com:443")})ok(!UpdateDownloadPolicy.assetUrl(bad,"v1.1","OC-P3-Dialer-1.1.apk"));
+        ok(UpdateDownloadPolicy.redirectUrl("https://release-assets.githubusercontent.com/github-production-release-asset/a/b?sig=example"));
+        for(String bad:new String[]{"http://release-assets.githubusercontent.com/github-production-release-asset/a","https://evil.example/github-production-release-asset/a","https://release-assets.githubusercontent.com.evil.example/github-production-release-asset/a","https://user@release-assets.githubusercontent.com/github-production-release-asset/a","https://release-assets.githubusercontent.com/other/a"})ok(!UpdateDownloadPolicy.redirectUrl(bad));
+        ByteArrayOutputStream out=new ByteArrayOutputStream();byte[] input={1,2,3};UpdateDownloadPolicy.copy(new ByteArrayInputStream(input),out,3,()->false,n->{});ok(java.util.Arrays.equals(input,out.toByteArray()));
+        for(int mode=0;mode<3;mode++){
+            final int m=mode;boolean failed=false;try{UpdateDownloadPolicy.copy(new ByteArrayInputStream(input),new ByteArrayOutputStream(),m==0?2:m==1?4:3,()->m==2,n->{});}catch(IOException expected){failed=true;}ok(failed);
+        }
         System.out.println("PASS: "+checks+" update/setup checks; no device commands or network requests.");
     }
 }

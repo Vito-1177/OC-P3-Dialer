@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_install" formatted="false">Установить обновление</string>
+    <string name="update_downloading" formatted="false">Загрузка обновления</string>
+    <string name="update_progress" formatted="false">Загружено: %1$d%%</string>
+    <string name="update_cancel" formatted="false">Отмена</string>
+    <string name="update_download_failed" formatted="false">Загрузка отменена или проверка APK не пройдена. Повторите попытку.</string>
+    <string name="update_ready" formatted="false">Обновление проверено и готово к установке.</string>
+    <string name="update_permission_title" formatted="false">Разрешить установку</string>
+    <string name="update_permission_hint" formatted="false">Android требует один раз разрешить установку из OC-P3 Dialer. На следующем экране разрешите этот источник, вернитесь в приложение и нажмите «Установить обновление». Каждую установку по-прежнему нужно подтвердить в Android.</string>
+    <string name="update_settings" formatted="false">Открыть настройки</string>
+    <string name="update_install_failed" formatted="false">Не удалось открыть установщик Android.</string>
+</resources>

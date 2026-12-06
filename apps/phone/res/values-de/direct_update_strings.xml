@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_install" formatted="false">Update installieren</string>
+    <string name="update_downloading" formatted="false">Update wird heruntergeladen</string>
+    <string name="update_progress" formatted="false">Heruntergeladen: %1$d%%</string>
+    <string name="update_cancel" formatted="false">Abbrechen</string>
+    <string name="update_download_failed" formatted="false">Der Download wurde abgebrochen oder die APK konnte nicht geprüft werden. Bitte erneut versuchen.</string>
+    <string name="update_ready" formatted="false">Update geprüft und zur Installation bereit.</string>
+    <string name="update_permission_title" formatted="false">Update-Installation erlauben</string>
+    <string name="update_permission_hint" formatted="false">Android benötigt einmalig deine Freigabe, damit OC-P3 Dialer eine Installation öffnen darf. Aktiviere auf der nächsten Seite „Dieser Quelle vertrauen“ bzw. „Aus dieser Quelle zulassen“, kehre zur App zurück und tippe auf Update installieren. Jede Installation bestätigst du weiterhin selbst in Android.</string>
+    <string name="update_settings" formatted="false">Einstellungen öffnen</string>
+    <string name="update_install_failed" formatted="false">Die Android-Installation konnte nicht geöffnet werden.</string>
+</resources>

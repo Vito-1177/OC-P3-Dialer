@@ -2,7 +2,7 @@
 <resources>
     <string name="update_check_version">Проверить обновления · Версия %1$s</string>
     <string name="update_automatic">Автоматически проверять раз в день</string>
-    <string name="update_privacy">По желанию: получает общедоступные сведения о версиях с GitHub, когда приложение открыто. Контакты и идентификаторы устройства не отправляются.</string>
+    <string name="update_privacy">По желанию: проверяет общедоступные версии GitHub при открытом приложении. APK загружается только после нажатия «Обновить сейчас». Контакты и идентификаторы устройства не передаются.</string>
     <string name="update_wait_call">Проверьте после завершения звонка, когда телефонная служба будет готова.</string>
     <string name="update_checking">Проверка обновлений…</string>
     <string name="update_unpublished">Общедоступной версии пока нет или проект закрытый.</string>
@@ -10,8 +10,8 @@
     <string name="update_current">У вас установлена последняя доступная версия.</string>
     <string name="update_available">Доступно обновление: %1$s</string>
     <string name="update_no_notes">Описание изменений отсутствует.</string>
-    <string name="update_download_hint">Страница выпуска откроется в браузере. Вы сами решаете, скачивать и устанавливать ли APK.</string>
-    <string name="update_download">Перейти к загрузке</string>
+    <string name="update_download_hint">Загружает APK с GitHub и проверяет приложение, версию и подпись. Установку вы подтверждаете в Android.</string>
+    <string name="update_download">Обновить сейчас</string>
     <string name="update_later">Напомнить через 7 дней</string>
     <string name="update_skip">Пропустить эту версию</string>
     <string name="update_no_browser">Не найден браузер для открытия страницы выпуска.</string>

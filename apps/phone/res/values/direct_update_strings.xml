@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="update_install" formatted="false">Install update</string>
+    <string name="update_downloading" formatted="false">Downloading update</string>
+    <string name="update_progress" formatted="false">Downloaded: %1$d%%</string>
+    <string name="update_cancel" formatted="false">Cancel</string>
+    <string name="update_download_failed" formatted="false">The download was cancelled or the APK could not be verified. Please try again.</string>
+    <string name="update_ready" formatted="false">Update verified and ready to install.</string>
+    <string name="update_permission_title" formatted="false">Allow update installation</string>
+    <string name="update_permission_hint" formatted="false">Android requires a one-time permission for OC-P3 Dialer to open an installation. Enable “Allow from this source” in the next screen, return to the app and tap Install update. Android will still ask you to confirm each installation.</string>
+    <string name="update_settings" formatted="false">Open settings</string>
+    <string name="update_install_failed" formatted="false">The Android installer could not be opened.</string>
+</resources>

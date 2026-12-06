@@ -1,4 +1,4 @@
-# OC-P3 Dialer 1.1
+# OC-P3 Dialer 1.2
 
 *Screenshots show version 1.0 with the previous name; version 1.1 is named OC-P3 Dialer.*
 ![OC-P3 Dialer contacts on a Peugeot touchscreen, with both climate-control areas visible](docs/screenshots/00-peugeot-titelbild.png)
@@ -44,7 +44,7 @@ These captures come from a separate screenshot preview with fictional contacts, 
 
 ## Download and setup
 
-Download **`OC-P3-Dialer-1.1.apk`** from the **Assets** section of the [release](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). GitHub’s automatically generated source archives are not installable APKs.
+Download **`OC-P3-Dialer-1.2.apk`** from the **Assets** section of the [release](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). GitHub’s automatically generated source archives are not installable APKs.
 
 Install on the P3 and follow first-run setup. A fresh installation prepares the recommended call-screen and vehicle-phone-button options. Android accessibility authorization must be granted by the user. Enable **OC-P3 Dialer – Call screen** itself and leave its separate floating accessibility shortcut off. Return to OC-P3 Dialer and check the connected phone. Existing explicit settings remain unchanged on updates.
 
@@ -58,7 +58,7 @@ Other firmware, P3 variants and vehicle combinations remain unconfirmed. The app
 
 ## Updates and privacy
 
-Automatic checking is initially off. When enabled, it checks at most daily while the app is open and the phone service is idle. Manual checks remain available. No update dialog is shown during a call. No APK is downloaded or installed automatically.
+Automatic checking is initially off. When enabled, it checks at most daily while the app is open and the phone service is idle. Manual checks remain available. No update dialog is shown during a call. Tapping Update now downloads the APK, verifies its package, version and signing certificate, then opens the Android installer. The source requires one-time Android authorization; each installation still requires confirmation. Downloads stop when a call is detected.
 
 Checks use public GitHub release information without sending contacts, phone numbers or device identifiers. GitHub receives ordinary connection information, including the public IP address. The project must be public and provide a stable release with the matching APK. Drafts and prereleases are excluded. [Privacy notes](PRIVACY.md).
 
