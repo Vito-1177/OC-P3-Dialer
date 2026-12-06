@@ -34,6 +34,6 @@ The bundled `drawable-nodpi/feedback_qr.png` encodes `mailto:oc.p3.dialer@gmail.
 
 ## Publishing an update
 
-Use stable numeric tags `vMAJOR.MINOR` or `vMAJOR.MINOR.PATCH`, raise the Android versionCode, and set versionName to that numeric version. Sign with the same release certificate. Publish a regular (not draft/prerelease) release in `P3-Callpilot/OC-P3-CallPilot` with an uploaded `OC-P3 Dialer-X.Y[.Z].apk` asset. Keep the release description short and readable: it appears as plain text in the update dialog (up to 1800 characters). GitHub must make the release available through `/releases/latest`; no token is embedded. The project must be public before checks work for users.
+Use stable numeric tags `vMAJOR.MINOR` or `vMAJOR.MINOR.PATCH`, raise the Android versionCode, and set versionName to that numeric version. Sign with the same release certificate. Publish a regular (not draft/prerelease) release in `Vito-1177/OC-P3-Dialer` with an uploaded `OC-P3-Dialer-X.Y[.Z].apk` asset. Keep the release description short and readable: it appears as plain text in the update dialog (up to 1800 characters). GitHub must make the release available through `/releases/latest`; no token is embedded. The project must be public before checks work for users.
 
 Update rules and JSON parsing can be checked with `tools/test-updates.ps1`. Supply a JDK, Android platform JAR and an external org.json JAR (e.g. Maven `org.json:json:20240303`); the library is for host tests only and is not included in the APK.

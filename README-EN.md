@@ -1,13 +1,13 @@
 # OC-P3 Dialer 1.2
 
-*Screenshots show version 1.0 with the previous name; version 1.1 is named OC-P3 Dialer.*
+*The contacts screenshot shows the current name; the remaining illustrations still show the previous name.*
 ![OC-P3 Dialer contacts on a Peugeot touchscreen, with both climate-control areas visible](docs/screenshots/00-peugeot-titelbild.png)
 
 *Photomontage with fictional data: OC-P3 Dialer occupies the centre of the display; the Peugeot controls on both sides remain visible.*
 
 **A clear phone interface for the Ottocast P3, with large controls and quick access to important contacts.**
 
-[Deutsch](README.md) · [APK downloads and releases](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases) · [Installation (German)](INSTALLATION-DE.md) · [Privacy](PRIVACY.md)
+[Deutsch](README.md) · [APK downloads and releases](https://github.com/Vito-1177/OC-P3-Dialer/releases) · [Installation (German)](INSTALLATION-DE.md) · [Privacy](PRIVACY.md)
 
 OC-P3 Dialer brings contacts, favourites, a keypad and recent calls together in one interface. Its call screen offers answer, reject and end-call controls. A dark theme, clear contrasts and coloured icons distinguish the different sections. The layout adapts to the available space.
 
@@ -44,7 +44,7 @@ These captures come from a separate screenshot preview with fictional contacts, 
 
 ## Download and setup
 
-Download **`OC-P3-Dialer-1.2.apk`** from the **Assets** section of the [release](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). GitHub’s automatically generated source archives are not installable APKs.
+Download **`OC-P3-Dialer-1.2.apk`** from the **Assets** section of the [release](https://github.com/Vito-1177/OC-P3-Dialer/releases). GitHub’s automatically generated source archives are not installable APKs.
 
 Install on the P3 and follow first-run setup. A fresh installation prepares the recommended call-screen and vehicle-phone-button options. Android accessibility authorization must be granted by the user. Enable **OC-P3 Dialer – Call screen** itself and leave its separate floating accessibility shortcut off. Return to OC-P3 Dialer and check the connected phone. Existing explicit settings remain unchanged on updates.
 

@@ -9,6 +9,6 @@
 
 **Installation:** OC-P3-Dialer-1.2.apk herunterladen und über die vorhandene App installieren. Vorher nicht deinstallieren, damit Favoriten und Einstellungen erhalten bleiben. Beim Update von 1.1 auf 1.2 gilt noch der bisherige Weg über GitHub; der vereinfachte Ablauf steht anschließend für weitere Updates bereit.
 
-OC-P3-CallPilot-1.2.apk ist eine identische Kopie für die Update-Erkennung der alten Version 1.0. Nur eine der beiden APKs installieren.
+Nach der Umbenennung des GitHub-Projekts muss diese Fassung einmalig manuell installiert werden, wenn die bisherige Update-Prüfung keine neue Version mehr findet.
 
 Die originale Bluetooth-/Telefon-App der P3 muss aktiviert bleiben. Unterstützt: bislang geprüfte Ottocast P3 / PCS46. Feedback: **oc.p3.dialer@gmail.com**.

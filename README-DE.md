@@ -1,13 +1,13 @@
 # OC-P3 Dialer 1.2
 
-*Die Abbildungen zeigen Version 1.0 mit dem früheren Namen. Version 1.1 heißt OC-P3 Dialer.*
+*Die Kontaktaufnahme zeigt den aktuellen Namen; die übrigen Abbildungen zeigen noch die frühere Bezeichnung.*
 ![OC-P3 Dialer-Kontaktansicht im Peugeot-Touchscreen mit freien Klimabereichen links und rechts](docs/screenshots/00-peugeot-titelbild.png)
 
 *Fotomontage mit Beispieldaten: OC-P3 Dialer im mittleren Displaybereich; die seitlichen Peugeot-Bedienflächen bleiben frei.*
 
 **Telefonieren auf der Ottocast P3 – mit einer übersichtlichen Oberfläche, großen Schaltflächen und den wichtigsten Kontakten im direkten Zugriff.**
 
-[English](README-EN.md) · [APK und Veröffentlichungen](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases) · [Installation](INSTALLATION-DE.md) · [Datenschutz](PRIVACY.md)
+[English](README-EN.md) · [APK und Veröffentlichungen](https://github.com/Vito-1177/OC-P3-Dialer/releases) · [Installation](INSTALLATION-DE.md) · [Datenschutz](PRIVACY.md)
 
 OC-P3 Dialer bündelt Kontakte, Favoriten, Tastenfeld und letzte Anrufe in einer gemeinsamen Oberfläche. Eine eigene Anrufanzeige bietet die Bedienelemente zum Annehmen, Ablehnen und Auflegen. Dunkle Flächen, deutliche Kontraste und farbige Symbole helfen dabei, die Bereiche schnell zu erkennen. Die Aufteilung passt sich an den verfügbaren Platz an.
 
@@ -47,7 +47,7 @@ Die folgenden Aufnahmen stammen aus einer separaten Screenshot-Vorschau. Namen, 
 
 ## Herunterladen und einrichten
 
-Die installierbare Datei heißt **`OC-P3-Dialer-1.2.apk`**. Sie gehört bei GitHub zu den **Assets** der [Veröffentlichung](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). Die automatisch angebotenen Quellcode-ZIPs sind keine Installationsdateien.
+Die installierbare Datei heißt **`OC-P3-Dialer-1.2.apk`**. Sie gehört bei GitHub zu den **Assets** der [Veröffentlichung](https://github.com/Vito-1177/OC-P3-Dialer/releases). Die automatisch angebotenen Quellcode-ZIPs sind keine Installationsdateien.
 
 1. APK auf die P3 kopieren und dort im Dateimanager öffnen.
 2. OC-P3 Dialer starten und der einmaligen Einrichtung folgen. Bei einer frischen Installation sind die eigene Anrufanzeige und die Fahrzeug-Telefontasten-Verknüpfung in der App vorbereitet.
