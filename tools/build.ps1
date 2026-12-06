@@ -5,7 +5,7 @@ param(
     [Parameter(Mandatory=$true)][string]$KeyStore,
     [string]$KeyAlias='callpilot-release',
     [string]$PasswordEnvironment='CALLPILOT_STOREPASS',
-    [string]$OutputDirectory=(Join-Path $PSScriptRoot '../../OC-P3-CallPilot-1.0')
+    [string]$OutputDirectory=(Join-Path $PSScriptRoot '../../OC-P3-Dialer-1.1')
 )
 $ErrorActionPreference='Stop'
 $projectRoot=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
@@ -30,7 +30,7 @@ function Checked {if($LASTEXITCODE -ne 0){throw "Build command failed with exit 
 New-Item -ItemType Directory -Force $OutputDirectory | Out-Null
 $buildRoot=Join-Path $projectRoot ('.build/'+[Guid]::NewGuid().ToString('N'))
 $apps=@(
-    @{Name='phone';File='OC-P3-CallPilot-1.0.apk';Class='org/ocp3/callpilot/MainActivity.class'}
+    @{Name='phone';File='OC-P3-Dialer-1.1.apk';Class='org/ocp3/callpilot/MainActivity.class'}
 )
 foreach($app in $apps){
     $source=Join-Path $projectRoot ('apps/'+$app.Name)

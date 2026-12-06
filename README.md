@@ -1,16 +1,17 @@
-# OC-P3-CallPilot 1.0
+# OC-P3 Dialer 1.1
 
-![CallPilot-Kontaktansicht im Peugeot-Touchscreen mit freien Klimabereichen links und rechts](docs/screenshots/00-peugeot-titelbild.png)
+*Die Abbildungen zeigen Version 1.0 mit dem früheren Namen. Version 1.1 heißt OC-P3 Dialer.*
+![OC-P3 Dialer-Kontaktansicht im Peugeot-Touchscreen mit freien Klimabereichen links und rechts](docs/screenshots/00-peugeot-titelbild.png)
 
-*Fotomontage mit Beispieldaten: CallPilot im mittleren Displaybereich; die seitlichen Peugeot-Bedienflächen bleiben frei.*
+*Fotomontage mit Beispieldaten: OC-P3 Dialer im mittleren Displaybereich; die seitlichen Peugeot-Bedienflächen bleiben frei.*
 
 **Telefonieren auf der Ottocast P3 – mit einer übersichtlichen Oberfläche, großen Schaltflächen und den wichtigsten Kontakten im direkten Zugriff.**
 
 [English](README-EN.md) · [APK und Veröffentlichungen](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases) · [Installation](INSTALLATION-DE.md) · [Datenschutz](PRIVACY.md)
 
-CallPilot bündelt Kontakte, Favoriten, Tastenfeld und letzte Anrufe in einer gemeinsamen Oberfläche. Eine eigene Anrufanzeige bietet die Bedienelemente zum Annehmen, Ablehnen und Auflegen. Dunkle Flächen, deutliche Kontraste und farbige Symbole helfen dabei, die Bereiche schnell zu erkennen. Die Aufteilung passt sich an den verfügbaren Platz an.
+OC-P3 Dialer bündelt Kontakte, Favoriten, Tastenfeld und letzte Anrufe in einer gemeinsamen Oberfläche. Eine eigene Anrufanzeige bietet die Bedienelemente zum Annehmen, Ablehnen und Auflegen. Dunkle Flächen, deutliche Kontraste und farbige Symbole helfen dabei, die Bereiche schnell zu erkennen. Die Aufteilung passt sich an den verfügbaren Platz an.
 
-Die originalen Bluetooth- und Telefon-Dienste der P3 arbeiten im Hintergrund weiter und müssen installiert und aktiviert bleiben. CallPilot nutzt diese vorhandene Telefonfunktion.
+Die originalen Bluetooth- und Telefon-Dienste der P3 arbeiten im Hintergrund weiter und müssen installiert und aktiviert bleiben. OC-P3 Dialer nutzt diese vorhandene Telefonfunktion.
 
 ## Ein Blick in die App
 
@@ -37,8 +38,8 @@ Die folgenden Aufnahmen stammen aus einer separaten Screenshot-Vorschau. Namen, 
 - **Favoriten:** Zum Hinzufügen oder Entfernen den Stern zwei Sekunden halten. Ein breiter blauer Balken und ein Countdown zeigen den Fortschritt an.
 - **Bewusst wählen:** Ein Tipp auf einen Kontakt übernimmt die Nummer ins Tastenfeld. Erst die Schaltfläche „Anrufen“ startet den Anruf.
 - **Letzte Anrufe:** Übersicht mit Filtern für alle, ausgehende, eingehende und verpasste Anrufe sowie einer Aktualisierungsfunktion.
-- **Eigene Anrufanzeige:** Annehmen, Ablehnen, Auflegen und Gesprächsdauer. Auf Wunsch liegt die CallPilot-Anzeige über der originalen System-Anrufanzeige.
-- **Fahrzeug-Telefontaste:** Kann CallPilot öffnen, sofern das Fahrzeug beziehungsweise die P3-Firmware den unterstützten Befehl liefert. Die Funktion ist nicht für jedes Fahrzeugmodell bestätigt.
+- **Eigene Anrufanzeige:** Annehmen, Ablehnen, Auflegen und Gesprächsdauer. Auf Wunsch liegt die OC-P3 Dialer-Anzeige über der originalen System-Anrufanzeige.
+- **Fahrzeug-Telefontaste:** Kann OC-P3 Dialer öffnen, sofern das Fahrzeug beziehungsweise die P3-Firmware den unterstützten Befehl liefert. Die Funktion ist nicht für jedes Fahrzeugmodell bestätigt.
 - **Verbindung und Rufannahme:** Automatische Verbindung und optional automatische Rufannahme mit drei oder fünf Sekunden Verzögerung.
 - **Fünf Sprachen:** Deutsch, Englisch, Französisch, Türkisch und Russisch, automatisch anhand der Systemsprache. Englisch dient als Rückfall.
 - **Freiwillige Update-Prüfung:** Manuell oder auf Wunsch einmal täglich. Neue Versionen werden mit Änderungsbeschreibung angeboten; Download und Installation bleiben Entscheidungen des Nutzers.
@@ -46,13 +47,13 @@ Die folgenden Aufnahmen stammen aus einer separaten Screenshot-Vorschau. Namen, 
 
 ## Herunterladen und einrichten
 
-Die installierbare Datei heißt **`OC-P3-CallPilot-1.0.apk`**. Sie gehört bei GitHub zu den **Assets** der [Veröffentlichung](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). Die automatisch angebotenen Quellcode-ZIPs sind keine Installationsdateien.
+Die installierbare Datei heißt **`OC-P3-Dialer-1.1.apk`**. Sie gehört bei GitHub zu den **Assets** der [Veröffentlichung](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). Die automatisch angebotenen Quellcode-ZIPs sind keine Installationsdateien.
 
 1. APK auf die P3 kopieren und dort im Dateimanager öffnen.
-2. CallPilot starten und der einmaligen Einrichtung folgen. Bei einer frischen Installation sind die eigene Anrufanzeige und die Fahrzeug-Telefontasten-Verknüpfung in der App vorbereitet.
-3. In Android **„CallPilot – Anrufanzeige verwenden“** freigeben. **Die separate „Verknüpfung“ ausgeschaltet lassen** – sie würde nur einen zusätzlichen schwebenden Knopf erzeugen.
-4. Zu CallPilot zurückkehren und das verbundene Handy prüfen. Die originalen P3-Dienste bleiben aktiviert.
-5. Falls gewünscht, CallPilot als Android-Standard-Telefon-App auswählen. Die Zuordnung ersetzt nicht automatisch jeden herstellerspezifischen Tastenweg.
+2. OC-P3 Dialer starten und der einmaligen Einrichtung folgen. Bei einer frischen Installation sind die eigene Anrufanzeige und die Fahrzeug-Telefontasten-Verknüpfung in der App vorbereitet.
+3. In Android **„OC-P3 Dialer – Anrufanzeige verwenden“** freigeben. **Die separate „Verknüpfung“ ausgeschaltet lassen** – sie würde nur einen zusätzlichen schwebenden Knopf erzeugen.
+4. Zu OC-P3 Dialer zurückkehren und das verbundene Handy prüfen. Die originalen P3-Dienste bleiben aktiviert.
+5. Falls gewünscht, OC-P3 Dialer als Android-Standard-Telefon-App auswählen. Die Zuordnung ersetzt nicht automatisch jeden herstellerspezifischen Tastenweg.
 6. Einrichtung, Telefontaste und einen vereinbarten Testanruf im geparkten Fahrzeug prüfen.
 
 Vorhandene bewusst gewählte Einstellungen bleiben bei Updates erhalten. Details und Hinweise zum Wechsel von der alten Entwicklungsversion stehen in der [Installationsanleitung](INSTALLATION-DE.md).
@@ -75,12 +76,12 @@ Für die Prüfung muss das Projekt öffentlich sein und eine reguläre Veröffen
 
 **Probleme? Anregungen? Lob?** Jede Rückmeldung hilft dabei, die App zu verbessern oder Fehler zu beseitigen. Vielen Dank für Ihre Mitwirkung!
 
-Kontakt: **oc.p3.callpilot@gmail.com**. Über den QR-Code unter „Optionen → Kontakt“ lässt sich die E-Mail auf dem Smartphone verfassen. Auf der P3 ist kein E-Mail-Konto erforderlich.
+Kontakt: **oc.p3.dialer@gmail.com**. Über den QR-Code unter „Optionen → Kontakt“ lässt sich die E-Mail auf dem Smartphone verfassen. Auf der P3 ist kein E-Mail-Konto erforderlich.
 
 Hilfreich sind App-Version, P3-Firmware, Fahrzeugmodell, Bildschirm und eine kurze Beschreibung der Schritte, bei denen ein Problem auftritt. Bitte echte Kontaktdaten aus Screenshots entfernen. Die App übermittelt keine Kontakte, Telefonnummern oder Gerätekennungen an die Update-Prüfung. [Datenschutzhinweise](PRIVACY.md).
 
 ## Projekt und Quellcode
 
-CallPilot ist ein unabhängiges Communityprojekt und steht in keiner Verbindung zu Ottocast oder Peugeot. Der eigene Projektcode steht unter der [MIT-Lizenz](LICENSE). Hersteller-Apps und private Signaturschlüssel sind nicht Bestandteil dieses Projekts.
+OC-P3 Dialer ist ein unabhängiges Communityprojekt und steht in keiner Verbindung zu Ottocast oder Peugeot. Der eigene Projektcode steht unter der [MIT-Lizenz](LICENSE). Hersteller-Apps und private Signaturschlüssel sind nicht Bestandteil dieses Projekts.
 
 [Selbst bauen](BUILDING.md) · [Änderungen](CHANGELOG.md) · [Veröffentlichungsablauf](RELEASING.md)

@@ -137,16 +137,16 @@
     <string name="ui_b8cd2b18a9" formatted="false">"This firmware does not offer Android default app selection"</string>
     <string name="ui_10a6a6bb8d" formatted="false">"Our app is already the default Android phone app"</string>
     <string name="ui_77a652257f" formatted="false">"Android app selection is unavailable here"</string>
-    <string name="ui_0afc8ec534" formatted="false">Always show the CallPilot call screen on top (recommended)</string>
+    <string name="ui_0afc8ec534" formatted="false">Always show the OC-P3 Dialer call screen on top (recommended)</string>
     <string name="ui_7d29f66f8d" formatted="false">"Test our call screen"</string>
     <string name="ui_d9fb988602" formatted="false">"Our screen over other apps"</string>
     <string name="ui_11014b3eea" formatted="false">"Open Android settings"</string>
     <string name="ui_638f22cb90" formatted="false">"Settings unavailable"</string>
     <string name="ui_abcad0f2a5" formatted="false">"Only available on the P3"</string>
     <string name="ui_ff6a6fcb08" formatted="false">"Test requires confirmed idle phone status"</string>
-    <string name="ui_72b2780b43" formatted="false">First enable the CallPilot call-screen accessibility service</string>
+    <string name="ui_72b2780b43" formatted="false">First enable the OC-P3 Dialer call-screen accessibility service</string>
     <string name="ui_068c969813" formatted="false">"First enable accessibility for the call screen"</string>
-    <string name="ui_86c4e3e81d" formatted="false">Vehicle phone button opens CallPilot</string>
+    <string name="ui_86c4e3e81d" formatted="false">Vehicle phone button opens OC-P3 Dialer</string>
     <string name="ui_7e3abeca62" formatted="false">"Manage contacts on your phone. Here you can view them and mark favourites.\n\nMusic playback and editing or deleting contacts are not available here.\n\nSelect a contact, check the number, then tap Call."</string>
     <string name="ui_0ecf645352" formatted="false">"Tapping a contact fills the keypad. Only Call starts dialling.\n\nTo add or remove a favourite, hold the star for 2 seconds. Releasing or moving away cancels.\n\nContacts come from the selected phone’s saved list. Refresh call history from the phone under Calls.\n\nFavourites are saved only in this app. The original phone app is unchanged."</string>
     <string name="ui_5b12915290" formatted="false">"About this version"</string>
@@ -202,11 +202,11 @@
     <string name="ui_da91bfa7f8" formatted="false">"System menu unavailable. Restart is blocked during calls."</string>
     <string name="ui_18a9234e5d" formatted="false">"System menu still unavailable"</string>
     <string name="ui_eee0336efa" formatted="false">"The system menu is currently unavailable. It is blocked during a call or while phone status is being checked."</string>
-    <string name="ui_8fa55abdf6" formatted="false">"To open the system menu, enable the “CallPilot – Call screen” accessibility service. Our phone app also uses it."</string>
-    <string name="ui_47781239ea" formatted="false">"Android requires accessibility permission for “CallPilot – Call screen”. Our implementation does not read screen content or perform automatic taps.\n\nAfter enabling it, tap Test here again. The preview closes after 15 seconds, cannot make real calls and closes when a real call arrives. The original app stays active.\n\nYou can disable this permission at any time in Android accessibility settings."</string>
-    <string name="ui_dd7ef93831" formatted="false">"CallPilot – Call screen"</string>
-    <string name="ui_7574b2010c" formatted="false">Shows CallPilot call controls over the original P3 phone screen and opens CallPilot when the supported car phone-menu button is pressed. Does not read screen content or perform automatic taps. Enable the service only; the accessibility shortcut is not required.</string>
-    <string name="overlay_description" formatted="false">Shows CallPilot call controls over the original P3 phone screen and opens CallPilot when the supported car phone-menu button is pressed. Does not read screen content or perform automatic taps. Enable the service only; the accessibility shortcut is not required.</string>
+    <string name="ui_8fa55abdf6" formatted="false">"To open the system menu, enable the “OC-P3 Dialer – Call screen” accessibility service. Our phone app also uses it."</string>
+    <string name="ui_47781239ea" formatted="false">"Android requires accessibility permission for “OC-P3 Dialer – Call screen”. Our implementation does not read screen content or perform automatic taps.\n\nAfter enabling it, tap Test here again. The preview closes after 15 seconds, cannot make real calls and closes when a real call arrives. The original app stays active.\n\nYou can disable this permission at any time in Android accessibility settings."</string>
+    <string name="ui_dd7ef93831" formatted="false">"OC-P3 Dialer – Call screen"</string>
+    <string name="ui_7574b2010c" formatted="false">Shows OC-P3 Dialer call controls over the original P3 phone screen and opens OC-P3 Dialer when the supported car phone-menu button is pressed. Does not read screen content or perform automatic taps. Enable the service only; the accessibility shortcut is not required.</string>
+    <string name="overlay_description" formatted="false">Shows OC-P3 Dialer call controls over the original P3 phone screen and opens OC-P3 Dialer when the supported car phone-menu button is pressed. Does not read screen content or perform automatic taps. Enable the service only; the accessibility shortcut is not required.</string>
     <plurals name="saved_contacts">
         <item quantity="one">"%1$d saved · A–Z"</item>
         <item quantity="other">"%1$d saved · A–Z"</item>

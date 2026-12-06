@@ -20,7 +20,7 @@ final class UpdateChecker {
     private Release pending;
     private AlertDialog dialog;
     private volatile HttpURLConnection connection;
-    private String current="1.0";
+    private String current="1.1";
     private String status="";
     private final Runnable changed;
     static final class Release {
@@ -30,7 +30,7 @@ final class UpdateChecker {
             JSONObject o=new JSONObject(json);String tag=o.getString("tag_name"),url=o.getString("html_url");
             if(o.getBoolean("draft")||o.getBoolean("prerelease")||UpdatePolicy.version(tag)==null||!UpdatePolicy.releaseUrl(url)||!url.endsWith("/"+tag))throw new IOException("Unusable release");
             boolean apk=false;JSONArray assets=o.getJSONArray("assets");
-            for(int i=0;i<assets.length();i++){JSONObject a=assets.getJSONObject(i);String name=a.optString("name");if(name.equals("OC-P3-CallPilot-"+tag.replaceFirst("^v","")+".apk")&&"uploaded".equals(a.optString("state"))&&a.optLong("size")>0)apk=true;}
+            for(int i=0;i<assets.length();i++){JSONObject a=assets.getJSONObject(i);String name=a.optString("name");if((name.equals("OC-P3-Dialer-"+tag.replaceFirst("^v","")+".apk")||name.equals("OC-P3-CallPilot-"+tag.replaceFirst("^v","")+".apk"))&&"uploaded".equals(a.optString("state"))&&a.optLong("size")>0)apk=true;}
             if(!apk)throw new IOException("No phone APK");
             String notes=o.optString("body","").replaceAll("[\\p{Cntrl}&&[^\\n\\t]]","").trim();
             if(notes.length()>1800)notes=notes.substring(0,1800)+"\n…";
@@ -61,7 +61,7 @@ final class UpdateChecker {
             Release release=null;String error=null;HttpURLConnection c=null;
             try{
                 c=(HttpURLConnection)new URL(API).openConnection();connection=c;c.setInstanceFollowRedirects(false);c.setConnectTimeout(8000);c.setReadTimeout(8000);
-                c.setRequestProperty("Accept","application/vnd.github+json");c.setRequestProperty("User-Agent","OC-P3-CallPilot");
+                c.setRequestProperty("Accept","application/vnd.github+json");c.setRequestProperty("User-Agent","OC-P3 Dialer");
                 int status=c.getResponseCode();if(status==404)error="update_unpublished";else if(status!=200)error="update_failed";
                 else try(InputStream in=c.getInputStream();ByteArrayOutputStream out=new ByteArrayOutputStream()){
                     byte[] buffer=new byte[4096];int n;while((n=in.read(buffer))!=-1){if(out.size()+n>262144)throw new IOException("Response too large");out.write(buffer,0,n);}release=Release.parse(new String(out.toByteArray(),StandardCharsets.UTF_8));

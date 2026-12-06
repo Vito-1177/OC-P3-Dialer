@@ -1,6 +1,6 @@
 # Technische Datenschutzhinweise / Privacy notes
 
-OC-P3-CallPilot verarbeitet für die Telefonoberfläche die von der P3 bereitgestellten Kontakte, Telefonnummern, Anruflisten, Gerätebezeichnungen und Gesprächszustände. Die gespeicherten Listen werden vom ausgewählten Handy bzw. dessen P3-Cache gelesen.
+OC-P3 Dialer verarbeitet für die Telefonoberfläche die von der P3 bereitgestellten Kontakte, Telefonnummern, Anruflisten, Gerätebezeichnungen und Gesprächszustände. Die gespeicherten Listen werden vom ausgewählten Handy bzw. dessen P3-Cache gelesen.
 
 ## Speicherung
 
@@ -17,15 +17,15 @@ Ein bekannter Hersteller-Menübefehl kann die Telefon-App öffnen. Telefonbefehl
 
 ## Feedback per E-Mail
 
-Unter Optionen → Kontakt wird ein lokal gespeicherter QR-Code angezeigt. Er enthält nur die öffentliche Feedback-Adresse und einen Betreff. Das Smartphone verarbeitet den Code und verfasst die E-Mail; CallPilot versendet selbst nichts und überträgt keine Geräte-, Kontakt- oder Anrufdaten.
+Unter Optionen → Kontakt wird ein lokal gespeicherter QR-Code angezeigt. Er enthält nur die öffentliche Feedback-Adresse und einen Betreff. Das Smartphone verarbeitet den Code und verfasst die E-Mail; OC-P3 Dialer versendet selbst nichts und überträgt keine Geräte-, Kontakt- oder Anrufdaten.
 
 Der Empfänger sieht beim Absenden die vom E-Mail-Programm verwendete Absenderadresse und den vom Nutzer freigegebenen Inhalt. Für E-Mail-Übertragung und Postfachspeicherung gelten zusätzlich die Bedingungen und Datenschutzhinweise der jeweiligen Mailanbieter. Bitte personenbezogene Angaben in Screenshots vor dem Einsenden entfernen.
 
-Projektkontakt: oc.p3.callpilot@gmail.com. Diese Datei beschreibt das technische Datenverhalten der App; sie behauptet keine juristische Prüfung eines späteren öffentlichen Webauftritts oder eines Postfachbetriebs.
+Projektkontakt: oc.p3.dialer@gmail.com. Diese Datei beschreibt das technische Datenverhalten der App; sie behauptet keine juristische Prüfung eines späteren öffentlichen Webauftritts oder eines Postfachbetriebs.
 
 ## English summary
 
-Contacts, call history and call state come from the selected phone's P3 cache/service. Favourites and local preferences stay in private app storage. The app uses Internet permission for optional public GitHub release checks only, includes no analytics and disables Android cloud backup. The accessibility service does not retrieve screen content or perform gestures. Feedback displays an offline QR code containing only the public email address and subject. Composing and sending happen on the smartphone; CallPilot transfers no device, contact or call data.
+Contacts, call history and call state come from the selected phone's P3 cache/service. Favourites and local preferences stay in private app storage. The app uses Internet permission for optional public GitHub release checks only, includes no analytics and disables Android cloud backup. The accessibility service does not retrieve screen content or perform gestures. Feedback displays an offline QR code containing only the public email address and subject. Composing and sending happen on the smartphone; OC-P3 Dialer transfers no device, contact or call data.
 
 ## Update-Prüfung
 

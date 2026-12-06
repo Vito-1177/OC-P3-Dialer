@@ -6,7 +6,7 @@ The public app declares API 29 minimum and target API 32. It requires manufactur
 
 ## Manufacturer phone service
 
-CallPilot reads cached contacts/call history through the P3 content provider and uses the observed Goodocom binder protocol for phone state and explicit phone commands. It includes its own strict parcel reader and validates selected phone/call identity before actions. No manufacturer library or APK is bundled.
+OC-P3 Dialer reads cached contacts/call history through the P3 content provider and uses the observed Goodocom binder protocol for phone state and explicit phone commands. It includes its own strict parcel reader and validates selected phone/call identity before actions. No manufacturer library or APK is bundled.
 
 The original manufacturer phone app remains enabled. It participates in Bluetooth and vehicle integration. Removing or disabling it is not part of installation.
 
@@ -14,10 +14,10 @@ The original manufacturer phone app remains enabled. It participates in Bluetoot
 
 The call screen uses a user-enabled accessibility overlay. Its window remains attached across call-state updates; after a detected call end it waits briefly before closing. Multiple simultaneous manufacturer calls are shown with restricted controls and should be handled on the phone.
 
-The observed P3 menu event uses `keycode=59`. A redirected launch returns to P3 Home on Back. The manufacturer's original activity can still be started underneath; CallPilot does not modify or forcibly close it. Different vehicle/firmware input paths may not emit the same event.
+The observed P3 menu event uses `keycode=59`. A redirected launch returns to P3 Home on Back. The manufacturer's original activity can still be started underneath; OC-P3 Dialer does not modify or forcibly close it. Different vehicle/firmware input paths may not emit the same event.
 
 
 ## Automatic answering
 
-The observed manufacturer setter accepts a boolean plus milliseconds and the service passes seconds to its underlying phone module. CallPilot allows 3000 or 5000 ms, checks the enabled state afterwards and remembers its selected delay. The examined interface exposes an enabled-state getter, not a delay getter. Outside changes to the delay cannot be detected reliably. Automatic answering is global to the manufacturer phone service.
+The observed manufacturer setter accepts a boolean plus milliseconds and the service passes seconds to its underlying phone module. OC-P3 Dialer allows 3000 or 5000 ms, checks the enabled state afterwards and remembers its selected delay. The examined interface exposes an enabled-state getter, not a delay getter. Outside changes to the delay cannot be detected reliably. Automatic answering is global to the manufacturer phone service.
 

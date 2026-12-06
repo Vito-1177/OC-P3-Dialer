@@ -1,16 +1,17 @@
-# OC-P3-CallPilot 1.0
+# OC-P3 Dialer 1.1
 
-![CallPilot contacts on a Peugeot touchscreen, with both climate-control areas visible](docs/screenshots/00-peugeot-titelbild.png)
+*Screenshots show version 1.0 with the previous name; version 1.1 is named OC-P3 Dialer.*
+![OC-P3 Dialer contacts on a Peugeot touchscreen, with both climate-control areas visible](docs/screenshots/00-peugeot-titelbild.png)
 
-*Photomontage with fictional data: CallPilot occupies the centre of the display; the Peugeot controls on both sides remain visible.*
+*Photomontage with fictional data: OC-P3 Dialer occupies the centre of the display; the Peugeot controls on both sides remain visible.*
 
 **A clear phone interface for the Ottocast P3, with large controls and quick access to important contacts.**
 
 [Deutsch](README.md) · [APK downloads and releases](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases) · [Installation (German)](INSTALLATION-DE.md) · [Privacy](PRIVACY.md)
 
-CallPilot brings contacts, favourites, a keypad and recent calls together in one interface. Its call screen offers answer, reject and end-call controls. A dark theme, clear contrasts and coloured icons distinguish the different sections. The layout adapts to the available space.
+OC-P3 Dialer brings contacts, favourites, a keypad and recent calls together in one interface. Its call screen offers answer, reject and end-call controls. A dark theme, clear contrasts and coloured icons distinguish the different sections. The layout adapts to the available space.
 
-The original P3 Bluetooth and phone services must remain installed and enabled. CallPilot uses their existing phone functionality.
+The original P3 Bluetooth and phone services must remain installed and enabled. OC-P3 Dialer uses their existing phone functionality.
 
 ## Screenshots
 
@@ -43,11 +44,11 @@ These captures come from a separate screenshot preview with fictional contacts, 
 
 ## Download and setup
 
-Download **`OC-P3-CallPilot-1.0.apk`** from the **Assets** section of the [release](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). GitHub’s automatically generated source archives are not installable APKs.
+Download **`OC-P3-Dialer-1.1.apk`** from the **Assets** section of the [release](https://github.com/P3-Callpilot/OC-P3-CallPilot/releases). GitHub’s automatically generated source archives are not installable APKs.
 
-Install on the P3 and follow first-run setup. A fresh installation prepares the recommended call-screen and vehicle-phone-button options. Android accessibility authorization must be granted by the user. Enable **CallPilot – Call screen** itself and leave its separate floating accessibility shortcut off. Return to CallPilot and check the connected phone. Existing explicit settings remain unchanged on updates.
+Install on the P3 and follow first-run setup. A fresh installation prepares the recommended call-screen and vehicle-phone-button options. Android accessibility authorization must be granted by the user. Enable **OC-P3 Dialer – Call screen** itself and leave its separate floating accessibility shortcut off. Return to OC-P3 Dialer and check the connected phone. Existing explicit settings remain unchanged on updates.
 
-If desired, select CallPilot as Android’s default phone app. This role does not replace every manufacturer-specific phone-button path. Configure and test while parked. [Detailed installation and migration guide](INSTALLATION-DE.md).
+If desired, select OC-P3 Dialer as Android’s default phone app. This role does not replace every manufacturer-specific phone-button path. Configure and test while parked. [Detailed installation and migration guide](INSTALLATION-DE.md).
 
 ## Compatibility
 
@@ -63,7 +64,7 @@ Checks use public GitHub release information without sending contacts, phone num
 
 ## Feedback
 
-Problems, suggestions or praise are welcome at **oc.p3.callpilot@gmail.com**. Open Options → Contact and scan the QR code with a smartphone. No email account is required on the P3.
+Problems, suggestions or praise are welcome at **oc.p3.dialer@gmail.com**. Open Options → Contact and scan the QR code with a smartphone. No email account is required on the P3.
 
 For problem reports, include the app version, P3 firmware, vehicle/display and steps to reproduce. Remove personal contact details from screenshots.
 

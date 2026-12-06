@@ -4,11 +4,11 @@
     <string name="auto_answer_hint_delay" formatted="false">Automatically answer after %1$d seconds</string>
     <string name="delay_seconds" formatted="false">%1$d seconds</string>
     <string name="accessibility_setup_title">Enable accessibility service</string>
-    <string name="accessibility_setup_hint" formatted="false">In Android accessibility settings, open “%1$s” and enable only the top “Use” switch. Leave the separate shortcut switched off; it only adds a floating button. Then return to CallPilot. Existing settings are preserved.</string>
-    <string name="overlay_explanation_title">CallPilot call screen</string>
-    <string name="overlay_explanation">The original system phone app must keep running in the background for phone calls to work. Its call screen therefore still opens for incoming and outgoing calls. So far, it could not be reliably suppressed without affecting phone functionality.\n\nThis option places the CallPilot call screen over the system call screen during calls. Enabling this option is recommended.</string>
-    <string name="phone_key_hint">Links the vehicle’s phone button to CallPilot. Unfortunately, compatibility with every vehicle model cannot be guaranteed.</string>
-    <string name="recommended_setup_title">Set up CallPilot</string>
+    <string name="accessibility_setup_hint" formatted="false">In Android accessibility settings, open “%1$s” and enable only the top “Use” switch. Leave the separate shortcut switched off; it only adds a floating button. Then return to OC-P3 Dialer. Existing settings are preserved.</string>
+    <string name="overlay_explanation_title">OC-P3 Dialer call screen</string>
+    <string name="overlay_explanation">The original system phone app must keep running in the background for phone calls to work. Its call screen therefore still opens for incoming and outgoing calls. So far, it could not be reliably suppressed without affecting phone functionality.\n\nThis option places the OC-P3 Dialer call screen over the system call screen during calls. Enabling this option is recommended.</string>
+    <string name="phone_key_hint">Links the vehicle’s phone button to OC-P3 Dialer. Unfortunately, compatibility with every vehicle model cannot be guaranteed.</string>
+    <string name="recommended_setup_title">Set up OC-P3 Dialer</string>
     <string name="recommended_setup_finish">Finish setup</string>
     <string name="recommended_setup_later">Set up later</string>
     <string name="recommended_setup_missing">The recommended options are prepared. They work only after Android authorization. Leave the separate shortcut switched off.</string>

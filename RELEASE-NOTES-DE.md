@@ -1,24 +1,15 @@
-# OC-P3-CallPilot 1.0
+# OC-P3 Dialer 1.1
 
-OC-P3-CallPilot bietet eine übersichtliche Telefonoberfläche für unterstützte Ottocast P3 / PCS46: große Bedienelemente, Kontakte, Favoriten, Tastenfeld und letzte Anrufe.
+Die bisherige App OC-P3-CallPilot heißt jetzt **OC-P3 Dialer**.
 
-## Funktionen
+- Neuer App-Name in allen fünf Sprachen sowie überarbeitete Einrichtungshinweise.
+- Neue Feedback-Adresse: **oc.p3.dialer@gmail.com**. Der QR-Code unter Optionen → Kontakt ist angepasst.
+- Die Telefonfunktionen bleiben unverändert. Unterstützt werden die bislang geprüften Ottocast P3 / PCS46; andere Modelle sind nicht bestätigt.
 
-- Eigene Anrufanzeige mit Annehmen, Ablehnen, Auflegen und Gesprächsdauer.
-- Kontaktwahl mit ausdrücklicher Anrufbestätigung über das Tastenfeld.
-- Favoriten per Zwei-Sekunden-Haltefunktion und Anruffilter mit farbigen Symbolen.
-- Einmalige Einrichtung für Anrufanzeige und unterstützte Fahrzeug-Telefontasten.
-- Automatische Verbindung und optional Rufannahme nach drei oder fünf Sekunden.
-- Deutsch, Englisch, Französisch, Türkisch und Russisch nach Systemsprache.
-- Freiwillige Update-Prüfung mit Änderungsbeschreibung, Erinnerung oder Überspringen.
-- Feedback-QR-Code zum Schreiben einer E-Mail auf dem Smartphone.
+## Installation
 
-## Installation und Kompatibilität
+**OC-P3-Dialer-1.1.apk** unter Assets herunterladen und über die vorhandene App installieren. Version 1.0 vorher nicht deinstallieren, damit Favoriten und Einstellungen erhalten bleiben. Die originale Bluetooth-/Telefon-App der P3 muss weiterhin aktiviert bleiben.
 
-Die Datei **OC-P3-CallPilot-1.0.apk** unter Assets herunterladen und auf der P3 installieren. Die originalen Bluetooth- und Telefon-Dienste müssen aktiviert bleiben. Für die eigene Anrufanzeige ist eine manuelle Android-Bedienungshilfe-Freigabe erforderlich; die separate Verknüpfung mit dem schwebenden Symbol wird nicht benötigt.
+**OC-P3-CallPilot-1.1.apk** enthält exakt dieselbe App und ist nur für die Update-Erkennung der bisherigen Version beigefügt. Nur eine der beiden APK-Dateien installieren.
 
-Entwicklungs- und Fahrzeugtests: Ottocast P3 / PCS46, Android 12, Peugeot 5008 (2022), größeres Display. Andere Firmwarestände und Fahrzeugkombinationen sind bislang nicht bestätigt.
-
-[Beschreibung und Screenshots](https://github.com/P3-Callpilot/OC-P3-CallPilot#readme) · [Installationsanleitung](https://github.com/P3-Callpilot/OC-P3-CallPilot/blob/main/INSTALLATION-DE.md) · [Datenschutz](https://github.com/P3-Callpilot/OC-P3-CallPilot/blob/main/PRIVACY.md)
-
-Rückmeldungen: **oc.p3.callpilot@gmail.com** oder Optionen → Kontakt.
+Die früheren Screenshots zeigen noch den alten Namen; die Bedienoberfläche ist ansonsten unverändert.

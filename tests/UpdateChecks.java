@@ -26,6 +26,7 @@ public final class UpdateChecks {
         wrong=release();wrong.getJSONArray("assets").getJSONObject(0).put("state","new");reject(wrong);
         wrong=release();wrong.getJSONArray("assets").getJSONObject(0).put("name","OC-P3-CallPilot-1.0.apk");reject(wrong);
         ok(UpdateChecker.Release.parse(release().put("body",new String(new char[3000]).replace('\0','a')).toString()).notes.length()<1900);
+        JSONObject renamed=release();renamed.getJSONArray("assets").getJSONObject(0).put("name","OC-P3-Dialer-1.1.apk");ok(UpdateChecker.Release.parse(renamed.toString()).version.equals("1.1"));
         System.out.println("PASS: "+checks+" update/setup checks; no device commands or network requests.");
     }
 }
